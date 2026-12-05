@@ -420,7 +420,7 @@ def render(path, output):
                             art(im, scene, frame-start, mask)
                             draw_captions(im, scene, frame, pages, starts)
                             draw_brand(im, scene, watermark, frame-start)
-                            encoder.stdin.write(im.tobytes())
+                            encoder.stdin.write(style.apply_halftone(im, frame).tobytes())
                     finally:
                         source.close()
             except BaseException:

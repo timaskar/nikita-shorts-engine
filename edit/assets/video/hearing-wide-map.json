@@ -1,0 +1,136 @@
+{
+  "file": "hearing-wide.mp4",
+  "reference": "U.S. Senate Committee on Banking, Housing, and Urban Affairs, 3 December 2026",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Protecting_America%E2%80%99s_AI_Advantage-_Oversight_of_U.S._Export_Controls_%283_Dec_2026_senate_hearing%29.webm",
+  "fps": 30,
+  "width": 1280,
+  "height": 720,
+  "frame_ranges": "zero-based; end_frame and source_end_frame are exclusive",
+  "total_frames": 2347,
+  "duration_seconds": 78.233333,
+  "shots": [
+    {
+      "id": "huang-hook",
+      "start_frame": 0,
+      "end_frame": 77,
+      "start_seconds": 0.0,
+      "end_seconds": 2.566667,
+      "source": "kennedy-question.mp4",
+      "source_start_frame": 0,
+      "source_end_frame": 77,
+      "description_ru": "Хуанг слушает вопрос. Средний фронтальный план, первый кадр хука.",
+      "suggested_phrase_ids": [
+        1
+      ]
+    },
+    {
+      "id": "counsel-wide",
+      "start_frame": 77,
+      "end_frame": 512,
+      "start_seconds": 2.566667,
+      "end_seconds": 17.066667,
+      "source": "oath-sequence.mp4",
+      "source_start_frame": 0,
+      "source_end_frame": 435,
+      "description_ru": "Хуанг встаёт и поднимает руку, за столом видны пять юристов. Общий план раскрытия.",
+      "suggested_phrase_ids": [
+        2,
+        3,
+        20
+      ]
+    },
+    {
+      "id": "chair",
+      "start_frame": 512,
+      "end_frame": 801,
+      "start_seconds": 17.066667,
+      "end_seconds": 26.7,
+      "source": "oath-sequence.mp4",
+      "source_start_frame": 440,
+      "source_end_frame": 729,
+      "description_ru": "Председатель комитета Тим Скотт за столом, перед ним документы. Перебивка о Сенате.",
+      "suggested_phrase_ids": [
+        5,
+        6
+      ]
+    },
+    {
+      "id": "warren",
+      "start_frame": 801,
+      "end_frame": 1041,
+      "start_seconds": 26.7,
+      "end_seconds": 34.7,
+      "source": "warren-speaking.mp4",
+      "source_start_frame": 0,
+      "source_end_frame": 240,
+      "description_ru": "Элизабет Уоррен, средний план на трибуне. Вопросы комитета.",
+      "suggested_phrase_ids": [
+        5,
+        6,
+        8
+      ]
+    },
+    {
+      "id": "huang-with-papers",
+      "start_frame": 1041,
+      "end_frame": 1371,
+      "start_seconds": 34.7,
+      "end_seconds": 45.7,
+      "source": "oath-sequence.mp4",
+      "source_start_frame": 740,
+      "source_end_frame": 1070,
+      "description_ru": "Хуанг сидит за столом, берёт листы, переводит взгляд. Действие продолжается внутри кадра.",
+      "suggested_phrase_ids": [
+        6,
+        12,
+        15
+      ]
+    },
+    {
+      "id": "kennedy",
+      "start_frame": 1371,
+      "end_frame": 1680,
+      "start_seconds": 45.7,
+      "end_seconds": 56.0,
+      "source": "kennedy-question.mp4",
+      "source_start_frame": 79,
+      "source_end_frame": 388,
+      "description_ru": "Джон Кеннеди задаёт вопрос и жестикулирует. Крупный план.",
+      "suggested_phrase_ids": [
+        8,
+        12,
+        15
+      ]
+    },
+    {
+      "id": "huang-turns-page",
+      "start_frame": 1680,
+      "end_frame": 2009,
+      "start_seconds": 56.0,
+      "end_seconds": 66.966667,
+      "source": "huang-speaking.mp4",
+      "source_start_frame": 15,
+      "source_end_frame": 344,
+      "description_ru": "Средний план Хуанга, поворот страницы и работа руками. Деловая перебивка.",
+      "suggested_phrase_ids": [
+        18,
+        19,
+        20
+      ]
+    },
+    {
+      "id": "huang-finale",
+      "start_frame": 2009,
+      "end_frame": 2347,
+      "start_seconds": 66.966667,
+      "end_seconds": 78.233333,
+      "source": "huang-speaking.mp4",
+      "source_start_frame": 350,
+      "source_end_frame": 688,
+      "description_ru": "Хуанг за столом, отрывается от текста и смотрит вперёд. Финальный план перед CTA.",
+      "suggested_phrase_ids": [
+        20
+      ]
+    }
+  ]
+}

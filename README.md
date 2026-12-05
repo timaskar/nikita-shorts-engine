@@ -2,6 +2,16 @@
 
 Локальный монтажный движок для вертикальных роликов на русском языке. На входе — сценарий, видео автора и проект в JSON. На выходе — MP4 в 1080 × 1920 при 30 кадрах в секунду, с русской озвучкой, титрами по словам и финальным призывом. В комплекте есть короткий редактируемый пример и полный монтаж выпуска о Дженсене Хуанге и пяти юристах.
 
+**[Скачать весь комплект одним ZIP](https://github.com/timaskar/nikita-shorts-engine/releases/download/v2.0/nikita-shorts-complete.zip)**
+
+В архиве есть оба готовых MP4, исходные видео, отдельные реплики диктора, музыкальная дорожка и записанные звуки, монтажный код, таймкоды, промпты, логотип и пример нового проекта. Распакуйте ZIP и откройте нужный MP4 в корне. Для точной пересборки выпуска приложены подготовленные материалы, новые реплики можно записать с помощью локальной модели.
+
+| Версия | Кадр и длительность | Скачать отдельно |
+| --- | --- | --- |
+| Instagram Reels | 1080 × 1920, 47,83 с. Два живых плана Никиты, музыкальная дорожка и финальный призыв | [MP4 для Reels](https://github.com/timaskar/nikita-shorts-engine/releases/download/v2.0/nikita-shorts-huang-ru-v2.mp4) |
+| YouTube | 1920 × 1080, 42,20 с. Сюжет завершается на Хуанге, в миксе только голос и записанные эффекты | [MP4 для YouTube](https://github.com/timaskar/nikita-shorts-engine/releases/download/v2.0/nikita-shorts-huang-ru-youtube.mp4) |
+
+
 ## Собрать пример
 
 Понадобятся Git, Python 3.12 и FFmpeg с `ffprobe`, кодировщиками `libx264` и `aac`. В macOS или Linux выполните команды ниже. В Windows окружение можно активировать командой `.venv\Scripts\Activate.ps1` в PowerShell.
@@ -21,6 +31,7 @@ python engine/render_reel.py examples/new-reel/project.json example.mp4
 
 ```sh
 python edit/render.py huang.mp4
+python edit/render_youtube.py huang-youtube.mp4
 ```
 
 В этих сборках используются приложенные видео и аудио. Веса моделей нужны при записи нового голоса. [Субтитры выпуска](edit/russian.srt) · [Пословные таймкоды](edit/words.json) · [Речь, музыка, эффекты и микс](edit/assets/audio)

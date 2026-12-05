@@ -12,11 +12,12 @@ import cv2
 import numpy as np
 from PIL import Image, ImageDraw, ImageFilter, ImageFont
 from portrait_stack import draw_cta_stack
+from halftone import apply_halftone
 
 HERE = Path(__file__).resolve().parent
 ASSETS = HERE / "assets"
 FPS = 30
-EDIT = json.loads((HERE / "timeline.json").read_text())
+EDIT = json.loads((HERE / "timeline.json").read_text(encoding="utf-8"))
 FRAMES = EDIT["frame_count"]
 OUTPUT_ANCHORS, SOURCE_ANCHORS = zip(*EDIT["anchors"])
 SAFE_LEFT, SAFE_RIGHT = 52, 558
@@ -197,7 +198,7 @@ def card_art(key):
 
 @lru_cache(maxsize=1)
 def picture_track():
-    samples=json.loads((HERE/"camera.json").read_text())
+    samples=json.loads((HERE/"camera.json").read_text(encoding="utf-8"))
     return {row["n"]:row for rows in samples.values() for row in rows}
 
 
@@ -291,7 +292,7 @@ def draw_card(c,n,frame):
 @lru_cache(maxsize=1)
 def speech():
     data={}
-    for w in json.loads((HERE/"words.json").read_text()):
+    for w in json.loads((HERE/"words.json").read_text(encoding="utf-8")):
         data.setdefault(w["phrase"],[]).append(w)
     return data
 
@@ -399,31 +400,6 @@ def shade(im,y,strength=.34):
     im.paste((12,8,9),(0,0,W,H),optical_shade(y,strength))
 
 
-@lru_cache(maxsize=8)
-def reframe_alpha(scale,left,top):
-    yy,xx=np.mgrid[0:H,0:W].astype(np.float32)
-    xx=xx/S
-    yy=yy/S
-    distance=np.minimum.reduce([xx-left,left+720*scale-xx,yy-top,top+1280*scale-yy])
-    edge=np.clip(distance/35,0,1)
-    exposure=.50+.37*np.exp(-np.maximum(-distance,0)/58)
-    return (edge*edge*(3-2*edge))[:,:,None],exposure[:,:,None]
-
-
-def reframe(im,scale,left,top):
-    # A defocused, low-exposure edge extension preserves the archival palette
-    # around the inset. The top section contains no repeated or mirrored faces.
-    frame=np.asarray(im)
-    matrix=np.float32([[scale,0,px(left)],[0,scale,px(top)]])
-    fit_frame=cv2.warpAffine(frame,matrix,(W,H),flags=cv2.INTER_LINEAR,borderMode=cv2.BORDER_REPLICATE)
-    small=cv2.resize(fit_frame,(54,96),interpolation=cv2.INTER_AREA)
-    diffuse=cv2.GaussianBlur(small,(0,0),3.7)
-    alpha,exposure=reframe_alpha(scale,left,top)
-    plate=cv2.resize(diffuse,(W,H),interpolation=cv2.INTER_LINEAR)*exposure
-    plate+=np.float32([3,1,1])
-    return Image.fromarray(np.uint8(np.clip(fit_frame*alpha+plate*(1-alpha),0,255)))
-
-
 def intertitle(pid,frame,source):
     im=paper("intertitle-texture").copy()
     words=speech()[pid]
@@ -481,7 +457,7 @@ def finishing_maps():
 def grade_nikita(im,src):
     xx,yy,light,tone=finishing_maps()
     # Protect the moving face from the low-key burgundy treatment on the surroundings.
-    points=((0,354,553),(25,354,542),(59,359,493),
+    points=((0,334,493),(25,371,515),(59,397,496),
             (60,255,477),(71,186,486),(80,163,487),(91,180,486),
             (100,204,486),(111,300,490),(121,269,485),(131,225,487),
             (141,208,486),(151,192,482),(161,159,499),(170,164,488))
@@ -496,6 +472,12 @@ def grade_nikita(im,src):
     sepia=tone[y8]
     toned=cv2.addWeighted(arr,.42,sepia,.58,0)*exposure
     neutral=cv2.LUT(arr,midtone_lut())
+    if src<60:
+        # The venue shot is lit by blue LEDs. Recover detail in the eyes while
+        # preserving the colour of the practical lights behind the subject.
+        contrast=cv2.addWeighted(neutral,1.35,cv2.GaussianBlur(neutral,(0,0),1.2),-.35,0)
+        neutral=cv2.LUT(contrast,np.uint8(np.rint(255*(np.arange(256)/255)**.84)))
+        neutral=cv2.transform(neutral,np.float32([[1.02,0,0],[0,1.025,0],[0,.06,.94]]))
     return Image.fromarray(np.uint8(toned*(1-protection)+neutral*protection))
 
 
@@ -520,7 +502,7 @@ def red_wipe(im,age):
 @lru_cache(maxsize=1)
 def brand_type():
     return (lettering("NIKITA.SHORTS",41,760,(215,201,196),tracking=4.0),
-            lettering("@nikita.shorts",25,510,(173,155,148),tracking=1.1))
+            lettering("@nikita.shorts",27,560,(192,173,165),tracking=1.1))
 
 
 def draw_brand(im,age,x=305,y=732,scale=.77):
@@ -564,7 +546,7 @@ def cta(vid,n):
         else:
             # Compact the already-spoken first action above the second one.
             # Keeping both above the sunglasses leaves the author's eyes and mouth clear.
-            word_row(im,21,R(5,9,182,27),n)
+            word_row(im,21,R(5,9,193,27),n)
             word_row(im,21,R(9,12,224,43),n)
             word_row(im,21,R(12,15,279,45,STRIP),n)
         age=local-event
@@ -581,6 +563,9 @@ class Timeline:
         self.starts=[ws[0]["frame"] for ws in speech().values()]
 
     def frame(self,frame):
+        return apply_halftone(self.compose(frame), frame)
+
+    def compose(self,frame):
         if frame>=EDIT["cta_frame"]:
             return cta(self.nikita,frame)
         pid=max(1,bisect_right(self.starts,frame))
@@ -598,10 +583,8 @@ class Timeline:
                 beat=beat_size(n/FPS)
                 if beat>0:
                     im=punch_warp(im,1+beat,center=(360,440))
-                if 54<=n<208:
-                    im=reframe(im,.801,43.,181.)
-                elif n<54:
-                    im=lift_midtones(reframe(im,.94,14.,66.))
+                if n<54:
+                    im=lift_midtones(im)
             if n<54 and n>=8:
                 paste(im,fit("ЦЕЛЬ: ГЛАВА NVIDIA" if n<31 else "НЕ ТА ЦЕЛЬ",15,720,PAPER,RED if n>=31 else None,230,1.1),352,596)
             if 58<=n<200:

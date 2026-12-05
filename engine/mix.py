@@ -53,7 +53,7 @@ def mix(speech, dest, music=None, effects=None, music_gain=-16):
         raise ValueError('The output must differ from each input file')
     stems = ''.join(f'[{name}]' for name in layers)
     filters.append(f'{stems}amix=inputs={len(layers)}:duration=first:normalize=0,'
-                   f'loudnorm=I=-16:LRA=7:TP=-1.5,aresample=48000,apad,atrim=duration={length}[master]')
+                   f'loudnorm=I=-16:LRA=7:TP=-1.5,aresample=48000,asetpts=N/SR/TB,apad,atrim=end_sample={round(length*48000)}[master]')
     command.extend(['-filter_complex',';'.join(filters),'-map','[master]','-c:a','pcm_s24le',str(dest)])
     subprocess.run(command, check=True)
 
