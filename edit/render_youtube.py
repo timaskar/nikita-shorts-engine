@@ -10,22 +10,29 @@ from pathlib import Path
 
 import cv2
 import numpy as np
-from PIL import Image, ImageDraw
+from PIL import Image, ImageChops, ImageDraw, ImageOps
 
 from halftone import apply_halftone
-from render import ASSETS, CARDS, HERE, PAPER, RESAMPLE, ease, fit, lettering, paste, px
+from render import ASSETS, CARDS, HERE, PAPER, RESAMPLE, S as REEL_SCALE, ease
+from render import lettering as make_lettering, paste as place_lettering
 
-WIDTH, HEIGHT, FPS, FRAMES = 1920, 1080, 30, 1266
+WIDTH, HEIGHT, FPS, FRAMES = 3840, 2160, 30, 1266
+SCALE = WIDTH / 1280
+TYPE_RATIO = SCALE / REEL_SCALE
 RUST, VERMILION, WHITE = (177, 52, 40), (206, 73, 52), (242, 235, 219)
 BLACK = (28, 20, 23)
 WORDS = {}
 for item in json.loads((HERE / "words.json").read_text(encoding="utf-8")):
     WORDS.setdefault(item["phrase"], []).append(item)
 PEOPLE = {card.key: card for card in CARDS}
-# Original 720 px plates, measured horizontal face center and eye level.
-FACES = {"levy": (366, 435, 303), "brown": (387, 461, 353),
-         "fischman": (347, 448, 218), "reisner": (378, 457, 268),
-         "haag": (387, 429, 353)}
+# Original RGB hearing photographs, framed across the right-hand page.
+# Each value gives the left crop, width of the crop, and source eye level.
+PHOTO_CROPS = {
+    "levy": (0, 675, 435), "brown": (53, 646, 461),
+    "fischman": (77, 555, 448), "reisner": (40, 636, 457),
+    "haag": (25, 663, 429),
+}
+PHOTO_LEFT = 737
 # The witness bank is an official native 1280x720 feed. The bank frame for
 # each shot is independent of the rebuilt Russian narration clock.
 WIDE_MARKS = ((545, 144, "03"), (730, 157, "02"), (880, 204, "01"),
@@ -33,6 +40,33 @@ WIDE_MARKS = ((545, 144, "03"), (730, 157, "02"), (880, 204, "01"),
 SCENES = (("levy", 210, 4), ("brown", 368, 7), ("fischman", 486, 9),
           ("reisner", 669, 13), ("haag", 940, 16))
 SURNAMES = {key: WORDS[phrase][-1]["frame"] for key, _, phrase in SCENES}
+
+
+def px(number):
+    return round(number*SCALE)
+
+
+@lru_cache(maxsize=240)
+def lettering(value, size, weight=850, color=PAPER, bg=None, tracking=0):
+    # The shared Montserrat rasterizer receives the final 4K pixel size.
+    sprite = make_lettering(value,size*TYPE_RATIO,weight,color,bg,tracking*TYPE_RATIO)
+    if bg is not None:
+        extra = (round(10*(SCALE-REEL_SCALE)),round(4*(SCALE-REEL_SCALE)))
+        sprite = ImageOps.expand(sprite,extra,fill=bg)
+    return sprite
+
+
+@lru_cache(maxsize=240)
+def fit(value, size, weight, color=PAPER, bg=None, maximum=1150, tracking=0):
+    sprite = lettering(value,size,weight,color,bg,tracking)
+    if sprite.width <= px(maximum):
+        return sprite
+    ratio = px(maximum)/sprite.width
+    return sprite.resize((px(maximum),max(1,round(sprite.height*ratio))),RESAMPLE)
+
+
+def paste(im, spr, x, y, opacity=1., anchor=.5):
+    place_lettering(im,spr,x*TYPE_RATIO,y*TYPE_RATIO,opacity,anchor)
 
 
 def rect(draw, box, color):
@@ -49,7 +83,7 @@ def onset(phrase, index):
     return WORDS[phrase][index]["frame"]
 
 
-def caption(im, n, phrase, layout, x=67, y=518, size=47, line=61, width=1130):
+def caption(im, n, phrase, layout, x=67, y=518, size=47, line=61, width=1130, color=WHITE):
     """Fixed line breaks prevent earlier words moving when the next word lands."""
     entries = WORDS[phrase]
     draw = ImageDraw.Draw(im)
@@ -70,7 +104,7 @@ def caption(im, n, phrase, layout, x=67, y=518, size=47, line=61, width=1130):
             line_size -= 1
         age = n - lit[-1]["frame"]
         dy = 1.6 * (1 - ease((age+1)/4))
-        text(im, used, x, y+line*row+dy, line_size, 820, WHITE, width)
+        text(im, used, x, y+line*row+dy, line_size, 820, color, width)
         if row == 0:
             rect(draw, (x-15, y+2, x-10, y+min(line_size*.71, 34)), VERMILION)
 
@@ -80,7 +114,8 @@ def field():
     src = Image.open(ASSETS / "cards/intertitle-texture.jpg").convert("L")
     gray = np.asarray(src.transpose(Image.Transpose.ROTATE_90).resize((WIDTH, HEIGHT), RESAMPLE),
                       dtype=np.float32)/65
-    y, x = np.mgrid[0:HEIGHT, 0:WIDTH].astype(np.float32)
+    y = np.arange(HEIGHT,dtype=np.float32)[:,None]
+    x = np.arange(WIDTH,dtype=np.float32)[None,:]
     light = np.exp(-((x/WIDTH-.63)**2/.27 + (y/HEIGHT-.39)**2/.63))
     rng = np.random.default_rng(99)
     grain = rng.normal(0, 1.7, gray.shape).astype(np.float32)
@@ -90,34 +125,64 @@ def field():
 
 
 @lru_cache(maxsize=10)
-def portrait(key, close=False):
-    plate = Image.open(ASSETS / f"cards/{key}-plate.jpg").convert("RGB")
-    mask = Image.open(ASSETS / f"cards/{key}-mask.png").convert("L")
-    cx, eyes, original_width = FACES[key]
-    scale = px(278 if close else 251) / original_width
-    size = tuple(round(v*scale) for v in plate.size)
-    rgb = np.asarray(plate.resize(size, RESAMPLE), dtype=np.float32)
-    # Light the warm official gallery portraits consistently against the velvet.
-    rgb = np.uint8(np.clip(rgb * np.array([1.025, .985, .955])+1.5, 0, 255))
-    alpha = np.asarray(mask.resize(size, Image.Resampling.BICUBIC)).copy()
-    # Dark suits at the extreme plate boundaries dissolve gently into the field.
-    xx = np.arange(size[0], dtype=np.float32)[None, :]
-    yy = np.arange(size[1], dtype=np.float32)[:, None]
-    shoulder = np.clip((yy-eyes*scale-65*scale)/(190*scale), 0, 1)
-    edge = np.clip(np.minimum(xx, size[0]-1-xx)/(45*scale), 0, 1)
-    alpha = np.uint8(alpha * (1-shoulder*(1-edge)))
-    color = Image.fromarray(rgb)
-    color.putalpha(Image.fromarray(alpha))
-    target_x = 967 if not close else 987
-    pos = (px(target_x)-round(cx*scale), px(220 if not close else 207)-round(eyes*scale))
-    return color, pos
+def photograph(key, close=False):
+    plate = Image.open(ASSETS / f"cards/4k/{key}-plate.jpg").convert("RGB")
+    occluder = Image.open(ASSETS / f"cards/{key}-mask.png").convert("L")
+    left, crop_width, eye_y = PHOTO_CROPS[key]
+    if close:
+        left += crop_width*.085
+        crop_width *= .83
+    panel_width = WIDTH - px(PHOTO_LEFT)
+    scale = panel_width / crop_width
+    # Extra room allows a slow drift inside a fixed rectangular print.
+    margin = px(10)
+    top = eye_y - px(211 if close else 219)/scale
+    box = (left-margin/scale, top-margin/scale,
+           left+crop_width+margin/scale, top+(HEIGHT+margin)/scale)
+    dims = (panel_width+2*margin, HEIGHT+2*margin)
+    # Constrain the overscan window to actual pixels at the plate boundary.
+    box = (max(0,box[0]),max(0,box[1]),min(occluder.width,box[2]),min(occluder.height,box[3]))
+    detail_scale = plate.width / occluder.width
+    if plate.height != round(occluder.height*detail_scale):
+        raise ValueError(f"{key}: the photograph and letter mask have different aspect ratios")
+    picture = plate.resize(dims,RESAMPLE,tuple(v*detail_scale for v in box))
+    matte = occluder.resize(dims,Image.Resampling.BICUBIC,box)
+    return picture, matte
+
+
+def mount_photograph(im, key, age, close):
+    picture, occluder = photograph(key, close)
+    panel_width = WIDTH - px(PHOTO_LEFT)
+    progress = min(1.,age/130)
+    x = px(3 + 12*progress)
+    y = px(3 + 9*progress)
+    box = (x,y,x+panel_width,y+HEIGHT)
+    im.paste(picture.crop(box),(px(PHOTO_LEFT),0))
+    rect(ImageDraw.Draw(im),(PHOTO_LEFT-2,0,PHOTO_LEFT,720),RUST)
+    return occluder.crop(box)
+
+
+def draw_surname(im, key, x, mask):
+    # The photograph stays entirely opaque. The matte affects only the alpha
+    # of the name glyphs that run into the subject on the photographic page.
+    spr = panorama_name(key)
+    alpha = spr.getchannel("A")
+    left, top = px(x), px(265)
+    mat_left = px(PHOTO_LEFT)
+    offset = max(0,mat_left-left)
+    if offset < spr.width:
+        part = (offset,0,spr.width,spr.height)
+        window = (left+offset-mat_left,top,left+spr.width-mat_left,top+spr.height)
+        ink = ImageChops.multiply(alpha.crop(part),ImageChops.invert(mask.crop(window)))
+        alpha.paste(ink,(offset,0))
+    im.paste(spr,(left,top),alpha)
 
 
 @lru_cache(maxsize=5)
 def panorama_name(key):
     # The long second line is set directly on the back plane behind the portrait.
     spr = lettering(PEOPLE[key].last, 180, 850, PAPER)
-    width = {"levy": 836, "brown": 837, "fischman": 829, "reisner": 836, "haag": 820}[key]
+    width = {"levy": 868, "brown": 868, "fischman": 853, "reisner": 862, "haag": 867}[key]
     return spr.resize((px(width), px(126 if len(PEOPLE[key].last) <= 5 else 110)), RESAMPLE)
 
 
@@ -125,28 +190,25 @@ def dossier(n, key, start, bio=None, recap=False, close=False):
     c = PEOPLE[key]
     im = field().copy()
     delay = n-start
-    enter = ease((delay+1)/7)
+    mask = mount_photograph(im,key,delay,close)
     draw = ImageDraw.Draw(im)
     text(im, "УРОВЕНЬ УГРОЗЫ", 68, 61, 15, 750, PAPER, tracking=1)
     for step in range(5):
         rect(draw, (69+step*30, 90, 92+step*30, 93),
              VERMILION if step < 6-c.rank else (101, 69, 69))
-    text(im, f"{c.rank:02d}", 233, 58, 24, 800, VERMILION)
+    text(im, f"{c.rank:02d}", 252, 58, 24, 800, VERMILION)
     if n >= SURNAMES[key] or recap:
         age = n-SURNAMES[key] if not recap else delay
-        paste(im, panorama_name(key), 57-16*(1-ease((age+1)/5)), 265, .98, 0)
+        draw_surname(im,key,57-16*(1-ease((age+1)/5)),mask)
     first_on = next(w["frame"] for w in WORDS[next(p for k, _, p in SCENES if k == key)]
                     if w["word"].upper().strip(".,") == c.first)
     if n >= first_on or recap:
         text(im, c.first, 66, 192, 49, 850, WHITE, 560, RUST)
-    sprite, (sx, sy) = portrait(key, close)
-    drift = min(1, delay/120)
-    im.paste(sprite, (sx+px(20*(1-enter)-6*drift), sy-px(3*drift)), sprite.getchannel("A"))
     if not recap and n >= SURNAMES[key]+5:
         text(im, c.role, 69, 437, 15, 750, PAPER, 610, tracking=.55)
     if bio:
         phrase, bounds, size = bio
-        caption(im, n, phrase, bounds, y=514, size=size, line=54, width=700)
+        caption(im, n, phrase, bounds, y=514, size=size, line=54, width=PHOTO_LEFT-67-18)
     return im
 
 
@@ -167,7 +229,7 @@ class Bank:
         return cv2.cvtColor(frame, cv2.COLOR_BGR2RGB)
 
 
-@lru_cache(maxsize=2)
+@lru_cache(maxsize=3)
 def bank(name):
     return Bank(ASSETS / "video" / (name+".mp4"))
 
@@ -184,13 +246,21 @@ def lower_scrim():
 
 
 def full_camera(im):
-    full = Image.fromarray(cv2.resize(im, (WIDTH, HEIGHT), interpolation=cv2.INTER_CUBIC))
+    if im.shape[:2] != (HEIGHT,WIDTH):
+        raise ValueError(f"Expected a reconstructed {WIDTH}×{HEIGHT} camera plate, got {im.shape[:2]}")
+    full = Image.fromarray(im)
     full.paste(BLACK, (0, 0, WIDTH, HEIGHT), lower_scrim())
     return full
 
 
+@lru_cache(maxsize=1)
+def hearing_indices():
+    return json.loads((ASSETS/"video/hearing-detail-4k.json").read_text(encoding="utf-8"))
+
+
 def native(n, index, phrase, lines, opening=False, markers=False, final=False):
-    im = full_camera(bank("hearing-wide").read(index))
+    enhanced_index = hearing_indices()[str(index)]
+    im = full_camera(bank("hearing-detail-4k").read(enhanced_index))
     draw = ImageDraw.Draw(im)
     if opening:
         # Four short corners pick out Huang without obscuring his expression.
@@ -252,9 +322,8 @@ def valley(n):
     if n < 1102:
         # Keep the location sign whole and give this dispatch its own wide spread.
         im = field().copy()
-        idx = min(1141,1101+n-1058)
-        shot = bank("inserts").read(idx)[190:989]
-        photo = Image.fromarray(cv2.resize(shot,(px(673),HEIGHT),interpolation=cv2.INTER_CUBIC))
+        shot = bank("valley-sign-4k").read(n-1058)
+        photo = Image.fromarray(cv2.resize(shot,(px(673),HEIGHT),interpolation=cv2.INTER_LANCZOS4))
         im.paste(photo,(px(607),0))
         rect(ImageDraw.Draw(im),(602,0,607,720),RUST)
         text(im,"ТАМ",67,161,45,800,WHITE)
@@ -263,10 +332,9 @@ def valley(n):
         if n>=onset(18,2):
             text(im,"ДОЛИНА",61,354,104,880,VERMILION,505)
         return im
-    idx = 1149+n-1102
-    shot = bank("inserts").read(idx)[320:725]
+    shot = bank("valley-pan-4k").read(n-1102)
     im = full_camera(shot)
-    caption(im,n,19,[(0,3)],y=576,size=53)
+    caption(im,n,19,[(0,3)],y=90,size=53,color=BLACK)
     return im
 
 
@@ -305,7 +373,19 @@ def compose(n):
         im=dossier(n,names[section],1147+section*12,(20,[(0,3),(3,6)],40),recap=True)
     else:
         im=native(n,2065+n-1208,20,[(6,8),(8,10)],final=True)
-    return apply_halftone(im,n,.98)
+    return print_screen(im,n)
+
+
+def print_screen(im, n):
+    # Preserve the physical dot pitch at 4K. The 1080px source print screen
+    # repeats every 153 px; seven periods line up exactly between the bands.
+    stride = 7*153
+    for top in range(0,HEIGHT,stride):
+        strip = im.crop((0,top,WIDTH,top+1080))
+        shaded = apply_halftone(strip,n,.98)
+        used = min(stride,HEIGHT-top)
+        im.paste(shaded.crop((0,0,WIDTH,used)),(0,top))
+    return im
 
 
 def render(out):
@@ -321,7 +401,7 @@ def render(out):
              "-s",f"{WIDTH}x{HEIGHT}","-r",str(FPS),"-i","pipe:0","-i",str(ASSETS/"audio/speech.flac"),
              "-i",str(ASSETS/"audio/fx.flac"),"-filter_complex",filt,"-map","0:v","-map","[a]",
              "-vf","scale=out_color_matrix=bt709:out_range=tv,format=yuv420p",
-             "-c:v","libx264","-preset","veryfast","-crf","17","-threads","5",
+             "-c:v","libx264","-preset","veryfast","-crf","16","-threads","6",
              "-color_primaries","bt709","-colorspace","bt709","-color_trc","bt709",
              "-c:a","aac","-b:a","256k","-ar","48000","-ac","2","-movflags","+faststart",str(dest)]
         proc=subprocess.Popen(cmd,stdin=subprocess.PIPE)

@@ -501,14 +501,13 @@ def red_wipe(im,age):
 
 @lru_cache(maxsize=1)
 def brand_type():
-    return (lettering("NIKITA.SHORTS",41,760,(215,201,196),tracking=4.0),
-            lettering("@nikita.shorts",27,560,(192,173,165),tracking=1.1))
+    return lettering("@nikita.shorts",41,760,(215,201,196),tracking=2.7)
 
 
 def draw_brand(im,age,x=305,y=732,scale=.77):
     if age<0:
         return
-    name,handle=brand_type()
+    name=brand_type()
     p=ease((age+1)/10)
     paste(im,name,x,y+5*(1-p),p,scale=scale)
     widths=(35,102,156,196,221,240,248,252,254)
@@ -516,9 +515,7 @@ def draw_brand(im,age,x=305,y=732,scale=.77):
     color=(164,60,49)
     stroke=Image.new("RGBA",(max(1,px(half*2)),max(1,px(3.5*scale))),color)
     paste(im,stroke,x,y+49*scale,p)
-    if age>=6:
-        q=ease((age-5)/10)
-        paste(im,handle,x,y+71*scale+3*(1-q),q,scale=scale)
+
 
 
 def cta(vid,n):
