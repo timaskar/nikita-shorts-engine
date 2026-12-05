@@ -19,6 +19,31 @@ RATE = 48000
 FPS = 30
 
 
+def synth(script, dest, model_dir, threads):
+    phrases = read_phrases(script)
+    groups = {}
+    for i, phrase in enumerate(phrases, 1):
+        speed = float(phrase.get('synthesis_speed', 1))
+        if not .6 <= speed <= 1.6:
+            raise ValueError(f'Invalid synthesis speed for phrase {phrase["id"]}')
+        groups.setdefault(speed, []).append({**phrase,'seed':phrase.get('seed',128+i)})
+    dest.mkdir(parents=True, exist_ok=True)
+    run = Path(tempfile.mkdtemp(prefix='render-', dir=dest))
+    generated = {}
+    for i, (speed, group) in enumerate(groups.items(), 1):
+        subset = run / f'group-{i}.json'
+        folder = run / f'group-{i}'
+        write_json(subset, group)
+        command = [sys.executable, str(ROOT/'engine/voice.py'), str(subset), str(folder),
+                   '--speed', str(speed), '--candidates', '4', '--threads', str(threads)]
+        if model_dir:
+            command.extend(['--model-dir', str(model_dir)])
+        subprocess.run(command, check=True)
+        for entry in read_phrases(folder/'manifest.json'):
+            generated[entry['id']] = {**entry,'wav':relative_path(folder/entry['wav'],dest)}
+    write_json(dest/'manifest.json', [generated[p['id']] for p in phrases])
+
+
 def fit(manifest, dest, seconds, chapter_ends):
     phrases = read_phrases(manifest)
     if len(phrases) < 2 or not (np.isfinite(seconds) and seconds > 0):
@@ -183,13 +208,16 @@ def join(clock_path, aligned, dest, script):
 if __name__ == '__main__':
     parser = argparse.ArgumentParser(description=__doc__)
     sub = parser.add_subparsers(dest='command', required=True)
+    p = sub.add_parser('synth'); p.add_argument('script', type=Path); p.add_argument('dest', type=Path)
+    p.add_argument('--model-dir', type=Path); p.add_argument('--threads', type=int, default=4)
     p = sub.add_parser('fit'); p.add_argument('manifest', type=Path); p.add_argument('dest', type=Path)
     p.add_argument('--seconds', default=480., type=float); p.add_argument('--chapter-ends', nargs='*', default=[])
     p = sub.add_parser('join'); p.add_argument('clock', type=Path); p.add_argument('aligned', type=Path); p.add_argument('dest', type=Path)
     p.add_argument('--script', type=Path, help='script with chapter titles and IDs')
     args = parser.parse_args()
     try:
-        if args.command == 'fit': fit(args.manifest, args.dest, args.seconds, set(args.chapter_ends))
+        if args.command == 'synth': synth(args.script, args.dest, args.model_dir, args.threads)
+        elif args.command == 'fit': fit(args.manifest, args.dest, args.seconds, set(args.chapter_ends))
         else: join(args.clock, args.aligned, args.dest, args.script)
     except (ValueError, KeyError, OSError) as exc:
         parser.exit(1, f'narration: {exc}\n')

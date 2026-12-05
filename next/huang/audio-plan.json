@@ -1,0 +1,102 @@
+{
+  "duration": 480,
+  "crossfade": 2.5,
+  "music": [
+    {
+      "file": "audio/sources/unsolved-investigation.flac",
+      "in": 0,
+      "duration": 46,
+      "gain_db": 4
+    },
+    {
+      "file": "audio/sources/moil.mp3",
+      "in": 0.5,
+      "duration": 144,
+      "gain_db": -1.5
+    },
+    {
+      "file": "audio/sources/pondering-the-cosmos.mp3",
+      "in": 8,
+      "duration": 236,
+      "gain_db": 1
+    },
+    {
+      "file": "audio/sources/moil.mp3",
+      "in": 141,
+      "duration": 40,
+      "gain_db": -1.5
+    },
+    {
+      "file": "audio/sources/unsolved-investigation.flac",
+      "in": 24,
+      "duration": 24,
+      "gain_db": 4
+    }
+  ],
+  "effects": [
+    {
+      "chapter": 1,
+      "offset": 0.105,
+      "file": "audio/sources/camera-shutter.mp3",
+      "in": 0.045,
+      "duration": 0.23,
+      "gain_db": -20
+    },
+    {
+      "chapter": 2,
+      "offset": -0.12,
+      "file": "audio/sources/book-drop.mp3",
+      "in": 0.01,
+      "duration": 0.31,
+      "gain_db": -22
+    },
+    {
+      "chapter": 3,
+      "offset": -0.13,
+      "file": "audio/sources/bamboo-swing-24.mp3",
+      "in": 0.13,
+      "duration": 0.34,
+      "gain_db": -20
+    },
+    {
+      "chapter": 4,
+      "offset": -0.14,
+      "file": "audio/sources/bamboo-swing.mp3",
+      "in": 0.01,
+      "duration": 0.29,
+      "gain_db": -21
+    },
+    {
+      "chapter": 5,
+      "offset": -0.13,
+      "file": "audio/sources/bamboo-swing-24.mp3",
+      "in": 0.12,
+      "duration": 0.34,
+      "gain_db": -22
+    },
+    {
+      "chapter": 6,
+      "offset": -0.13,
+      "file": "audio/sources/camera-shutter.mp3",
+      "in": 0.07,
+      "duration": 0.15,
+      "gain_db": -24
+    },
+    {
+      "chapter": 7,
+      "offset": -0.14,
+      "file": "audio/sources/book-drop.mp3",
+      "in": 0.006,
+      "duration": 0.33,
+      "gain_db": -22
+    },
+    {
+      "chapter": 8,
+      "offset": -0.13,
+      "file": "audio/sources/bamboo-swing-24.mp3",
+      "in": 0.14,
+      "duration": 0.33,
+      "gain_db": -21
+    }
+  ]
+}

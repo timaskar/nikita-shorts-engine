@@ -35,7 +35,7 @@ def configure(directory):
     CALLOUTS={int(k):v for k,v in PROJECT.get("calls",{}).items()}
     ANCHORS={int(k):tuple(v) for k,v in PROJECT.get("anchors",{}).items()}
     CUES={int(k):v for k,v in PROJECT.get("cues",{}).items()}
-    DEFAULT_WORK=Path("/private/tmp")/(PROJECT["slug"]+"-cut")/"work"
+    DEFAULT_WORK=Path(tempfile.gettempdir())/(PROJECT["slug"]+"-cut")/"work"
 
 
 def read(path):
@@ -184,15 +184,42 @@ def plan(timeline=None, words=None):
     media=source_records()
     usage,path_usage=Counter(),Counter()
     recent,windows=[],defaultdict(list)
-    real=[a for a in media if a["type"]=="video" and a.get("kind") in ("footage","observation","documentary","archive")]
+    real=[a for a in media if a["type"]=="video" and a.get("kind") in ("footage","observation","documentary","archive","technical_footage")]
     for ix,s in enumerate(segments):
         line,ch=s["line"],s["chapter"]
         seconds=(s["end"]-s["start"])/FPS
         pool=media
+        if PROJECT["slug"]=="huang":
+            person_for_line={8:"levy",9:"brown",11:"fischman",12:"reisner",13:"haag"}
+            person=person_for_line.get(line)
+            # Never illustrate one lawyer's career with another lawyer's face.
+            pool=[a for a in media if not a.get("person")]
+            featured={17:"denny-1",18:"denny-1",21:"geforce256-1",23:"gpu-die-1",
+                      24:"gpu-die-2",26:"gtx580-1",27:"gtx580-1",31:"ames-3",40:"oath-wide"}
+            if s["part"]==1 and line in featured:
+                matched=[a for a in pool if a["id"]==featured[line]]
+                if matched:pool=matched
+            if line in (21,26,27):
+                # Modern unboxing is not archival evidence of either historical board.
+                pool=[a for a in pool if not a["id"].startswith("gaming-")]
+            if person and s["part"]==1:
+                wanted=[a for a in media if a.get("person")==person]
+                if wanted:pool=wanted
+            if line in (36,37,38,39,41,42):
+                relevant={"warren","huang-response","huang-hands","opening-address","opening-papers","oath-wide"}
+                if line in (37,39,41):relevant-={"warren"}
+                if line==36 and s["part"] in (0,1):relevant={"warren"}
+                candidates=[a for a in pool if a["id"] in relevant and ch in a["chapters"]]
+                if candidates:pool=candidates
         if s["layout"]=="diagram" and real:
-            # Ground observatories, laboratory operations and mission footage remain
-            # visible under the transparent, native-resolution scientific line work.
-            pool=[dict(a,chapters=[ch]) for a in real]
+            local=[a for a in real if ch in a["chapters"]]
+            pool=[dict(a,chapters=[ch]) for a in (local or real)]
+            if PROJECT["slug"]=="huang":
+                pinned={4:["oath-wide","opening-address"],7:["oath-wide","opening-papers"],
+                        17:["denny","huang-hands","diner"],30:["ames","lab","server","gpu"],
+                        34:["chip","wafer","manufact","huang-hands"],39:["huang-response","huang-hands"]}
+                candidates=[a for a in pool if any(w in a["id"] for w in pinned.get(line,()))]
+                if candidates:pool=candidates
         if PROJECT['slug']=='gaia' and line==1 and s["part"]==0:
             specific=[a for a in media if a["id"]=="spacecraft-cleanroom"]
             if specific:pool=specific
@@ -215,10 +242,19 @@ def plan(timeline=None, words=None):
         words=by_line[line]
         match=next((w for w in words if any(w["word"].casefold().replace("ё","е").startswith(p)
                    for p in ANCHORS.get(line,()))),None)
-        target=match["frame"] if match else (choices[0]["start"]+choices[-1]["end"])*.5
-        use=min(choices,key=lambda s: abs(s["start"]+.22*(s["end"]-s["start"])-target))
+        if match:
+            target=match["frame"]
+            available=[s for s in choices if s["start"]<=target<s["end"]-13]
+            if not available:
+                # The document or chapter already owns this utterance. Do not
+                # show its number over a different, unsynchronised sentence.
+                continue
+            use=available[0]
+        else:
+            use=choices[len(choices)//2]
+            target=use["start"]+4
         use["layout"]="figure" if call[0] else "feature"
-        use["cue"]=max(0,min((target-use["start"])/FPS,(use["end"]-use["start"])/FPS*.43))
+        use["cue"]=(target-use["start"])/FPS
     if PROJECT["slug"]=="huang":
         opening=[s for s in segments if s["line"]==1]
         opening[0].update(layout="huang_hook",end=opening[-1]["end"],words=by_line[1])
@@ -353,6 +389,10 @@ def write_ass(s, file):
             add(wrap(label,22,810,600),1827,944,22,600,PAPER,align=3)
         if credit:
             add(wrap(credit,16,850,500),1827,1009,16,500,"C8C5C3",align=3)
+    if layout=="diagram" and PROJECT["slug"]=="huang":
+        location=str(s["source"].get("label",""))
+        if location:
+            add(wrap("Архивный фон · "+location,19,580,600),80,1009,19,600,"D9D0C8",align=1)
     # A single subdued author mark is shared by all layouts.
     add("@nikita.shorts",1827,70,23,620,"CCC3C1",align=9,fade=False)
     head="""[Script Info]
@@ -446,7 +486,7 @@ def encode_shot(index,s,work,name):
         if layout=="huang_hook":
             archive_module().hook_clip(tmp,s["words"],n,encoder_flags(name))
         else:
-            archive_module().dossier_clip(tmp,s["person"],n,encoder_flags(name),s.get("role",""))
+            archive_module().dossier_clip(tmp,s["source"],n,encoder_flags(name))
     else:
         encode_ffmpeg(index,s,work,name,tmp)
     actual=read_video_frames(tmp)
@@ -479,6 +519,8 @@ def encode_ffmpeg(index,s,work,name,tmp):
         scale=f"scale={box}:force_original_aspect_ratio=increase:flags=lanczos,crop={box}"
     if a["type"]=="video":
         pic=f"[0:v]fps=30,{scale},setsar=1,trim=end_frame={n},setpts=PTS-STARTPTS"
+        if layout=="diagram" and PROJECT["slug"]=="huang":
+            pic+=f",zoompan=z='1.44+.012*on/{max(n-1,1)}':x='(iw-iw/zoom)*.95':y='(ih-ih/zoom)*.32':d=1:s={target_w}x{HEIGHT}:fps=30"
         if layout!="diagram" and n>=56 and index%3!=1:
             # A change in scale on an actual spoken word creates a second
             # editorial accent inside the archival shot.
@@ -492,12 +534,13 @@ def encode_ffmpeg(index,s,work,name,tmp):
         pic=(f"[0:v]{scale},zoompan=z='{z}':x='(iw-iw/zoom)*{horiz}':"
              f"y='(ih-ih/zoom)*.46':d={n}:s={target_w}x{HEIGHT}:fps=30,setsar=1")
     if PROJECT["slug"]=="huang":
-        pic+=",eq=contrast=1.035:saturation=.91:brightness=-.006"
+        pic+=",eq=contrast=1.035:saturation=.91:brightness=-.006:gamma_r=1.022:gamma_b=.981"
     if overlay=="spread":
         pic+=f",pad={WIDTH}:{HEIGHT}:{WIDTH-target_w}:0:color=0x2d1f25"
     filt=pic+"[moving];[moving][1:v]overlay=0:0:eof_action=repeat:format=yuv420"
     if layout=="diagram":
-        filt+=",drawbox=x=0:y=0:w=iw:h=ih:c=0x171018@0.67:t=fill[under];"
+        veil=.38 if PROJECT["slug"]=="huang" else .67
+        filt+=f",drawbox=x=0:y=0:w=iw:h=ih:c=0x171018@{veil}:t=fill[under];"
         if s["diagram_start"]==s["start"]:
             filt+=(f"[2:v]loop=loop={n-1}:size=1:start=0,setpts=N/(30*TB),fps=30,format=rgba,"
                    "fade=t=in:st=0:d=0.16:alpha=1[art];[under][art]")
@@ -530,8 +573,13 @@ def ensure_segment(i,s,work,encoder):
     stamp_file=work/f"s{i:03}.sha"
     a=s["source"]["file"]
     stat=a.stat()
-    key=hashlib.sha256(json.dumps([Path(__file__).read_text(encoding="utf-8"),encoder,s,
-              stat.st_size,stat.st_mtime_ns],default=str,sort_keys=True,ensure_ascii=False).encode()).hexdigest()
+    dependencies=[Path(__file__).read_text(encoding="utf-8")]
+    if s["layout"] in ("huang_hook","portrait"):
+        dependencies.append((HERE/"archive.py").read_text(encoding="utf-8"))
+    if s.get("diagram_path"):
+        f=s["diagram_path"].stat()
+        dependencies.append((f.st_size,f.st_mtime_ns))
+    key=hashlib.sha256(json.dumps([dependencies,encoder,s,stat.st_size,stat.st_mtime_ns],default=str,sort_keys=True,ensure_ascii=False).encode()).hexdigest()
     if target.exists() and stamp_file.exists() and stamp_file.read_text()==key:
         return target
     file=encode_shot(i,s,work,encoder)
@@ -541,14 +589,15 @@ def ensure_segment(i,s,work,encoder):
 
 def mux(work,segments,chapters):
     concat=work/"concat.txt"
-    concat.write_text("".join(f"file 's{i:03}.mp4'\n" for i in range(len(segments))))
+    concat.write_text("".join(f"file 's{i:03}.mp4'\nduration {(seg['end']-seg['start'])/FPS:.9f}\n" for i,seg in enumerate(segments)))
     silent=work/"picture.mp4"
     subprocess.run(["ffmpeg","-v","error","-y","-f","concat","-safe","0","-i",str(concat),
-                    "-map","0:v","-c","copy","-tag:v","hvc1","-movflags","+faststart",str(silent)],check=True)
+                    "-map","0:v","-c","copy","-bsf:v","hevc_metadata=colour_primaries=1:transfer_characteristics=1:matrix_coefficients=1:sample_aspect_ratio=1/1",
+                    "-tag:v","hvc1","-color_primaries","bt709","-colorspace","bt709","-color_trc","bt709","-movflags","+faststart",str(silent)],check=True)
     if read_video_frames(silent)!=FRAMES:
         raise ValueError("The picture master does not contain 14400 frames")
     meta=work/"chapters.txt"
-    rows=[";FFMETADATA1","title="+PROJECT["title"]+""]
+    rows=[";FFMETADATA1","title="+PROJECT["title"]]
     for row in chapters.values():
         rows+=["[CHAPTER]","TIMEBASE=1/1000",f"START={round(float(row['start'])*1000)}",
                f"END={round(float(row['end'])*1000)}","title="+row["title"]]
@@ -566,7 +615,7 @@ def mux(work,segments,chapters):
                         "-map_metadata","3","-map_chapters","3","-c:v","copy","-tag:v","hvc1",
                         "-c:a","aac","-b:a","208k","-ar","48000","-ac","2","-c:s","mov_text",
                         "-metadata:s:s:0","language=rus","-disposition:s:0","0","-t","480",
-                        "-movflags","+faststart",str(tmp)],check=True)
+                        "-movie_timescale","1000","-movflags","+faststart",str(tmp)],check=True)
         if read_video_frames(tmp)!=FRAMES:
             raise ValueError(f"Incomplete mux in {variant}")
         os.replace(tmp,dest)
@@ -581,11 +630,18 @@ def main(directory):
     parser.add_argument("--encoder",choices=("auto","hardware","software"),default="auto")
     parser.add_argument("--jobs",type=int,default=2)
     parser.add_argument("--plan-only",action="store_true")
+    parser.add_argument("--mux-only",action="store_true",help="Repackage existing shot files using their saved exact edit list")
     parser.add_argument("--range",nargs=2,type=int,metavar=("FIRST","LAST"),
                         help="Render selected shot indices (inclusive) without muxing")
     args=parser.parse_args()
     work=args.work.resolve()
     work.mkdir(parents=True,exist_ok=True)
+    if args.mux_only:
+        segments=read(work/"edit-plan.json")
+        chapters={int(c["id"]):c for c in read(HERE/"timeline.json")["chapters"]}
+        for path in mux(work,segments,chapters):
+            print(path,flush=True)
+        return
     segments,chapters=plan()
     (work/"edit-plan.json").write_text(json.dumps(segments,default=str,ensure_ascii=False,indent=2),encoding="utf-8")
     print(f"{len(segments)} shots, {len(set(s['source']['id'] for s in segments))} distinct source records",flush=True)

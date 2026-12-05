@@ -1,0 +1,1831 @@
+{
+  "fps": 30,
+  "frames": 14400,
+  "cuts": [
+    {
+      "start": 0,
+      "end": 286,
+      "line": 1,
+      "chapter": 1,
+      "layout": "huang_hook",
+      "source": "Кадры присяги и свидетельского места; последовательность в archive.py."
+    },
+    {
+      "start": 286,
+      "end": 362,
+      "line": 2,
+      "chapter": 1,
+      "layout": "figure",
+      "source": "assets/hearing-questions-a.mp4",
+      "source_id": "hearing-questions-a-1",
+      "source_start_seconds": 2.52078
+    },
+    {
+      "start": 362,
+      "end": 432,
+      "line": 2,
+      "chapter": 1,
+      "layout": "film",
+      "source": "assets/hearing-questions-b.mp4",
+      "source_id": "hearing-questions-b-1",
+      "source_start_seconds": 2.54431
+    },
+    {
+      "start": 432,
+      "end": 500,
+      "line": 2,
+      "chapter": 1,
+      "layout": "film",
+      "source": "assets/hearing-questions-d.mp4",
+      "source_id": "hearing-questions-d-1",
+      "source_start_seconds": 2.55216
+    },
+    {
+      "start": 500,
+      "end": 573,
+      "line": 2,
+      "chapter": 1,
+      "layout": "film",
+      "source": "assets/hearing-intro.mp4",
+      "source_id": "hearing-intro-1",
+      "source_start_seconds": 2.17961
+    },
+    {
+      "start": 573,
+      "end": 642,
+      "line": 2,
+      "chapter": 1,
+      "layout": "film",
+      "source": "assets/hearing-questions-c.mp4",
+      "source_id": "hearing-questions-c-1",
+      "source_start_seconds": 2.54824
+    },
+    {
+      "start": 642,
+      "end": 714,
+      "line": 3,
+      "chapter": 1,
+      "layout": "film",
+      "source": "assets/oath-sequence.mp4",
+      "source_id": "opening-address",
+      "source_start_seconds": 64.92353
+    },
+    {
+      "start": 714,
+      "end": 798,
+      "line": 3,
+      "chapter": 1,
+      "layout": "film",
+      "source": "assets/huang-speaking.mp4",
+      "source_id": "huang-hands",
+      "source_start_seconds": 7.04941
+    },
+    {
+      "start": 798,
+      "end": 870,
+      "line": 3,
+      "chapter": 1,
+      "layout": "film",
+      "source": "assets/hearing-before-oath.mp4",
+      "source_id": "before-oath",
+      "source_start_seconds": 13.51
+    },
+    {
+      "start": 870,
+      "end": 954,
+      "line": 3,
+      "chapter": 1,
+      "layout": "film",
+      "source": "assets/oath-sequence.mp4",
+      "source_id": "opening-papers",
+      "source_start_seconds": 37.82941
+    },
+    {
+      "start": 954,
+      "end": 1018,
+      "line": 4,
+      "chapter": 1,
+      "layout": "film",
+      "source": "assets/hearing-questions-c.mp4",
+      "source_id": "hearing-questions-c-1",
+      "source_start_seconds": 21.18471
+    },
+    {
+      "start": 1018,
+      "end": 1090,
+      "line": 4,
+      "chapter": 1,
+      "layout": "diagram",
+      "source": "assets/oath-sequence.mp4",
+      "source_id": "opening-address",
+      "source_start_seconds": 62.13882,
+      "overlay": "assets/diagrams/dates-overlay.png"
+    },
+    {
+      "start": 1090,
+      "end": 1161,
+      "line": 4,
+      "chapter": 1,
+      "layout": "diagram",
+      "source": "assets/oath-sequence.mp4",
+      "source_id": "oath-wide",
+      "source_start_seconds": 8.87745,
+      "overlay": "assets/diagrams/dates-overlay.png"
+    },
+    {
+      "start": 1161,
+      "end": 1237,
+      "line": 4,
+      "chapter": 1,
+      "layout": "feature",
+      "source": "assets/hearing-questions-d.mp4",
+      "source_id": "hearing-questions-d-1",
+      "source_start_seconds": 0.0
+    },
+    {
+      "start": 1237,
+      "end": 1298,
+      "line": 4,
+      "chapter": 1,
+      "layout": "film",
+      "source": "assets/hearing-questions-a.mp4",
+      "source_id": "hearing-questions-a-1",
+      "source_start_seconds": 10.96333
+    },
+    {
+      "start": 1298,
+      "end": 1379,
+      "line": 5,
+      "chapter": 1,
+      "layout": "film",
+      "source": "assets/hearing-questions-b.mp4",
+      "source_id": "hearing-questions-b-1",
+      "source_start_seconds": 18.75882
+    },
+    {
+      "start": 1379,
+      "end": 1443,
+      "line": 5,
+      "chapter": 1,
+      "layout": "film",
+      "source": "assets/warren-speaking.mp4",
+      "source_id": "warren",
+      "source_start_seconds": 3.25608
+    },
+    {
+      "start": 1443,
+      "end": 1517,
+      "line": 5,
+      "chapter": 1,
+      "layout": "feature",
+      "source": "assets/hearing-intro.mp4",
+      "source_id": "hearing-intro-1",
+      "source_start_seconds": 11.96627
+    },
+    {
+      "start": 1517,
+      "end": 1588,
+      "line": 5,
+      "chapter": 1,
+      "layout": "film",
+      "source": "assets/oath-sequence.mp4",
+      "source_id": "chair-scott",
+      "source_start_seconds": 14.79598
+    },
+    {
+      "start": 1588,
+      "end": 1669,
+      "line": 5,
+      "chapter": 1,
+      "layout": "film",
+      "source": "assets/huang-speaking.mp4",
+      "source_id": "huang-response",
+      "source_start_seconds": 15.00706
+    },
+    {
+      "start": 1669,
+      "end": 1749,
+      "line": 6,
+      "chapter": 2,
+      "layout": "chapter",
+      "source": "assets/kennedy-question.mp4",
+      "source_id": "kennedy",
+      "source_start_seconds": 3.5698
+    },
+    {
+      "start": 1749,
+      "end": 1818,
+      "line": 6,
+      "chapter": 2,
+      "layout": "film",
+      "source": "assets/hearing-questions-a.mp4",
+      "source_id": "hearing-questions-a-1",
+      "source_start_seconds": 5.09647
+    },
+    {
+      "start": 1818,
+      "end": 1893,
+      "line": 6,
+      "chapter": 2,
+      "layout": "film",
+      "source": "assets/kennedy-question.mp4",
+      "source_id": "kennedy",
+      "source_start_seconds": 6.92471
+    },
+    {
+      "start": 1893,
+      "end": 1967,
+      "line": 6,
+      "chapter": 2,
+      "layout": "film",
+      "source": "assets/hearing-questions-c.mp4",
+      "source_id": "hearing-questions-c-1",
+      "source_start_seconds": 18.33255
+    },
+    {
+      "start": 1967,
+      "end": 2051,
+      "line": 7,
+      "chapter": 2,
+      "layout": "figure",
+      "source": "assets/huang-speaking.mp4",
+      "source_id": "huang-hands",
+      "source_start_seconds": 2.76941
+    },
+    {
+      "start": 2051,
+      "end": 2127,
+      "line": 7,
+      "chapter": 2,
+      "layout": "film",
+      "source": "assets/hearing-before-oath.mp4",
+      "source_id": "before-oath",
+      "source_start_seconds": 13.0
+    },
+    {
+      "start": 2127,
+      "end": 2211,
+      "line": 7,
+      "chapter": 2,
+      "layout": "diagram",
+      "source": "assets/oath-sequence.mp4",
+      "source_id": "opening-papers",
+      "source_start_seconds": 26.49941,
+      "overlay": "assets/diagrams/counsel-overlay.png"
+    },
+    {
+      "start": 2211,
+      "end": 2282,
+      "line": 7,
+      "chapter": 2,
+      "layout": "diagram",
+      "source": "assets/oath-sequence.mp4",
+      "source_id": "oath-wide",
+      "source_start_seconds": 5.68157,
+      "overlay": "assets/diagrams/counsel-overlay.png"
+    },
+    {
+      "start": 2282,
+      "end": 2374,
+      "line": 8,
+      "chapter": 2,
+      "layout": "film",
+      "source": "assets/hearing-questions-b.mp4",
+      "source_id": "hearing-questions-b-1",
+      "source_start_seconds": 15.36275
+    },
+    {
+      "start": 2374,
+      "end": 2449,
+      "line": 8,
+      "chapter": 2,
+      "layout": "portrait",
+      "source": "assets/portraits/senate-row.jpg",
+      "person": "levy"
+    },
+    {
+      "start": 2449,
+      "end": 2538,
+      "line": 8,
+      "chapter": 2,
+      "layout": "film",
+      "source": "assets/kennedy-question.mp4",
+      "source_id": "kennedy",
+      "source_start_seconds": 9.58471
+    },
+    {
+      "start": 2538,
+      "end": 2624,
+      "line": 8,
+      "chapter": 2,
+      "layout": "film",
+      "source": "assets/warren-speaking.mp4",
+      "source_id": "warren",
+      "source_start_seconds": 5.09333
+    },
+    {
+      "start": 2624,
+      "end": 2694,
+      "line": 9,
+      "chapter": 2,
+      "layout": "film",
+      "source": "assets/hearing-intro.mp4",
+      "source_id": "hearing-intro-1",
+      "source_start_seconds": 7.12196
+    },
+    {
+      "start": 2694,
+      "end": 2779,
+      "line": 9,
+      "chapter": 2,
+      "layout": "portrait",
+      "source": "assets/portraits/senate-row.jpg",
+      "person": "brown"
+    },
+    {
+      "start": 2779,
+      "end": 2841,
+      "line": 9,
+      "chapter": 2,
+      "layout": "film",
+      "source": "assets/hearing-questions-d.mp4",
+      "source_id": "hearing-questions-d-1",
+      "source_start_seconds": 5.15137
+    },
+    {
+      "start": 2841,
+      "end": 2928,
+      "line": 9,
+      "chapter": 2,
+      "layout": "film",
+      "source": "assets/huang-speaking.mp4",
+      "source_id": "huang-hands",
+      "source_start_seconds": 0.0
+    },
+    {
+      "start": 2928,
+      "end": 2997,
+      "line": 9,
+      "chapter": 2,
+      "layout": "film",
+      "source": "assets/hearing-before-oath.mp4",
+      "source_id": "before-oath",
+      "source_start_seconds": 13.61
+    },
+    {
+      "start": 2997,
+      "end": 3078,
+      "line": 10,
+      "chapter": 2,
+      "layout": "film",
+      "source": "assets/hearing-intro.mp4",
+      "source_id": "hearing-intro-1",
+      "source_start_seconds": 14.50059
+    },
+    {
+      "start": 3078,
+      "end": 3153,
+      "line": 10,
+      "chapter": 2,
+      "layout": "film",
+      "source": "assets/hearing-questions-a.mp4",
+      "source_id": "hearing-questions-a-1",
+      "source_start_seconds": 13.88588
+    },
+    {
+      "start": 3153,
+      "end": 3236,
+      "line": 10,
+      "chapter": 2,
+      "layout": "film",
+      "source": "assets/hearing-questions-c.mp4",
+      "source_id": "hearing-questions-c-1",
+      "source_start_seconds": 4.98667
+    },
+    {
+      "start": 3236,
+      "end": 3311,
+      "line": 10,
+      "chapter": 2,
+      "layout": "film",
+      "source": "assets/huang-speaking.mp4",
+      "source_id": "huang-response",
+      "source_start_seconds": 17.72471
+    },
+    {
+      "start": 3311,
+      "end": 3396,
+      "line": 10,
+      "chapter": 2,
+      "layout": "feature",
+      "source": "assets/hearing-questions-d.mp4",
+      "source_id": "hearing-questions-d-1",
+      "source_start_seconds": 16.77706
+    },
+    {
+      "start": 3396,
+      "end": 3468,
+      "line": 11,
+      "chapter": 3,
+      "layout": "chapter",
+      "source": "assets/huang-tech.mp4",
+      "source_id": "huang-tech-2",
+      "source_start_seconds": 33.78471
+    },
+    {
+      "start": 3468,
+      "end": 3530,
+      "line": 11,
+      "chapter": 3,
+      "layout": "portrait",
+      "source": "assets/portraits/senate-row.jpg",
+      "person": "fischman"
+    },
+    {
+      "start": 3530,
+      "end": 3609,
+      "line": 11,
+      "chapter": 3,
+      "layout": "film",
+      "source": "assets/huang-tech.mp4",
+      "source_id": "huang-tech-1",
+      "source_start_seconds": 24.83686
+    },
+    {
+      "start": 3609,
+      "end": 3685,
+      "line": 11,
+      "chapter": 3,
+      "layout": "film",
+      "source": "assets/hearing-questions-b.mp4",
+      "source_id": "hearing-questions-b-1",
+      "source_start_seconds": 6.93216
+    },
+    {
+      "start": 3685,
+      "end": 3755,
+      "line": 11,
+      "chapter": 3,
+      "layout": "film",
+      "source": "assets/huang-tech.mp4",
+      "source_id": "huang-tech-2",
+      "source_start_seconds": 53.32471
+    },
+    {
+      "start": 3755,
+      "end": 3827,
+      "line": 12,
+      "chapter": 3,
+      "layout": "film",
+      "source": "assets/oath-sequence.mp4",
+      "source_id": "opening-address",
+      "source_start_seconds": 53.78471
+    },
+    {
+      "start": 3827,
+      "end": 3907,
+      "line": 12,
+      "chapter": 3,
+      "layout": "portrait",
+      "source": "assets/portraits/senate-row.jpg",
+      "person": "reisner"
+    },
+    {
+      "start": 3907,
+      "end": 3994,
+      "line": 12,
+      "chapter": 3,
+      "layout": "film",
+      "source": "assets/huang-tech.mp4",
+      "source_id": "huang-tech-1",
+      "source_start_seconds": 21.63765
+    },
+    {
+      "start": 3994,
+      "end": 4062,
+      "line": 12,
+      "chapter": 3,
+      "layout": "film",
+      "source": "assets/huang-speaking.mp4",
+      "source_id": "huang-response",
+      "source_start_seconds": 20.32294
+    },
+    {
+      "start": 4062,
+      "end": 4131,
+      "line": 13,
+      "chapter": 3,
+      "layout": "film",
+      "source": "assets/huang-tech.mp4",
+      "source_id": "huang-tech-2",
+      "source_start_seconds": 50.55471
+    },
+    {
+      "start": 4131,
+      "end": 4218,
+      "line": 13,
+      "chapter": 3,
+      "layout": "portrait",
+      "source": "assets/portraits/senate-row.jpg",
+      "person": "haag"
+    },
+    {
+      "start": 4218,
+      "end": 4300,
+      "line": 13,
+      "chapter": 3,
+      "layout": "film",
+      "source": "assets/huang-tech.mp4",
+      "source_id": "huang-tech-1",
+      "source_start_seconds": 10.64549
+    },
+    {
+      "start": 4300,
+      "end": 4369,
+      "line": 13,
+      "chapter": 3,
+      "layout": "film",
+      "source": "assets/oath-sequence.mp4",
+      "source_id": "opening-papers",
+      "source_start_seconds": 42.21059
+    },
+    {
+      "start": 4369,
+      "end": 4447,
+      "line": 14,
+      "chapter": 3,
+      "layout": "film",
+      "source": "assets/hearing-before-oath.mp4",
+      "source_id": "before-oath",
+      "source_start_seconds": 13.0
+    },
+    {
+      "start": 4447,
+      "end": 4551,
+      "line": 14,
+      "chapter": 3,
+      "layout": "film",
+      "source": "assets/hearing-questions-d.mp4",
+      "source_id": "hearing-questions-d-1",
+      "source_start_seconds": 10.84941
+    },
+    {
+      "start": 4551,
+      "end": 4640,
+      "line": 14,
+      "chapter": 3,
+      "layout": "figure",
+      "source": "assets/hearing-intro.mp4",
+      "source_id": "hearing-intro-1",
+      "source_start_seconds": 17.46412
+    },
+    {
+      "start": 4640,
+      "end": 4721,
+      "line": 14,
+      "chapter": 3,
+      "layout": "film",
+      "source": "assets/huang-tech.mp4",
+      "source_id": "huang-tech-2",
+      "source_start_seconds": 40.19412
+    },
+    {
+      "start": 4721,
+      "end": 4810,
+      "line": 15,
+      "chapter": 3,
+      "layout": "film",
+      "source": "assets/hearing-questions-a.mp4",
+      "source_id": "hearing-questions-a-1",
+      "source_start_seconds": 16.67118
+    },
+    {
+      "start": 4810,
+      "end": 4891,
+      "line": 15,
+      "chapter": 3,
+      "layout": "film",
+      "source": "assets/huang-tech.mp4",
+      "source_id": "huang-tech-1",
+      "source_start_seconds": 2.48588
+    },
+    {
+      "start": 4891,
+      "end": 4984,
+      "line": 15,
+      "chapter": 3,
+      "layout": "film",
+      "source": "assets/hearing-questions-c.mp4",
+      "source_id": "hearing-questions-c-1",
+      "source_start_seconds": 9.20294
+    },
+    {
+      "start": 4984,
+      "end": 5073,
+      "line": 15,
+      "chapter": 3,
+      "layout": "film",
+      "source": "assets/hearing-questions-b.mp4",
+      "source_id": "hearing-questions-b-1",
+      "source_start_seconds": 12.34902
+    },
+    {
+      "start": 5073,
+      "end": 5154,
+      "line": 16,
+      "chapter": 4,
+      "layout": "chapter",
+      "source": "assets/materials.mp4",
+      "source_id": "materials-3",
+      "source_start_seconds": 58.61882
+    },
+    {
+      "start": 5154,
+      "end": 5217,
+      "line": 16,
+      "chapter": 4,
+      "layout": "film",
+      "source": "assets/gpu-die.mp4",
+      "source_id": "gpu-die-2",
+      "source_start_seconds": 28.74824
+    },
+    {
+      "start": 5217,
+      "end": 5297,
+      "line": 16,
+      "chapter": 4,
+      "layout": "film",
+      "source": "assets/gaming.mp4",
+      "source_id": "gaming-1",
+      "source_start_seconds": 1.97569
+    },
+    {
+      "start": 5297,
+      "end": 5373,
+      "line": 16,
+      "chapter": 4,
+      "layout": "film",
+      "source": "assets/nano-beam.mp4",
+      "source_id": "nano-beam-2",
+      "source_start_seconds": 43.86118
+    },
+    {
+      "start": 5373,
+      "end": 5446,
+      "line": 16,
+      "chapter": 4,
+      "layout": "film",
+      "source": "assets/campus.jpg",
+      "source_id": "campus-1",
+      "source_start_seconds": 0.0
+    },
+    {
+      "start": 5446,
+      "end": 5531,
+      "line": 17,
+      "chapter": 4,
+      "layout": "film",
+      "source": "assets/denny.jpg",
+      "source_id": "denny-1",
+      "source_start_seconds": 0.0
+    },
+    {
+      "start": 5531,
+      "end": 5619,
+      "line": 17,
+      "chapter": 4,
+      "layout": "film",
+      "source": "assets/denny.jpg",
+      "source_id": "denny-1",
+      "source_start_seconds": 0.0
+    },
+    {
+      "start": 5619,
+      "end": 5699,
+      "line": 17,
+      "chapter": 4,
+      "layout": "diagram",
+      "source": "assets/huang-speaking.mp4",
+      "source_id": "huang-hands",
+      "source_start_seconds": 8.69333,
+      "overlay": "assets/diagrams/dennys-overlay.png"
+    },
+    {
+      "start": 5699,
+      "end": 5791,
+      "line": 17,
+      "chapter": 4,
+      "layout": "diagram",
+      "source": "assets/huang-speaking.mp4",
+      "source_id": "huang-hands",
+      "source_start_seconds": 4.14667,
+      "overlay": "assets/diagrams/dennys-overlay.png"
+    },
+    {
+      "start": 5791,
+      "end": 5874,
+      "line": 18,
+      "chapter": 4,
+      "layout": "film",
+      "source": "assets/gpu-die.mp4",
+      "source_id": "gpu-die-3",
+      "source_start_seconds": 55.47804
+    },
+    {
+      "start": 5874,
+      "end": 5949,
+      "line": 18,
+      "chapter": 4,
+      "layout": "figure",
+      "source": "assets/denny.jpg",
+      "source_id": "denny-1",
+      "source_start_seconds": 0.0
+    },
+    {
+      "start": 5949,
+      "end": 6035,
+      "line": 18,
+      "chapter": 4,
+      "layout": "film",
+      "source": "assets/geforce256.jpg",
+      "source_id": "geforce256-1",
+      "source_start_seconds": 0.0
+    },
+    {
+      "start": 6035,
+      "end": 6116,
+      "line": 18,
+      "chapter": 4,
+      "layout": "film",
+      "source": "assets/materials.mp4",
+      "source_id": "materials-4",
+      "source_start_seconds": 117.79471
+    },
+    {
+      "start": 6116,
+      "end": 6186,
+      "line": 19,
+      "chapter": 4,
+      "layout": "film",
+      "source": "assets/gaming.mp4",
+      "source_id": "gaming-2",
+      "source_start_seconds": 13.81647
+    },
+    {
+      "start": 6186,
+      "end": 6273,
+      "line": 19,
+      "chapter": 4,
+      "layout": "film",
+      "source": "assets/gpu-die.mp4",
+      "source_id": "gpu-die-1",
+      "source_start_seconds": 19.06294
+    },
+    {
+      "start": 6273,
+      "end": 6355,
+      "line": 19,
+      "chapter": 4,
+      "layout": "feature",
+      "source": "assets/nano-beam.mp4",
+      "source_id": "nano-beam-1",
+      "source_start_seconds": 24.44863
+    },
+    {
+      "start": 6355,
+      "end": 6436,
+      "line": 19,
+      "chapter": 4,
+      "layout": "film",
+      "source": "assets/materials.mp4",
+      "source_id": "materials-1",
+      "source_start_seconds": 4.64294
+    },
+    {
+      "start": 6436,
+      "end": 6522,
+      "line": 20,
+      "chapter": 4,
+      "layout": "film",
+      "source": "assets/nano-beam.mp4",
+      "source_id": "nano-beam-3",
+      "source_start_seconds": 87.65412
+    },
+    {
+      "start": 6522,
+      "end": 6601,
+      "line": 20,
+      "chapter": 4,
+      "layout": "film",
+      "source": "assets/materials.mp4",
+      "source_id": "materials-2",
+      "source_start_seconds": 19.11706
+    },
+    {
+      "start": 6601,
+      "end": 6670,
+      "line": 20,
+      "chapter": 4,
+      "layout": "film",
+      "source": "assets/geforce256.jpg",
+      "source_id": "geforce256-1",
+      "source_start_seconds": 0.0
+    },
+    {
+      "start": 6670,
+      "end": 6757,
+      "line": 20,
+      "chapter": 4,
+      "layout": "film",
+      "source": "assets/campus.jpg",
+      "source_id": "campus-1",
+      "source_start_seconds": 0.0
+    },
+    {
+      "start": 6757,
+      "end": 6838,
+      "line": 20,
+      "chapter": 4,
+      "layout": "film",
+      "source": "assets/gaming.mp4",
+      "source_id": "gaming-2",
+      "source_start_seconds": 16.25765
+    },
+    {
+      "start": 6838,
+      "end": 6911,
+      "line": 21,
+      "chapter": 5,
+      "layout": "chapter",
+      "source": "assets/gtx580.jpg",
+      "source_id": "gtx580-1",
+      "source_start_seconds": 0.0
+    },
+    {
+      "start": 6911,
+      "end": 6982,
+      "line": 21,
+      "chapter": 5,
+      "layout": "film",
+      "source": "assets/geforce256.jpg",
+      "source_id": "geforce256-1",
+      "source_start_seconds": 0.0
+    },
+    {
+      "start": 6982,
+      "end": 7058,
+      "line": 21,
+      "chapter": 5,
+      "layout": "film",
+      "source": "assets/nccs-wall.mp4",
+      "source_id": "nccs-wall-2",
+      "source_start_seconds": 24.57961
+    },
+    {
+      "start": 7058,
+      "end": 7130,
+      "line": 21,
+      "chapter": 5,
+      "layout": "film",
+      "source": "assets/nccs-racks.mp4",
+      "source_id": "nccs-racks-1",
+      "source_start_seconds": 1.94824
+    },
+    {
+      "start": 7130,
+      "end": 7198,
+      "line": 21,
+      "chapter": 5,
+      "layout": "film",
+      "source": "assets/ames.mp4",
+      "source_id": "ames-1",
+      "source_start_seconds": 32.37569
+    },
+    {
+      "start": 7198,
+      "end": 7259,
+      "line": 22,
+      "chapter": 5,
+      "layout": "film",
+      "source": "assets/nccs-racks.mp4",
+      "source_id": "nccs-racks-3",
+      "source_start_seconds": 42.90235
+    },
+    {
+      "start": 7259,
+      "end": 7333,
+      "line": 22,
+      "chapter": 5,
+      "layout": "film",
+      "source": "assets/ames.mp4",
+      "source_id": "ames-3",
+      "source_start_seconds": 88.42039
+    },
+    {
+      "start": 7333,
+      "end": 7406,
+      "line": 22,
+      "chapter": 5,
+      "layout": "feature",
+      "source": "assets/nccs-wall.mp4",
+      "source_id": "nccs-wall-1",
+      "source_start_seconds": 5.56667
+    },
+    {
+      "start": 7406,
+      "end": 7475,
+      "line": 22,
+      "chapter": 5,
+      "layout": "film",
+      "source": "assets/ames.mp4",
+      "source_id": "ames-4",
+      "source_start_seconds": 109.29941
+    },
+    {
+      "start": 7475,
+      "end": 7539,
+      "line": 22,
+      "chapter": 5,
+      "layout": "film",
+      "source": "assets/nccs-racks.mp4",
+      "source_id": "nccs-racks-2",
+      "source_start_seconds": 20.63686
+    },
+    {
+      "start": 7539,
+      "end": 7618,
+      "line": 23,
+      "chapter": 5,
+      "layout": "film",
+      "source": "assets/nccs-wall.mp4",
+      "source_id": "nccs-wall-3",
+      "source_start_seconds": 51.67353
+    },
+    {
+      "start": 7618,
+      "end": 7697,
+      "line": 23,
+      "chapter": 5,
+      "layout": "film",
+      "source": "assets/gpu-die.mp4",
+      "source_id": "gpu-die-1",
+      "source_start_seconds": 22.22941
+    },
+    {
+      "start": 7697,
+      "end": 7782,
+      "line": 23,
+      "chapter": 5,
+      "layout": "film",
+      "source": "assets/ames.mp4",
+      "source_id": "ames-2",
+      "source_start_seconds": 50.29078
+    },
+    {
+      "start": 7782,
+      "end": 7862,
+      "line": 23,
+      "chapter": 5,
+      "layout": "film",
+      "source": "assets/gtx580.jpg",
+      "source_id": "gtx580-1",
+      "source_start_seconds": 0.0
+    },
+    {
+      "start": 7862,
+      "end": 7956,
+      "line": 24,
+      "chapter": 5,
+      "layout": "figure",
+      "source": "assets/nano-beam.mp4",
+      "source_id": "nano-beam-3",
+      "source_start_seconds": 91.39059
+    },
+    {
+      "start": 7956,
+      "end": 8030,
+      "line": 24,
+      "chapter": 5,
+      "layout": "film",
+      "source": "assets/gpu-die.mp4",
+      "source_id": "gpu-die-2",
+      "source_start_seconds": 32.11529
+    },
+    {
+      "start": 8030,
+      "end": 8125,
+      "line": 24,
+      "chapter": 5,
+      "layout": "film",
+      "source": "assets/nccs-wall.mp4",
+      "source_id": "nccs-wall-1",
+      "source_start_seconds": 11.87745
+    },
+    {
+      "start": 8125,
+      "end": 8211,
+      "line": 24,
+      "chapter": 5,
+      "layout": "film",
+      "source": "assets/ames.mp4",
+      "source_id": "ames-4",
+      "source_start_seconds": 98.24627
+    },
+    {
+      "start": 8211,
+      "end": 8287,
+      "line": 25,
+      "chapter": 5,
+      "layout": "film",
+      "source": "assets/nccs-racks.mp4",
+      "source_id": "nccs-racks-1",
+      "source_start_seconds": 8.21333
+    },
+    {
+      "start": 8287,
+      "end": 8367,
+      "line": 25,
+      "chapter": 5,
+      "layout": "film",
+      "source": "assets/gaming.mp4",
+      "source_id": "gaming-1",
+      "source_start_seconds": 8.31765
+    },
+    {
+      "start": 8367,
+      "end": 8454,
+      "line": 25,
+      "chapter": 5,
+      "layout": "film",
+      "source": "assets/gpu-die.mp4",
+      "source_id": "gpu-die-3",
+      "source_start_seconds": 49.25118
+    },
+    {
+      "start": 8454,
+      "end": 8541,
+      "line": 25,
+      "chapter": 5,
+      "layout": "film",
+      "source": "assets/materials.mp4",
+      "source_id": "materials-3",
+      "source_start_seconds": 70.27412
+    },
+    {
+      "start": 8541,
+      "end": 8613,
+      "line": 25,
+      "chapter": 5,
+      "layout": "film",
+      "source": "assets/ames.mp4",
+      "source_id": "ames-1",
+      "source_start_seconds": 34.74
+    },
+    {
+      "start": 8613,
+      "end": 8694,
+      "line": 26,
+      "chapter": 6,
+      "layout": "chapter",
+      "source": "assets/nccs-wall.mp4",
+      "source_id": "nccs-wall-2",
+      "source_start_seconds": 28.46
+    },
+    {
+      "start": 8694,
+      "end": 8754,
+      "line": 26,
+      "chapter": 6,
+      "layout": "film",
+      "source": "assets/gtx580.jpg",
+      "source_id": "gtx580-1",
+      "source_start_seconds": 0.0
+    },
+    {
+      "start": 8754,
+      "end": 8832,
+      "line": 26,
+      "chapter": 6,
+      "layout": "film",
+      "source": "assets/nccs-racks.mp4",
+      "source_id": "nccs-racks-3",
+      "source_start_seconds": 37.53412
+    },
+    {
+      "start": 8832,
+      "end": 8895,
+      "line": 26,
+      "chapter": 6,
+      "layout": "film",
+      "source": "assets/nano-beam.mp4",
+      "source_id": "nano-beam-2",
+      "source_start_seconds": 59.36294
+    },
+    {
+      "start": 8895,
+      "end": 8974,
+      "line": 26,
+      "chapter": 6,
+      "layout": "film",
+      "source": "assets/materials.mp4",
+      "source_id": "materials-4",
+      "source_start_seconds": 122.12137
+    },
+    {
+      "start": 8974,
+      "end": 9069,
+      "line": 27,
+      "chapter": 6,
+      "layout": "figure",
+      "source": "assets/nccs-wall.mp4",
+      "source_id": "nccs-wall-3",
+      "source_start_seconds": 48.45843
+    },
+    {
+      "start": 9069,
+      "end": 9140,
+      "line": 27,
+      "chapter": 6,
+      "layout": "film",
+      "source": "assets/gtx580.jpg",
+      "source_id": "gtx580-1",
+      "source_start_seconds": 0.0
+    },
+    {
+      "start": 9140,
+      "end": 9237,
+      "line": 27,
+      "chapter": 6,
+      "layout": "film",
+      "source": "assets/nccs-racks.mp4",
+      "source_id": "nccs-racks-2",
+      "source_start_seconds": 22.86078
+    },
+    {
+      "start": 9237,
+      "end": 9320,
+      "line": 27,
+      "chapter": 6,
+      "layout": "film",
+      "source": "assets/nano-beam.mp4",
+      "source_id": "nano-beam-1",
+      "source_start_seconds": 17.82059
+    },
+    {
+      "start": 9320,
+      "end": 9395,
+      "line": 28,
+      "chapter": 6,
+      "layout": "film",
+      "source": "assets/materials.mp4",
+      "source_id": "materials-2",
+      "source_start_seconds": 45.20235
+    },
+    {
+      "start": 9395,
+      "end": 9451,
+      "line": 28,
+      "chapter": 6,
+      "layout": "film",
+      "source": "assets/ames.mp4",
+      "source_id": "ames-3",
+      "source_start_seconds": 71.96039
+    },
+    {
+      "start": 9451,
+      "end": 9523,
+      "line": 28,
+      "chapter": 6,
+      "layout": "film",
+      "source": "assets/gaming.mp4",
+      "source_id": "gaming-2",
+      "source_start_seconds": 17.56
+    },
+    {
+      "start": 9523,
+      "end": 9588,
+      "line": 28,
+      "chapter": 6,
+      "layout": "film",
+      "source": "assets/ames.mp4",
+      "source_id": "ames-2",
+      "source_start_seconds": 59.44647
+    },
+    {
+      "start": 9588,
+      "end": 9653,
+      "line": 28,
+      "chapter": 6,
+      "layout": "film",
+      "source": "assets/nccs-wall.mp4",
+      "source_id": "nccs-wall-1",
+      "source_start_seconds": 8.43216
+    },
+    {
+      "start": 9653,
+      "end": 9746,
+      "line": 29,
+      "chapter": 6,
+      "layout": "figure",
+      "source": "assets/materials.mp4",
+      "source_id": "materials-1",
+      "source_start_seconds": 8.98529
+    },
+    {
+      "start": 9746,
+      "end": 9817,
+      "line": 29,
+      "chapter": 6,
+      "layout": "film",
+      "source": "assets/nano-beam.mp4",
+      "source_id": "nano-beam-2",
+      "source_start_seconds": 46.75176
+    },
+    {
+      "start": 9817,
+      "end": 9908,
+      "line": 29,
+      "chapter": 6,
+      "layout": "film",
+      "source": "assets/gaming.mp4",
+      "source_id": "gaming-1",
+      "source_start_seconds": 4.96333
+    },
+    {
+      "start": 9908,
+      "end": 9994,
+      "line": 29,
+      "chapter": 6,
+      "layout": "film",
+      "source": "assets/gpu-die.mp4",
+      "source_id": "gpu-die-1",
+      "source_start_seconds": 16.13961
+    },
+    {
+      "start": 9994,
+      "end": 10080,
+      "line": 30,
+      "chapter": 6,
+      "layout": "film",
+      "source": "assets/nccs-racks.mp4",
+      "source_id": "nccs-racks-2",
+      "source_start_seconds": 26.23412
+    },
+    {
+      "start": 10080,
+      "end": 10161,
+      "line": 30,
+      "chapter": 6,
+      "layout": "figure",
+      "source": "assets/nccs-wall.mp4",
+      "source_id": "nccs-wall-2",
+      "source_start_seconds": 31.58
+    },
+    {
+      "start": 10161,
+      "end": 10241,
+      "line": 30,
+      "chapter": 6,
+      "layout": "diagram",
+      "source": "assets/ames.mp4",
+      "source_id": "ames-3",
+      "source_start_seconds": 67.6851,
+      "overlay": "assets/diagrams/toronto-overlay.png"
+    },
+    {
+      "start": 10241,
+      "end": 10328,
+      "line": 30,
+      "chapter": 6,
+      "layout": "diagram",
+      "source": "assets/gpu-die.mp4",
+      "source_id": "gpu-die-2",
+      "source_start_seconds": 34.85706,
+      "overlay": "assets/diagrams/toronto-overlay.png"
+    },
+    {
+      "start": 10328,
+      "end": 10402,
+      "line": 31,
+      "chapter": 6,
+      "layout": "film",
+      "source": "assets/nano-beam.mp4",
+      "source_id": "nano-beam-3",
+      "source_start_seconds": 84.74667
+    },
+    {
+      "start": 10402,
+      "end": 10499,
+      "line": 31,
+      "chapter": 6,
+      "layout": "film",
+      "source": "assets/ames.mp4",
+      "source_id": "ames-3",
+      "source_start_seconds": 74.35275
+    },
+    {
+      "start": 10499,
+      "end": 10570,
+      "line": 31,
+      "chapter": 6,
+      "layout": "film",
+      "source": "assets/nccs-racks.mp4",
+      "source_id": "nccs-racks-3",
+      "source_start_seconds": 45.30118
+    },
+    {
+      "start": 10570,
+      "end": 10654,
+      "line": 31,
+      "chapter": 6,
+      "layout": "film",
+      "source": "assets/materials.mp4",
+      "source_id": "materials-1",
+      "source_start_seconds": 12.16
+    },
+    {
+      "start": 10654,
+      "end": 10734,
+      "line": 32,
+      "chapter": 7,
+      "layout": "chapter",
+      "source": "assets/oath-sequence.mp4",
+      "source_id": "chair-scott",
+      "source_start_seconds": 17.27304
+    },
+    {
+      "start": 10734,
+      "end": 10810,
+      "line": 32,
+      "chapter": 7,
+      "layout": "film",
+      "source": "assets/warren-speaking.mp4",
+      "source_id": "warren",
+      "source_start_seconds": 0.0
+    },
+    {
+      "start": 10810,
+      "end": 10889,
+      "line": 32,
+      "chapter": 7,
+      "layout": "film",
+      "source": "assets/kennedy-question.mp4",
+      "source_id": "kennedy",
+      "source_start_seconds": 2.7
+    },
+    {
+      "start": 10889,
+      "end": 10975,
+      "line": 32,
+      "chapter": 7,
+      "layout": "film",
+      "source": "assets/nano-beam.mp4",
+      "source_id": "nano-beam-1",
+      "source_start_seconds": 20.85725
+    },
+    {
+      "start": 10975,
+      "end": 11057,
+      "line": 33,
+      "chapter": 7,
+      "layout": "film",
+      "source": "assets/nccs-racks.mp4",
+      "source_id": "nccs-racks-1",
+      "source_start_seconds": 13.84039
+    },
+    {
+      "start": 11057,
+      "end": 11130,
+      "line": 33,
+      "chapter": 7,
+      "layout": "film",
+      "source": "assets/ames.mp4",
+      "source_id": "ames-4",
+      "source_start_seconds": 101.16882
+    },
+    {
+      "start": 11130,
+      "end": 11203,
+      "line": 33,
+      "chapter": 7,
+      "layout": "film",
+      "source": "assets/oath-sequence.mp4",
+      "source_id": "chair-scott",
+      "source_start_seconds": 20.14451
+    },
+    {
+      "start": 11203,
+      "end": 11284,
+      "line": 33,
+      "chapter": 7,
+      "layout": "film",
+      "source": "assets/kennedy-question.mp4",
+      "source_id": "kennedy",
+      "source_start_seconds": 5.51412
+    },
+    {
+      "start": 11284,
+      "end": 11357,
+      "line": 34,
+      "chapter": 7,
+      "layout": "film",
+      "source": "assets/warren-speaking.mp4",
+      "source_id": "warren",
+      "source_start_seconds": 2.60078
+    },
+    {
+      "start": 11357,
+      "end": 11442,
+      "line": 34,
+      "chapter": 7,
+      "layout": "diagram",
+      "source": "assets/huang-speaking.mp4",
+      "source_id": "huang-hands",
+      "source_start_seconds": 0.0,
+      "overlay": "assets/diagrams/filing-overlay.png"
+    },
+    {
+      "start": 11442,
+      "end": 11519,
+      "line": 34,
+      "chapter": 7,
+      "layout": "diagram",
+      "source": "assets/huang-speaking.mp4",
+      "source_id": "huang-hands",
+      "source_start_seconds": 5.6898,
+      "overlay": "assets/diagrams/filing-overlay.png"
+    },
+    {
+      "start": 11519,
+      "end": 11598,
+      "line": 34,
+      "chapter": 7,
+      "layout": "film",
+      "source": "assets/ames.mp4",
+      "source_id": "ames-2",
+      "source_start_seconds": 53.99647
+    },
+    {
+      "start": 11598,
+      "end": 11675,
+      "line": 35,
+      "chapter": 7,
+      "layout": "film",
+      "source": "assets/nccs-racks.mp4",
+      "source_id": "nccs-racks-2",
+      "source_start_seconds": 29.47627
+    },
+    {
+      "start": 11675,
+      "end": 11750,
+      "line": 35,
+      "chapter": 7,
+      "layout": "film",
+      "source": "assets/nano-beam.mp4",
+      "source_id": "nano-beam-1",
+      "source_start_seconds": 15.16706
+    },
+    {
+      "start": 11750,
+      "end": 11824,
+      "line": 35,
+      "chapter": 7,
+      "layout": "film",
+      "source": "assets/oath-sequence.mp4",
+      "source_id": "chair-scott",
+      "source_start_seconds": 21.82333
+    },
+    {
+      "start": 11824,
+      "end": 11890,
+      "line": 35,
+      "chapter": 7,
+      "layout": "film",
+      "source": "assets/hearing-questions-a.mp4",
+      "source_id": "hearing-questions-a-1",
+      "source_start_seconds": 0.0
+    },
+    {
+      "start": 11890,
+      "end": 11965,
+      "line": 35,
+      "chapter": 7,
+      "layout": "film",
+      "source": "assets/ames.mp4",
+      "source_id": "ames-1",
+      "source_start_seconds": 37.40412
+    },
+    {
+      "start": 11965,
+      "end": 12046,
+      "line": 36,
+      "chapter": 7,
+      "layout": "film",
+      "source": "assets/warren-speaking.mp4",
+      "source_id": "warren",
+      "source_start_seconds": 5.26
+    },
+    {
+      "start": 12046,
+      "end": 12125,
+      "line": 36,
+      "chapter": 7,
+      "layout": "feature",
+      "source": "assets/warren-speaking.mp4",
+      "source_id": "warren",
+      "source_start_seconds": 0.0
+    },
+    {
+      "start": 12125,
+      "end": 12207,
+      "line": 36,
+      "chapter": 7,
+      "layout": "film",
+      "source": "assets/oath-sequence.mp4",
+      "source_id": "opening-papers",
+      "source_start_seconds": 34.52647
+    },
+    {
+      "start": 12207,
+      "end": 12281,
+      "line": 36,
+      "chapter": 7,
+      "layout": "film",
+      "source": "assets/huang-speaking.mp4",
+      "source_id": "huang-response",
+      "source_start_seconds": 11.4
+    },
+    {
+      "start": 12281,
+      "end": 12366,
+      "line": 36,
+      "chapter": 7,
+      "layout": "film",
+      "source": "assets/oath-sequence.mp4",
+      "source_id": "opening-address",
+      "source_start_seconds": 59.23941
+    },
+    {
+      "start": 12366,
+      "end": 12444,
+      "line": 37,
+      "chapter": 8,
+      "layout": "chapter",
+      "source": "assets/huang-speaking.mp4",
+      "source_id": "huang-response",
+      "source_start_seconds": 20.26
+    },
+    {
+      "start": 12444,
+      "end": 12513,
+      "line": 37,
+      "chapter": 8,
+      "layout": "film",
+      "source": "assets/oath-sequence.mp4",
+      "source_id": "oath-wide",
+      "source_start_seconds": 11.42588
+    },
+    {
+      "start": 12513,
+      "end": 12605,
+      "line": 37,
+      "chapter": 8,
+      "layout": "film",
+      "source": "assets/huang-speaking.mp4",
+      "source_id": "huang-response",
+      "source_start_seconds": 14.60922
+    },
+    {
+      "start": 12605,
+      "end": 12677,
+      "line": 37,
+      "chapter": 8,
+      "layout": "film",
+      "source": "assets/oath-sequence.mp4",
+      "source_id": "oath-wide",
+      "source_start_seconds": 3.89529
+    },
+    {
+      "start": 12677,
+      "end": 12750,
+      "line": 38,
+      "chapter": 8,
+      "layout": "film",
+      "source": "assets/warren-speaking.mp4",
+      "source_id": "warren",
+      "source_start_seconds": 2.76333
+    },
+    {
+      "start": 12750,
+      "end": 12834,
+      "line": 38,
+      "chapter": 8,
+      "layout": "feature",
+      "source": "assets/oath-sequence.mp4",
+      "source_id": "opening-papers",
+      "source_start_seconds": 45.16059
+    },
+    {
+      "start": 12834,
+      "end": 12904,
+      "line": 38,
+      "chapter": 8,
+      "layout": "film",
+      "source": "assets/warren-speaking.mp4",
+      "source_id": "warren",
+      "source_start_seconds": 5.46118
+    },
+    {
+      "start": 12904,
+      "end": 12972,
+      "line": 38,
+      "chapter": 8,
+      "layout": "film",
+      "source": "assets/oath-sequence.mp4",
+      "source_id": "opening-address",
+      "source_start_seconds": 67.77882
+    },
+    {
+      "start": 12972,
+      "end": 13050,
+      "line": 38,
+      "chapter": 8,
+      "layout": "film",
+      "source": "assets/huang-speaking.mp4",
+      "source_id": "huang-response",
+      "source_start_seconds": 17.65412
+    },
+    {
+      "start": 13050,
+      "end": 13120,
+      "line": 39,
+      "chapter": 8,
+      "layout": "diagram",
+      "source": "assets/huang-speaking.mp4",
+      "source_id": "huang-hands",
+      "source_start_seconds": 9.02667,
+      "overlay": "assets/diagrams/belief-overlay.png"
+    },
+    {
+      "start": 13120,
+      "end": 13200,
+      "line": 39,
+      "chapter": 8,
+      "layout": "diagram",
+      "source": "assets/huang-speaking.mp4",
+      "source_id": "huang-response",
+      "source_start_seconds": 11.91725,
+      "overlay": "assets/diagrams/belief-overlay.png"
+    },
+    {
+      "start": 13200,
+      "end": 13276,
+      "line": 39,
+      "chapter": 8,
+      "layout": "film",
+      "source": "assets/oath-sequence.mp4",
+      "source_id": "opening-papers",
+      "source_start_seconds": 31.91745
+    },
+    {
+      "start": 13276,
+      "end": 13349,
+      "line": 39,
+      "chapter": 8,
+      "layout": "film",
+      "source": "assets/huang-speaking.mp4",
+      "source_id": "huang-hands",
+      "source_start_seconds": 2.88804
+    },
+    {
+      "start": 13349,
+      "end": 13423,
+      "line": 39,
+      "chapter": 8,
+      "layout": "film",
+      "source": "assets/oath-sequence.mp4",
+      "source_id": "oath-wide",
+      "source_start_seconds": 0.0
+    },
+    {
+      "start": 13423,
+      "end": 13495,
+      "line": 40,
+      "chapter": 8,
+      "layout": "film",
+      "source": "assets/campus.jpg",
+      "source_id": "campus-1",
+      "source_start_seconds": 0.0
+    },
+    {
+      "start": 13495,
+      "end": 13579,
+      "line": 40,
+      "chapter": 8,
+      "layout": "feature",
+      "source": "assets/oath-sequence.mp4",
+      "source_id": "oath-wide",
+      "source_start_seconds": 6.50471
+    },
+    {
+      "start": 13579,
+      "end": 13644,
+      "line": 40,
+      "chapter": 8,
+      "layout": "film",
+      "source": "assets/campus.jpg",
+      "source_id": "campus-1",
+      "source_start_seconds": 0.0
+    },
+    {
+      "start": 13644,
+      "end": 13722,
+      "line": 40,
+      "chapter": 8,
+      "layout": "film",
+      "source": "assets/nccs-racks.mp4",
+      "source_id": "nccs-racks-1",
+      "source_start_seconds": 4.81176
+    },
+    {
+      "start": 13722,
+      "end": 13812,
+      "line": 41,
+      "chapter": 8,
+      "layout": "film",
+      "source": "assets/oath-sequence.mp4",
+      "source_id": "opening-address",
+      "source_start_seconds": 70.12235
+    },
+    {
+      "start": 13812,
+      "end": 13905,
+      "line": 41,
+      "chapter": 8,
+      "layout": "film",
+      "source": "assets/huang-speaking.mp4",
+      "source_id": "huang-response",
+      "source_start_seconds": 19.76
+    },
+    {
+      "start": 13905,
+      "end": 13980,
+      "line": 41,
+      "chapter": 8,
+      "layout": "film",
+      "source": "assets/oath-sequence.mp4",
+      "source_id": "opening-papers",
+      "source_start_seconds": 29.22706
+    },
+    {
+      "start": 13980,
+      "end": 14075,
+      "line": 41,
+      "chapter": 8,
+      "layout": "figure",
+      "source": "assets/huang-speaking.mp4",
+      "source_id": "huang-hands",
+      "source_start_seconds": 5.54255
+    },
+    {
+      "start": 14075,
+      "end": 14159,
+      "line": 42,
+      "chapter": 8,
+      "layout": "film",
+      "source": "assets/warren-speaking.mp4",
+      "source_id": "warren",
+      "source_start_seconds": 0.0
+    },
+    {
+      "start": 14159,
+      "end": 14235,
+      "line": 42,
+      "chapter": 8,
+      "layout": "film",
+      "source": "assets/oath-sequence.mp4",
+      "source_id": "opening-address",
+      "source_start_seconds": 73.18353
+    },
+    {
+      "start": 14235,
+      "end": 14325,
+      "line": 42,
+      "chapter": 8,
+      "layout": "film",
+      "source": "assets/warren-speaking.mp4",
+      "source_id": "warren",
+      "source_start_seconds": 4.96
+    },
+    {
+      "start": 14325,
+      "end": 14400,
+      "line": 42,
+      "chapter": 8,
+      "layout": "outro",
+      "source": "assets/oath-sequence.mp4",
+      "source_id": "opening-papers",
+      "source_start_seconds": 24.5
+    }
+  ]
+}

@@ -199,9 +199,69 @@ def hook_clip(dest,words,count,encoder):
         if proc.poll() is None:proc.kill();proc.wait()
 
 
-def dossier_clip(dest,key,count,encoder,role):
-    """Use the full photograph. A local head matte suppresses only name glyphs."""
+@lru_cache(maxsize=5)
+def hearing_portrait(filename, maskname, box):
+    # The complete committee photograph remains opaque. Only the moving type
+    # crosses this archival mask, so adjacent jackets and shoulders stay intact.
+    plate=Image.open(filename).convert("RGB")
+    mask=Image.open(maskname).convert("L")
+    left,top,right,bottom=box
+    eye_x=(left+right)*.5
+    eye_y=top+(bottom-top)*.43
+    iw,ih=plate.size
+    crop_w=2.92*(right-left)
+    crop_h=crop_w*720/(1280-wide.PHOTO_LEFT)
+    x=max(0,min(iw-crop_w,eye_x-crop_w*.55))
+    y=max(0,min(ih-crop_h,eye_y-crop_h*.30))
+    region=(x,y,x+crop_w,y+crop_h)
+    pad=21
+    size=(W-wide.px(wide.PHOTO_LEFT)+pad,H+pad)
+    photo=plate.resize(size,Image.Resampling.LANCZOS,region)
+    alpha=mask.resize(size,Image.Resampling.BICUBIC,region)
+    edge=wide.PHOTO_LEFT+(left-x)/crop_w*(1280-wide.PHOTO_LEFT)
+    return photo,alpha,edge
+
+
+def dossier_frame(record,n):
+    from PIL import ImageChops
+    key=record["person"]
     c=wide.PEOPLE[key]
+    folder=Path(__file__).parent/"assets"
+    photo,alpha,edge=hearing_portrait(str(record["file"]),str(folder/record["mask"]),tuple(record["face_bbox"]))
+    shift=min(18,round(n*.17))
+    panel=W-wide.px(wide.PHOTO_LEFT)
+    region=(shift//2,shift,panel+shift//2,H+shift)
+    print_area=photo.crop(region)
+    mask=alpha.crop(region)
+    im=wide.field().copy()
+    im.paste(print_area,(wide.px(wide.PHOTO_LEFT),0))
+    draw=ImageDraw.Draw(im)
+    wide.rect(draw,(wide.PHOTO_LEFT-2,0,wide.PHOTO_LEFT,720),RUST)
+    frame_text(im,c.first,66,182,57,850,PAPER,RUST)
+    if n>2:
+        x=56-9*math.exp(-(n-3)/3)
+        layer=wide.panorama_name(key)
+        width=int(wide.px(max(760,min(1045,edge+19-x))))
+        layer=layer.resize((width,layer.height),Image.Resampling.LANCZOS)
+        ink=layer.getchannel("A")
+        left,top=wide.px(x),wide.px(265)
+        gap=wide.px(wide.PHOTO_LEFT)-left
+        if gap<layer.width:
+            part=(gap,0,layer.width,layer.height)
+            covered=mask.crop((0,top,layer.width-gap,top+layer.height))
+            ink.paste(ImageChops.multiply(ink.crop(part),ImageChops.invert(covered)),(gap,0))
+        im.paste(layer,(left,top),ink)
+    role=record.get("role","")
+    if role and n>7:
+        import textwrap
+        for i,row in enumerate(textwrap.wrap(role.upper(),37)):
+            frame_text(im,row,66,512+39*i,31,750,width=640)
+    frame_text(im,"@nikita.shorts",1071,44,22,650,(208,202,195),width=165)
+    return wide.print_screen(im,n)
+
+
+def dossier_clip(dest,record,count,encoder):
+    """Use the full photograph. A local head matte suppresses only name glyphs."""
     cmd=["ffmpeg","-v","error","-y","-f","rawvideo","-pix_fmt","rgb24","-s","3840x2160",
          "-r","30","-i","pipe:0","-an","-vf","scale=out_color_matrix=bt709:out_range=tv,format=yuv420p",
          "-color_primaries","bt709","-colorspace","bt709","-color_trc","bt709",*encoder,
@@ -209,14 +269,7 @@ def dossier_clip(dest,key,count,encoder,role):
     proc=subprocess.Popen(cmd,stdin=subprocess.PIPE)
     try:
         for n in range(count):
-            im=wide.field().copy()
-            mask=wide.mount_photograph(im,key,n,False)
-            frame_text(im,c.first,66,182,57,850,PAPER,RUST)
-            if n>2:wide.draw_surname(im,key,57-10*math.exp(-(n-3)/3),mask)
-            if role and n>7:
-                frame_text(im,role.upper(),66,514,34,740,width=650)
-            frame_text(im,"@nikita.shorts",1071,44,22,650,(208,202,195),width=165)
-            proc.stdin.write(wide.print_screen(im,n).tobytes())
+            proc.stdin.write(dossier_frame(record,n).tobytes())
         proc.stdin.close()
         if proc.wait():raise RuntimeError("Could not encode the portrait")
     finally:

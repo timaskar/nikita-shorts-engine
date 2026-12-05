@@ -1,0 +1,7674 @@
+[
+  {
+    "phrase": 1,
+    "word": "Остановим",
+    "start": 0.2575,
+    "end": 0.8975,
+    "frame": 8,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 1,
+    "word": "запись",
+    "start": 0.9175,
+    "end": 1.3225,
+    "frame": 28,
+    "confidence": 0.885
+  },
+  {
+    "phrase": 1,
+    "word": "в",
+    "start": 1.3225,
+    "end": 1.3825,
+    "frame": 40,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 1,
+    "word": "тот",
+    "start": 1.3825,
+    "end": 1.5925,
+    "frame": 41,
+    "confidence": 0.995
+  },
+  {
+    "phrase": 1,
+    "word": "миг,",
+    "start": 1.5975,
+    "end": 1.8575,
+    "frame": 48,
+    "confidence": 0.667
+  },
+  {
+    "phrase": 1,
+    "word": "когда",
+    "start": 2.2175,
+    "end": 2.5375,
+    "frame": 67,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 1,
+    "word": "Дженсен",
+    "start": 2.5575,
+    "end": 3.0575,
+    "frame": 77,
+    "confidence": 0.857
+  },
+  {
+    "phrase": 1,
+    "word": "Хуанг",
+    "start": 3.0775,
+    "end": 3.4325,
+    "frame": 92,
+    "confidence": 0.994
+  },
+  {
+    "phrase": 1,
+    "word": "поднимает",
+    "start": 3.4375,
+    "end": 3.9925,
+    "frame": 103,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 1,
+    "word": "руку.",
+    "start": 3.9975,
+    "end": 4.2975,
+    "frame": 120,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 1,
+    "word": "За",
+    "start": 4.7175,
+    "end": 4.8325,
+    "frame": 142,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 1,
+    "word": "его",
+    "start": 4.8375,
+    "end": 4.9975,
+    "frame": 145,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 1,
+    "word": "спиной",
+    "start": 5.0175,
+    "end": 5.4175,
+    "frame": 151,
+    "confidence": 0.873
+  },
+  {
+    "phrase": 1,
+    "word": "виден",
+    "start": 5.4375,
+    "end": 5.7925,
+    "frame": 163,
+    "confidence": 0.659
+  },
+  {
+    "phrase": 1,
+    "word": "целый",
+    "start": 5.7975,
+    "end": 6.1325,
+    "frame": 174,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 1,
+    "word": "ряд",
+    "start": 6.1375,
+    "end": 6.3775,
+    "frame": 184,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 1,
+    "word": "людей.",
+    "start": 6.3975,
+    "end": 6.7775,
+    "frame": 192,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 1,
+    "word": "В",
+    "start": 6.9975,
+    "end": 7.0825,
+    "frame": 210,
+    "confidence": 0.195
+  },
+  {
+    "phrase": 1,
+    "word": "списке",
+    "start": 7.0825,
+    "end": 7.4575,
+    "frame": 212,
+    "confidence": 0.991
+  },
+  {
+    "phrase": 1,
+    "word": "свидетелей —",
+    "start": 7.4775,
+    "end": 8.1375,
+    "frame": 224,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 1,
+    "word": "одно",
+    "start": 8.3775,
+    "end": 8.6575,
+    "frame": 251,
+    "confidence": 0.79
+  },
+  {
+    "phrase": 1,
+    "word": "имя.",
+    "start": 8.7175,
+    "end": 8.9175,
+    "frame": 262,
+    "confidence": 0.981
+  },
+  {
+    "phrase": 2,
+    "word": "Вашингтон,",
+    "start": 9.548312,
+    "end": 10.268313,
+    "frame": 286,
+    "confidence": 0.45
+  },
+  {
+    "phrase": 2,
+    "word": "третье",
+    "start": 10.528313,
+    "end": 10.923312,
+    "frame": 316,
+    "confidence": 0.667
+  },
+  {
+    "phrase": 2,
+    "word": "декабря",
+    "start": 10.923312,
+    "end": 11.348313,
+    "frame": 328,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 2,
+    "word": "две",
+    "start": 11.408312,
+    "end": 11.603312,
+    "frame": 342,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 2,
+    "word": "тысячи",
+    "start": 11.608313,
+    "end": 12.028313,
+    "frame": 348,
+    "confidence": 0.833
+  },
+  {
+    "phrase": 2,
+    "word": "двадцать",
+    "start": 12.068312,
+    "end": 12.503312,
+    "frame": 362,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 2,
+    "word": "шестого",
+    "start": 12.503312,
+    "end": 12.968312,
+    "frame": 375,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 2,
+    "word": "года.",
+    "start": 13.008313,
+    "end": 13.348313,
+    "frame": 390,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 2,
+    "word": "Банковский",
+    "start": 13.768313,
+    "end": 14.413312,
+    "frame": 413,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 2,
+    "word": "комитет",
+    "start": 14.413312,
+    "end": 14.868313,
+    "frame": 432,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 2,
+    "word": "Сената",
+    "start": 14.888312,
+    "end": 15.328312,
+    "frame": 447,
+    "confidence": 0.965
+  },
+  {
+    "phrase": 2,
+    "word": "открыл",
+    "start": 15.548312,
+    "end": 15.943312,
+    "frame": 466,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 2,
+    "word": "слушания",
+    "start": 15.948313,
+    "end": 16.468312,
+    "frame": 478,
+    "confidence": 0.856
+  },
+  {
+    "phrase": 2,
+    "word": "об",
+    "start": 16.528312,
+    "end": 16.673313,
+    "frame": 496,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 2,
+    "word": "экспортном",
+    "start": 16.673313,
+    "end": 17.213313,
+    "frame": 500,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 2,
+    "word": "контроле.",
+    "start": 17.213313,
+    "end": 17.748313,
+    "frame": 516,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 2,
+    "word": "Хуанг",
+    "start": 18.168312,
+    "end": 18.583313,
+    "frame": 545,
+    "confidence": 0.999
+  },
+  {
+    "phrase": 2,
+    "word": "пришёл",
+    "start": 18.588313,
+    "end": 19.068313,
+    "frame": 558,
+    "confidence": 0.833
+  },
+  {
+    "phrase": 2,
+    "word": "как",
+    "start": 19.088313,
+    "end": 19.283313,
+    "frame": 573,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 2,
+    "word": "глава",
+    "start": 19.288312,
+    "end": 19.628312,
+    "frame": 579,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 2,
+    "word": "компании",
+    "start": 19.668312,
+    "end": 20.223312,
+    "frame": 590,
+    "confidence": 0.994
+  },
+  {
+    "phrase": 2,
+    "word": "NVIDIA.",
+    "start": 20.228313,
+    "end": 20.768313,
+    "frame": 607,
+    "confidence": 0.857
+  },
+  {
+    "phrase": 3,
+    "word": "В",
+    "start": 21.412604,
+    "end": 21.475104,
+    "frame": 642,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 3,
+    "word": "коротком",
+    "start": 21.475104,
+    "end": 21.995104,
+    "frame": 644,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 3,
+    "word": "ролике",
+    "start": 21.995104,
+    "end": 22.370104,
+    "frame": 660,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 3,
+    "word": "камера",
+    "start": 22.410104,
+    "end": 22.830104,
+    "frame": 672,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 3,
+    "word": "по",
+    "start": 23.010104,
+    "end": 23.150104,
+    "frame": 690,
+    "confidence": 0.996
+  },
+  {
+    "phrase": 3,
+    "word": "очереди",
+    "start": 23.210104,
+    "end": 23.770104,
+    "frame": 696,
+    "confidence": 0.868
+  },
+  {
+    "phrase": 3,
+    "word": "приближает",
+    "start": 23.810104,
+    "end": 24.405104,
+    "frame": 714,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 3,
+    "word": "пятерых",
+    "start": 24.410104,
+    "end": 24.895104,
+    "frame": 732,
+    "confidence": 0.925
+  },
+  {
+    "phrase": 3,
+    "word": "за",
+    "start": 24.895104,
+    "end": 25.025104,
+    "frame": 747,
+    "confidence": 0.999
+  },
+  {
+    "phrase": 3,
+    "word": "его",
+    "start": 25.030104,
+    "end": 25.210104,
+    "frame": 751,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 3,
+    "word": "плечами.",
+    "start": 25.230104,
+    "end": 25.750104,
+    "frame": 757,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 3,
+    "word": "Стоит",
+    "start": 26.190104,
+    "end": 26.570104,
+    "frame": 786,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 3,
+    "word": "назвать",
+    "start": 26.590104,
+    "end": 27.045104,
+    "frame": 798,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 3,
+    "word": "их",
+    "start": 27.050104,
+    "end": 27.205104,
+    "frame": 812,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 3,
+    "word": "должности,",
+    "start": 27.210104,
+    "end": 27.810104,
+    "frame": 816,
+    "confidence": 0.999
+  },
+  {
+    "phrase": 3,
+    "word": "и",
+    "start": 28.110104,
+    "end": 28.215104,
+    "frame": 843,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 3,
+    "word": "обычный",
+    "start": 28.215104,
+    "end": 28.745104,
+    "frame": 846,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 3,
+    "word": "ряд",
+    "start": 28.750104,
+    "end": 29.005104,
+    "frame": 863,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 3,
+    "word": "кресел",
+    "start": 29.010104,
+    "end": 29.430104,
+    "frame": 870,
+    "confidence": 0.999
+  },
+  {
+    "phrase": 3,
+    "word": "начинает",
+    "start": 29.470104,
+    "end": 30.085104,
+    "frame": 884,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 3,
+    "word": "выглядеть",
+    "start": 30.090104,
+    "end": 30.585104,
+    "frame": 903,
+    "confidence": 0.998
+  },
+  {
+    "phrase": 3,
+    "word": "зловеще.",
+    "start": 30.585104,
+    "end": 31.150104,
+    "frame": 918,
+    "confidence": 0.857
+  },
+  {
+    "phrase": 4,
+    "word": "Но",
+    "start": 31.836167,
+    "end": 31.956167,
+    "frame": 955,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 4,
+    "word": "этот",
+    "start": 31.976167,
+    "end": 32.271167,
+    "frame": 959,
+    "confidence": 0.999
+  },
+  {
+    "phrase": 4,
+    "word": "кадр",
+    "start": 32.276167,
+    "end": 32.611167,
+    "frame": 968,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 4,
+    "word": "продолжается",
+    "start": 32.616167,
+    "end": 33.351167,
+    "frame": 978,
+    "confidence": 0.867
+  },
+  {
+    "phrase": 4,
+    "word": "за",
+    "start": 33.356167,
+    "end": 33.461167,
+    "frame": 1001,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 4,
+    "word": "краями",
+    "start": 33.461167,
+    "end": 33.921167,
+    "frame": 1004,
+    "confidence": 0.999
+  },
+  {
+    "phrase": 4,
+    "word": "экрана.",
+    "start": 33.921167,
+    "end": 34.376167,
+    "frame": 1018,
+    "confidence": 0.834
+  },
+  {
+    "phrase": 4,
+    "word": "Чтобы",
+    "start": 34.676167,
+    "end": 34.956167,
+    "frame": 1040,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 4,
+    "word": "понять,",
+    "start": 34.976167,
+    "end": 35.396167,
+    "frame": 1049,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 4,
+    "word": "кто",
+    "start": 35.536167,
+    "end": 35.716167,
+    "frame": 1066,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 4,
+    "word": "собрался",
+    "start": 35.736167,
+    "end": 36.211167,
+    "frame": 1072,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 4,
+    "word": "в",
+    "start": 36.216167,
+    "end": 36.321167,
+    "frame": 1086,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 4,
+    "word": "зале,",
+    "start": 36.321167,
+    "end": 36.596167,
+    "frame": 1090,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 4,
+    "word": "пригодится",
+    "start": 36.776167,
+    "end": 37.476167,
+    "frame": 1103,
+    "confidence": 0.998
+  },
+  {
+    "phrase": 4,
+    "word": "стенограмма",
+    "start": 37.676167,
+    "end": 38.341167,
+    "frame": 1130,
+    "confidence": 0.996
+  },
+  {
+    "phrase": 4,
+    "word": "другой",
+    "start": 38.341167,
+    "end": 38.691167,
+    "frame": 1150,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 4,
+    "word": "встречи.",
+    "start": 38.691167,
+    "end": 39.116167,
+    "frame": 1161,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 4,
+    "word": "На",
+    "start": 39.556167,
+    "end": 39.676167,
+    "frame": 1187,
+    "confidence": 0.5
+  },
+  {
+    "phrase": 4,
+    "word": "обложке",
+    "start": 39.696167,
+    "end": 40.181167,
+    "frame": 1191,
+    "confidence": 0.861
+  },
+  {
+    "phrase": 4,
+    "word": "другая",
+    "start": 40.181167,
+    "end": 40.651167,
+    "frame": 1205,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 4,
+    "word": "дата,",
+    "start": 40.656167,
+    "end": 40.976167,
+    "frame": 1220,
+    "confidence": 0.997
+  },
+  {
+    "phrase": 4,
+    "word": "внутри",
+    "start": 41.236167,
+    "end": 41.636167,
+    "frame": 1237,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 4,
+    "word": "знакомые",
+    "start": 41.696167,
+    "end": 42.261167,
+    "frame": 1251,
+    "confidence": 0.954
+  },
+  {
+    "phrase": 4,
+    "word": "имена.",
+    "start": 42.261167,
+    "end": 42.616167,
+    "frame": 1268,
+    "confidence": 0.995
+  },
+  {
+    "phrase": 5,
+    "word": "А",
+    "start": 43.295146,
+    "end": 43.390146,
+    "frame": 1299,
+    "confidence": 0.999
+  },
+  {
+    "phrase": 5,
+    "word": "чтобы",
+    "start": 43.395146,
+    "end": 43.715146,
+    "frame": 1302,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 5,
+    "word": "понять,",
+    "start": 43.735146,
+    "end": 44.195146,
+    "frame": 1312,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 5,
+    "word": "зачем",
+    "start": 44.495146,
+    "end": 44.800146,
+    "frame": 1335,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 5,
+    "word": "Сенату",
+    "start": 44.800146,
+    "end": 45.175146,
+    "frame": 1344,
+    "confidence": 0.995
+  },
+  {
+    "phrase": 5,
+    "word": "понадобился",
+    "start": 45.195146,
+    "end": 45.915146,
+    "frame": 1356,
+    "confidence": 0.938
+  },
+  {
+    "phrase": 5,
+    "word": "сам",
+    "start": 45.975146,
+    "end": 46.235146,
+    "frame": 1379,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 5,
+    "word": "Хуанг,",
+    "start": 46.275146,
+    "end": 46.775146,
+    "frame": 1388,
+    "confidence": 0.813
+  },
+  {
+    "phrase": 5,
+    "word": "придётся",
+    "start": 47.015146,
+    "end": 47.495146,
+    "frame": 1410,
+    "confidence": 0.875
+  },
+  {
+    "phrase": 5,
+    "word": "вернуться",
+    "start": 47.515146,
+    "end": 48.020146,
+    "frame": 1425,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 5,
+    "word": "в",
+    "start": 48.020146,
+    "end": 48.100146,
+    "frame": 1441,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 5,
+    "word": "калифорнийскую",
+    "start": 48.100146,
+    "end": 48.890146,
+    "frame": 1443,
+    "confidence": 0.981
+  },
+  {
+    "phrase": 5,
+    "word": "закусочную.",
+    "start": 48.895146,
+    "end": 49.615146,
+    "frame": 1467,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 5,
+    "word": "Там",
+    "start": 49.935146,
+    "end": 50.190146,
+    "frame": 1498,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 5,
+    "word": "трое",
+    "start": 50.195146,
+    "end": 50.550146,
+    "frame": 1506,
+    "confidence": 0.879
+  },
+  {
+    "phrase": 5,
+    "word": "инженеров",
+    "start": 50.555146,
+    "end": 51.175146,
+    "frame": 1517,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 5,
+    "word": "обсуждали",
+    "start": 51.195146,
+    "end": 51.735146,
+    "frame": 1536,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 5,
+    "word": "способ",
+    "start": 51.755146,
+    "end": 52.215146,
+    "frame": 1553,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 5,
+    "word": "рисовать",
+    "start": 52.375146,
+    "end": 52.850146,
+    "frame": 1571,
+    "confidence": 0.994
+  },
+  {
+    "phrase": 5,
+    "word": "на",
+    "start": 52.850146,
+    "end": 52.940146,
+    "frame": 1586,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 5,
+    "word": "домашнем",
+    "start": 52.940146,
+    "end": 53.420146,
+    "frame": 1588,
+    "confidence": 0.999
+  },
+  {
+    "phrase": 5,
+    "word": "компьютере.",
+    "start": 53.420146,
+    "end": 54.075146,
+    "frame": 1603,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 6,
+    "word": "За",
+    "start": 55.711375,
+    "end": 55.851375,
+    "frame": 1671,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 6,
+    "word": "два",
+    "start": 55.891375,
+    "end": 56.091375,
+    "frame": 1677,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 6,
+    "word": "дня",
+    "start": 56.151375,
+    "end": 56.351375,
+    "frame": 1685,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 6,
+    "word": "до",
+    "start": 56.411375,
+    "end": 56.546375,
+    "frame": 1692,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 6,
+    "word": "публичных",
+    "start": 56.551375,
+    "end": 57.156375,
+    "frame": 1697,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 6,
+    "word": "слушаний",
+    "start": 57.156375,
+    "end": 57.671375,
+    "frame": 1715,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 6,
+    "word": "Хуанг",
+    "start": 57.691375,
+    "end": 58.071375,
+    "frame": 1731,
+    "confidence": 0.804
+  },
+  {
+    "phrase": 6,
+    "word": "отвечал",
+    "start": 58.291375,
+    "end": 58.766375,
+    "frame": 1749,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 6,
+    "word": "на",
+    "start": 58.771375,
+    "end": 58.866375,
+    "frame": 1763,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 6,
+    "word": "вопросы",
+    "start": 58.866375,
+    "end": 59.331375,
+    "frame": 1766,
+    "confidence": 0.979
+  },
+  {
+    "phrase": 6,
+    "word": "за",
+    "start": 59.551375,
+    "end": 59.656375,
+    "frame": 1787,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 6,
+    "word": "закрытыми",
+    "start": 59.656375,
+    "end": 60.146375,
+    "frame": 1790,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 6,
+    "word": "дверями.",
+    "start": 60.151375,
+    "end": 60.611375,
+    "frame": 1805,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 6,
+    "word": "Это",
+    "start": 60.991375,
+    "end": 61.251375,
+    "frame": 1830,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 6,
+    "word": "была",
+    "start": 61.271375,
+    "end": 61.546375,
+    "frame": 1838,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 6,
+    "word": "другая",
+    "start": 61.551375,
+    "end": 61.956375,
+    "frame": 1847,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 6,
+    "word": "встреча,",
+    "start": 61.956375,
+    "end": 62.451375,
+    "frame": 1859,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 6,
+    "word": "уже",
+    "start": 62.771375,
+    "end": 62.991375,
+    "frame": 1883,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 6,
+    "word": "с",
+    "start": 63.011375,
+    "end": 63.086375,
+    "frame": 1890,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 6,
+    "word": "комитетами",
+    "start": 63.086375,
+    "end": 63.711375,
+    "frame": 1893,
+    "confidence": 0.894
+  },
+  {
+    "phrase": 6,
+    "word": "Палаты",
+    "start": 63.751375,
+    "end": 64.166375,
+    "frame": 1913,
+    "confidence": 0.991
+  },
+  {
+    "phrase": 6,
+    "word": "представителей.",
+    "start": 64.166375,
+    "end": 64.951375,
+    "frame": 1925,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 7,
+    "word": "На",
+    "start": 65.588792,
+    "end": 65.723792,
+    "frame": 1968,
+    "confidence": 0.501
+  },
+  {
+    "phrase": 7,
+    "word": "шестой",
+    "start": 65.728792,
+    "end": 66.213792,
+    "frame": 1972,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 7,
+    "word": "странице",
+    "start": 66.213792,
+    "end": 66.848792,
+    "frame": 1986,
+    "confidence": 0.98
+  },
+  {
+    "phrase": 7,
+    "word": "стенограммы",
+    "start": 66.888792,
+    "end": 67.608792,
+    "frame": 2007,
+    "confidence": 0.998
+  },
+  {
+    "phrase": 7,
+    "word": "перечислены",
+    "start": 67.628792,
+    "end": 68.363792,
+    "frame": 2029,
+    "confidence": 0.938
+  },
+  {
+    "phrase": 7,
+    "word": "адвокаты",
+    "start": 68.368792,
+    "end": 68.968792,
+    "frame": 2051,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 7,
+    "word": "Хуанга.",
+    "start": 69.008792,
+    "end": 69.488792,
+    "frame": 2070,
+    "confidence": 0.899
+  },
+  {
+    "phrase": 7,
+    "word": "Среди",
+    "start": 69.728792,
+    "end": 70.088792,
+    "frame": 2092,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 7,
+    "word": "них",
+    "start": 70.108792,
+    "end": 70.303792,
+    "frame": 2103,
+    "confidence": 0.401
+  },
+  {
+    "phrase": 7,
+    "word": "те",
+    "start": 70.303792,
+    "end": 70.428792,
+    "frame": 2109,
+    "confidence": 0.936
+  },
+  {
+    "phrase": 7,
+    "word": "самые",
+    "start": 70.508792,
+    "end": 70.883792,
+    "frame": 2115,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 7,
+    "word": "пятеро",
+    "start": 70.888792,
+    "end": 71.328792,
+    "frame": 2127,
+    "confidence": 0.835
+  },
+  {
+    "phrase": 7,
+    "word": "из",
+    "start": 71.348792,
+    "end": 71.503792,
+    "frame": 2140,
+    "confidence": 0.981
+  },
+  {
+    "phrase": 7,
+    "word": "видео.",
+    "start": 71.503792,
+    "end": 71.908792,
+    "frame": 2145,
+    "confidence": 0.676
+  },
+  {
+    "phrase": 7,
+    "word": "Теперь",
+    "start": 72.248792,
+    "end": 72.603792,
+    "frame": 2167,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 7,
+    "word": "вместо",
+    "start": 72.603792,
+    "end": 72.963792,
+    "frame": 2178,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 7,
+    "word": "догадок",
+    "start": 72.968792,
+    "end": 73.448792,
+    "frame": 2189,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 7,
+    "word": "о",
+    "start": 73.708792,
+    "end": 73.808792,
+    "frame": 2211,
+    "confidence": 0.256
+  },
+  {
+    "phrase": 7,
+    "word": "лицах",
+    "start": 73.828792,
+    "end": 74.273792,
+    "frame": 2215,
+    "confidence": 0.803
+  },
+  {
+    "phrase": 7,
+    "word": "у",
+    "start": 74.273792,
+    "end": 74.353792,
+    "frame": 2228,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 7,
+    "word": "нас",
+    "start": 74.353792,
+    "end": 74.588792,
+    "frame": 2231,
+    "confidence": 0.999
+  },
+  {
+    "phrase": 7,
+    "word": "есть",
+    "start": 74.648792,
+    "end": 74.903792,
+    "frame": 2239,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 7,
+    "word": "фамилии.",
+    "start": 74.908792,
+    "end": 75.448792,
+    "frame": 2247,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 8,
+    "word": "Джошуа",
+    "start": 76.081292,
+    "end": 76.596292,
+    "frame": 2282,
+    "confidence": 0.642
+  },
+  {
+    "phrase": 8,
+    "word": "Леви",
+    "start": 76.601292,
+    "end": 76.881292,
+    "frame": 2298,
+    "confidence": 0.791
+  },
+  {
+    "phrase": 8,
+    "word": "был",
+    "start": 77.081292,
+    "end": 77.256292,
+    "frame": 2312,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 8,
+    "word": "советником",
+    "start": 77.261292,
+    "end": 77.861292,
+    "frame": 2318,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 8,
+    "word": "сенатского",
+    "start": 77.901292,
+    "end": 78.516292,
+    "frame": 2337,
+    "confidence": 0.829
+  },
+  {
+    "phrase": 8,
+    "word": "комитета",
+    "start": 78.521292,
+    "end": 79.081292,
+    "frame": 2356,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 8,
+    "word": "по",
+    "start": 79.121292,
+    "end": 79.241292,
+    "frame": 2374,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 8,
+    "word": "внутренней",
+    "start": 79.261292,
+    "end": 79.796292,
+    "frame": 2378,
+    "confidence": 0.97
+  },
+  {
+    "phrase": 8,
+    "word": "безопасности.",
+    "start": 79.796292,
+    "end": 80.601292,
+    "frame": 2394,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 8,
+    "word": "Он",
+    "start": 80.981292,
+    "end": 81.146292,
+    "frame": 2429,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 8,
+    "word": "помогал",
+    "start": 81.146292,
+    "end": 81.616292,
+    "frame": 2434,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 8,
+    "word": "Сенату",
+    "start": 81.621292,
+    "end": 82.026292,
+    "frame": 2449,
+    "confidence": 0.971
+  },
+  {
+    "phrase": 8,
+    "word": "вести",
+    "start": 82.026292,
+    "end": 82.381292,
+    "frame": 2461,
+    "confidence": 0.979
+  },
+  {
+    "phrase": 8,
+    "word": "расследования,",
+    "start": 82.401292,
+    "end": 83.181292,
+    "frame": 2472,
+    "confidence": 0.995
+  },
+  {
+    "phrase": 8,
+    "word": "а",
+    "start": 83.461292,
+    "end": 83.561292,
+    "frame": 2504,
+    "confidence": 0.99
+  },
+  {
+    "phrase": 8,
+    "word": "позже",
+    "start": 83.601292,
+    "end": 83.941292,
+    "frame": 2508,
+    "confidence": 0.796
+  },
+  {
+    "phrase": 8,
+    "word": "представлял",
+    "start": 84.001292,
+    "end": 84.606292,
+    "frame": 2520,
+    "confidence": 0.976
+  },
+  {
+    "phrase": 8,
+    "word": "людей,",
+    "start": 84.606292,
+    "end": 84.961292,
+    "frame": 2538,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 8,
+    "word": "которым",
+    "start": 85.161292,
+    "end": 85.576292,
+    "frame": 2555,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 8,
+    "word": "Сенат",
+    "start": 85.581292,
+    "end": 85.886292,
+    "frame": 2567,
+    "confidence": 0.679
+  },
+  {
+    "phrase": 8,
+    "word": "задавал",
+    "start": 85.886292,
+    "end": 86.326292,
+    "frame": 2577,
+    "confidence": 0.989
+  },
+  {
+    "phrase": 8,
+    "word": "вопросы.",
+    "start": 86.326292,
+    "end": 86.821292,
+    "frame": 2590,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 9,
+    "word": "Уолтер",
+    "start": 87.466729,
+    "end": 87.924229,
+    "frame": 2624,
+    "confidence": 0.666
+  },
+  {
+    "phrase": 9,
+    "word": "Браун",
+    "start": 87.944229,
+    "end": 88.344229,
+    "frame": 2638,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 9,
+    "word": "тоже",
+    "start": 88.584229,
+    "end": 88.884229,
+    "frame": 2658,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 9,
+    "word": "сменил",
+    "start": 88.904229,
+    "end": 89.324229,
+    "frame": 2667,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 9,
+    "word": "сторону",
+    "start": 89.344229,
+    "end": 89.744229,
+    "frame": 2680,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 9,
+    "word": "зала.",
+    "start": 89.784229,
+    "end": 90.104229,
+    "frame": 2694,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 9,
+    "word": "Он",
+    "start": 90.464229,
+    "end": 90.679229,
+    "frame": 2714,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 9,
+    "word": "работал",
+    "start": 90.684229,
+    "end": 91.259229,
+    "frame": 2721,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 9,
+    "word": "в",
+    "start": 91.264229,
+    "end": 91.349229,
+    "frame": 2738,
+    "confidence": 0.996
+  },
+  {
+    "phrase": 9,
+    "word": "федеральной",
+    "start": 91.349229,
+    "end": 91.949229,
+    "frame": 2740,
+    "confidence": 0.999
+  },
+  {
+    "phrase": 9,
+    "word": "прокуратуре",
+    "start": 91.949229,
+    "end": 92.584229,
+    "frame": 2758,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 9,
+    "word": "Калифорнии,",
+    "start": 92.644229,
+    "end": 93.324229,
+    "frame": 2779,
+    "confidence": 0.903
+  },
+  {
+    "phrase": 9,
+    "word": "а",
+    "start": 93.564229,
+    "end": 93.659229,
+    "frame": 2807,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 9,
+    "word": "в",
+    "start": 93.659229,
+    "end": 93.729229,
+    "frame": 2810,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 9,
+    "word": "частной",
+    "start": 93.729229,
+    "end": 94.109229,
+    "frame": 2812,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 9,
+    "word": "практике",
+    "start": 94.109229,
+    "end": 94.644229,
+    "frame": 2823,
+    "confidence": 0.983
+  },
+  {
+    "phrase": 9,
+    "word": "защищает",
+    "start": 94.684229,
+    "end": 95.419229,
+    "frame": 2841,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 9,
+    "word": "руководителей",
+    "start": 95.424229,
+    "end": 96.284229,
+    "frame": 2863,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 9,
+    "word": "и",
+    "start": 96.484229,
+    "end": 96.569229,
+    "frame": 2895,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 9,
+    "word": "компании",
+    "start": 96.569229,
+    "end": 97.069229,
+    "frame": 2897,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 9,
+    "word": "по",
+    "start": 97.069229,
+    "end": 97.189229,
+    "frame": 2912,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 9,
+    "word": "делам",
+    "start": 97.189229,
+    "end": 97.564229,
+    "frame": 2916,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 9,
+    "word": "об",
+    "start": 97.584229,
+    "end": 97.749229,
+    "frame": 2928,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 9,
+    "word": "экономических",
+    "start": 97.749229,
+    "end": 98.549229,
+    "frame": 2932,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 9,
+    "word": "преступлениях.",
+    "start": 98.549229,
+    "end": 99.324229,
+    "frame": 2956,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 10,
+    "word": "Здесь",
+    "start": 99.966896,
+    "end": 100.321896,
+    "frame": 2999,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 10,
+    "word": "легко",
+    "start": 100.326896,
+    "end": 100.666896,
+    "frame": 3010,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 10,
+    "word": "сделать",
+    "start": 100.746896,
+    "end": 101.151896,
+    "frame": 3022,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 10,
+    "word": "лишний",
+    "start": 101.151896,
+    "end": 101.526896,
+    "frame": 3035,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 10,
+    "word": "шаг:",
+    "start": 101.546896,
+    "end": 101.846896,
+    "frame": 3046,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 10,
+    "word": "принять",
+    "start": 102.166896,
+    "end": 102.581896,
+    "frame": 3065,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 10,
+    "word": "прежнюю",
+    "start": 102.586896,
+    "end": 103.041896,
+    "frame": 3078,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 10,
+    "word": "должность",
+    "start": 103.046896,
+    "end": 103.561896,
+    "frame": 3091,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 10,
+    "word": "адвоката",
+    "start": 103.566896,
+    "end": 104.146896,
+    "frame": 3107,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 10,
+    "word": "за",
+    "start": 104.366896,
+    "end": 104.471896,
+    "frame": 3131,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 10,
+    "word": "подсказку",
+    "start": 104.471896,
+    "end": 105.011896,
+    "frame": 3134,
+    "confidence": 0.935
+  },
+  {
+    "phrase": 10,
+    "word": "к",
+    "start": 105.011896,
+    "end": 105.091896,
+    "frame": 3150,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 10,
+    "word": "обвинению.",
+    "start": 105.091896,
+    "end": 105.646896,
+    "frame": 3153,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 10,
+    "word": "У",
+    "start": 106.046896,
+    "end": 106.131896,
+    "frame": 3181,
+    "confidence": 0.999
+  },
+  {
+    "phrase": 10,
+    "word": "стенограммы",
+    "start": 106.131896,
+    "end": 106.866896,
+    "frame": 3184,
+    "confidence": 0.993
+  },
+  {
+    "phrase": 10,
+    "word": "более",
+    "start": 107.006896,
+    "end": 107.386896,
+    "frame": 3210,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 10,
+    "word": "скромная",
+    "start": 107.406896,
+    "end": 107.871896,
+    "frame": 3222,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 10,
+    "word": "задача:",
+    "start": 107.871896,
+    "end": 108.306896,
+    "frame": 3236,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 10,
+    "word": "назвать",
+    "start": 108.606896,
+    "end": 109.021896,
+    "frame": 3258,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 10,
+    "word": "людей,",
+    "start": 109.021896,
+    "end": 109.406896,
+    "frame": 3271,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 10,
+    "word": "которые",
+    "start": 109.606896,
+    "end": 109.991896,
+    "frame": 3288,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 10,
+    "word": "пришли",
+    "start": 109.991896,
+    "end": 110.346896,
+    "frame": 3300,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 10,
+    "word": "представлять",
+    "start": 110.366896,
+    "end": 111.031896,
+    "frame": 3311,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 10,
+    "word": "свидетеля.",
+    "start": 111.031896,
+    "end": 111.626896,
+    "frame": 3331,
+    "confidence": 0.891
+  },
+  {
+    "phrase": 11,
+    "word": "Харрис",
+    "start": 113.189937,
+    "end": 113.612437,
+    "frame": 3396,
+    "confidence": 0.651
+  },
+  {
+    "phrase": 11,
+    "word": "Фишман",
+    "start": 113.612437,
+    "end": 114.042438,
+    "frame": 3408,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 11,
+    "word": "был",
+    "start": 114.047438,
+    "end": 114.247438,
+    "frame": 3421,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 11,
+    "word": "федеральным",
+    "start": 114.267437,
+    "end": 114.882437,
+    "frame": 3428,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 11,
+    "word": "прокурором",
+    "start": 114.887438,
+    "end": 115.532438,
+    "frame": 3447,
+    "confidence": 0.901
+  },
+  {
+    "phrase": 11,
+    "word": "в",
+    "start": 115.532438,
+    "end": 115.602437,
+    "frame": 3466,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 11,
+    "word": "Нью-Йорке.",
+    "start": 115.602437,
+    "end": 116.147437,
+    "frame": 3468,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 11,
+    "word": "Там",
+    "start": 116.547438,
+    "end": 116.802437,
+    "frame": 3496,
+    "confidence": 0.72
+  },
+  {
+    "phrase": 11,
+    "word": "он",
+    "start": 116.802437,
+    "end": 116.902438,
+    "frame": 3504,
+    "confidence": 0.188
+  },
+  {
+    "phrase": 11,
+    "word": "возглавлял",
+    "start": 116.902438,
+    "end": 117.647437,
+    "frame": 3507,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 11,
+    "word": "подразделение",
+    "start": 117.667438,
+    "end": 118.527438,
+    "frame": 3530,
+    "confidence": 0.93
+  },
+  {
+    "phrase": 11,
+    "word": "по",
+    "start": 118.567437,
+    "end": 118.672438,
+    "frame": 3557,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 11,
+    "word": "борьбе",
+    "start": 118.672438,
+    "end": 119.007437,
+    "frame": 3560,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 11,
+    "word": "с",
+    "start": 119.047438,
+    "end": 119.132437,
+    "frame": 3571,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 11,
+    "word": "насильственной",
+    "start": 119.132437,
+    "end": 119.907438,
+    "frame": 3574,
+    "confidence": 0.998
+  },
+  {
+    "phrase": 11,
+    "word": "и",
+    "start": 120.187438,
+    "end": 120.287437,
+    "frame": 3606,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 11,
+    "word": "организованной",
+    "start": 120.307438,
+    "end": 121.072438,
+    "frame": 3609,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 11,
+    "word": "преступностью",
+    "start": 121.072438,
+    "end": 121.807438,
+    "frame": 3632,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 11,
+    "word": "и",
+    "start": 122.147437,
+    "end": 122.242437,
+    "frame": 3664,
+    "confidence": 0.864
+  },
+  {
+    "phrase": 11,
+    "word": "курировал",
+    "start": 122.247438,
+    "end": 122.822438,
+    "frame": 3667,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 11,
+    "word": "десятки",
+    "start": 122.827438,
+    "end": 123.422438,
+    "frame": 3685,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 11,
+    "word": "уголовных",
+    "start": 123.427437,
+    "end": 123.962437,
+    "frame": 3703,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 11,
+    "word": "процессов.",
+    "start": 123.962437,
+    "end": 124.587437,
+    "frame": 3719,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 12,
+    "word": "Лорин",
+    "start": 125.237208,
+    "end": 125.572208,
+    "frame": 3757,
+    "confidence": 0.994
+  },
+  {
+    "phrase": 12,
+    "word": "Райзнер",
+    "start": 125.577208,
+    "end": 126.017208,
+    "frame": 3767,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 12,
+    "word": "возглавлял",
+    "start": 126.197208,
+    "end": 126.752208,
+    "frame": 3786,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 12,
+    "word": "уголовный",
+    "start": 126.757208,
+    "end": 127.297208,
+    "frame": 3803,
+    "confidence": 0.999
+  },
+  {
+    "phrase": 12,
+    "word": "отдел",
+    "start": 127.557208,
+    "end": 127.897208,
+    "frame": 3827,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 12,
+    "word": "федеральной",
+    "start": 127.917208,
+    "end": 128.442208,
+    "frame": 3838,
+    "confidence": 0.97
+  },
+  {
+    "phrase": 12,
+    "word": "прокуратуры",
+    "start": 128.442208,
+    "end": 129.042208,
+    "frame": 3853,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 12,
+    "word": "в",
+    "start": 129.042208,
+    "end": 129.112208,
+    "frame": 3871,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 12,
+    "word": "Нью-Йорке.",
+    "start": 129.112208,
+    "end": 129.637208,
+    "frame": 3873,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 12,
+    "word": "А",
+    "start": 130.057208,
+    "end": 130.152208,
+    "frame": 3902,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 12,
+    "word": "в",
+    "start": 130.157208,
+    "end": 130.242208,
+    "frame": 3905,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 12,
+    "word": "комиссии",
+    "start": 130.242208,
+    "end": 130.837208,
+    "frame": 3907,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 12,
+    "word": "по",
+    "start": 130.877208,
+    "end": 131.017208,
+    "frame": 3926,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 12,
+    "word": "ценным",
+    "start": 131.097208,
+    "end": 131.522208,
+    "frame": 3933,
+    "confidence": 0.998
+  },
+  {
+    "phrase": 12,
+    "word": "бумагам",
+    "start": 131.522208,
+    "end": 131.997208,
+    "frame": 3946,
+    "confidence": 0.999
+  },
+  {
+    "phrase": 12,
+    "word": "был",
+    "start": 132.217208,
+    "end": 132.417208,
+    "frame": 3967,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 12,
+    "word": "заместителем",
+    "start": 132.437208,
+    "end": 133.132208,
+    "frame": 3973,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 12,
+    "word": "главы",
+    "start": 133.137208,
+    "end": 133.477208,
+    "frame": 3994,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 12,
+    "word": "службы",
+    "start": 133.497208,
+    "end": 133.917208,
+    "frame": 4005,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 12,
+    "word": "правоприменения.",
+    "start": 133.937208,
+    "end": 134.757208,
+    "frame": 4018,
+    "confidence": 0.997
+  },
+  {
+    "phrase": 13,
+    "word": "Мелинда",
+    "start": 135.449833,
+    "end": 135.949833,
+    "frame": 4063,
+    "confidence": 0.854
+  },
+  {
+    "phrase": 13,
+    "word": "Хааг",
+    "start": 136.009833,
+    "end": 136.369833,
+    "frame": 4080,
+    "confidence": 0.5
+  },
+  {
+    "phrase": 13,
+    "word": "возглавляла",
+    "start": 136.489833,
+    "end": 137.129833,
+    "frame": 4095,
+    "confidence": 0.991
+  },
+  {
+    "phrase": 13,
+    "word": "федеральную",
+    "start": 137.149833,
+    "end": 137.714833,
+    "frame": 4114,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 13,
+    "word": "прокуратуру",
+    "start": 137.714833,
+    "end": 138.309833,
+    "frame": 4131,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 13,
+    "word": "Северного",
+    "start": 138.549833,
+    "end": 139.089833,
+    "frame": 4156,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 13,
+    "word": "округа",
+    "start": 139.149833,
+    "end": 139.534833,
+    "frame": 4174,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 13,
+    "word": "Калифорнии.",
+    "start": 139.534833,
+    "end": 140.209833,
+    "frame": 4186,
+    "confidence": 0.898
+  },
+  {
+    "phrase": 13,
+    "word": "В",
+    "start": 140.609833,
+    "end": 140.684833,
+    "frame": 4218,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 13,
+    "word": "этот",
+    "start": 140.684833,
+    "end": 140.949833,
+    "frame": 4221,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 13,
+    "word": "округ",
+    "start": 140.969833,
+    "end": 141.309833,
+    "frame": 4229,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 13,
+    "word": "входит",
+    "start": 141.329833,
+    "end": 141.769833,
+    "frame": 4240,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 13,
+    "word": "и",
+    "start": 141.969833,
+    "end": 142.064833,
+    "frame": 4259,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 13,
+    "word": "Кремниевая",
+    "start": 142.069833,
+    "end": 142.684833,
+    "frame": 4262,
+    "confidence": 0.74
+  },
+  {
+    "phrase": 13,
+    "word": "долина,",
+    "start": 142.684833,
+    "end": 143.109833,
+    "frame": 4281,
+    "confidence": 0.998
+  },
+  {
+    "phrase": 13,
+    "word": "где",
+    "start": 143.329833,
+    "end": 143.529833,
+    "frame": 4300,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 13,
+    "word": "выросла",
+    "start": 143.549833,
+    "end": 143.969833,
+    "frame": 4306,
+    "confidence": 0.996
+  },
+  {
+    "phrase": 13,
+    "word": "компания",
+    "start": 143.989833,
+    "end": 144.529833,
+    "frame": 4320,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 13,
+    "word": "Хуанга.",
+    "start": 144.569833,
+    "end": 144.989833,
+    "frame": 4337,
+    "confidence": 0.982
+  },
+  {
+    "phrase": 14,
+    "word": "Вот",
+    "start": 145.676792,
+    "end": 145.871792,
+    "frame": 4370,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 14,
+    "word": "деталь,",
+    "start": 145.876792,
+    "end": 146.376792,
+    "frame": 4376,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 14,
+    "word": "которая",
+    "start": 146.556792,
+    "end": 146.941792,
+    "frame": 4397,
+    "confidence": 0.749
+  },
+  {
+    "phrase": 14,
+    "word": "теряется",
+    "start": 146.941792,
+    "end": 147.436792,
+    "frame": 4408,
+    "confidence": 0.916
+  },
+  {
+    "phrase": 14,
+    "word": "при",
+    "start": 147.456792,
+    "end": 147.621792,
+    "frame": 4424,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 14,
+    "word": "увеличении",
+    "start": 147.621792,
+    "end": 148.231792,
+    "frame": 4429,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 14,
+    "word": "изображения.",
+    "start": 148.236792,
+    "end": 149.016792,
+    "frame": 4447,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 14,
+    "word": "По",
+    "start": 149.336792,
+    "end": 149.441792,
+    "frame": 4480,
+    "confidence": 0.989
+  },
+  {
+    "phrase": 14,
+    "word": "репортажу",
+    "start": 149.441792,
+    "end": 150.096792,
+    "frame": 4483,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 14,
+    "word": "из",
+    "start": 150.116792,
+    "end": 150.251792,
+    "frame": 4504,
+    "confidence": 0.999
+  },
+  {
+    "phrase": 14,
+    "word": "зала,",
+    "start": 150.256792,
+    "end": 150.596792,
+    "frame": 4508,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 14,
+    "word": "позади",
+    "start": 150.836792,
+    "end": 151.231792,
+    "frame": 4525,
+    "confidence": 0.998
+  },
+  {
+    "phrase": 14,
+    "word": "Хуанга",
+    "start": 151.236792,
+    "end": 151.676792,
+    "frame": 4537,
+    "confidence": 0.842
+  },
+  {
+    "phrase": 14,
+    "word": "сидели",
+    "start": 151.696792,
+    "end": 152.156792,
+    "frame": 4551,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 14,
+    "word": "восемь",
+    "start": 152.196792,
+    "end": 152.601792,
+    "frame": 4566,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 14,
+    "word": "советников.",
+    "start": 152.601792,
+    "end": 153.336792,
+    "frame": 4578,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 14,
+    "word": "Короткий",
+    "start": 153.596792,
+    "end": 154.081792,
+    "frame": 4608,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 14,
+    "word": "монтаж",
+    "start": 154.081792,
+    "end": 154.496792,
+    "frame": 4622,
+    "confidence": 0.997
+  },
+  {
+    "phrase": 14,
+    "word": "выделил",
+    "start": 154.676792,
+    "end": 155.096792,
+    "frame": 4640,
+    "confidence": 0.959
+  },
+  {
+    "phrase": 14,
+    "word": "среди",
+    "start": 155.116792,
+    "end": 155.476792,
+    "frame": 4654,
+    "confidence": 0.977
+  },
+  {
+    "phrase": 14,
+    "word": "них",
+    "start": 155.496792,
+    "end": 155.721792,
+    "frame": 4665,
+    "confidence": 0.985
+  },
+  {
+    "phrase": 14,
+    "word": "пятерых",
+    "start": 155.721792,
+    "end": 156.216792,
+    "frame": 4672,
+    "confidence": 0.922
+  },
+  {
+    "phrase": 14,
+    "word": "юристов.",
+    "start": 156.236792,
+    "end": 156.756792,
+    "frame": 4687,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 15,
+    "word": "Порядок,",
+    "start": 157.362479,
+    "end": 157.819979,
+    "frame": 4721,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 15,
+    "word": "в",
+    "start": 157.879979,
+    "end": 157.954979,
+    "frame": 4736,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 15,
+    "word": "котором",
+    "start": 157.954979,
+    "end": 158.364979,
+    "frame": 4739,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 15,
+    "word": "появляются",
+    "start": 158.364979,
+    "end": 158.979979,
+    "frame": 4751,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 15,
+    "word": "портреты,",
+    "start": 158.999979,
+    "end": 159.539979,
+    "frame": 4770,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 15,
+    "word": "выбрал",
+    "start": 159.859979,
+    "end": 160.279979,
+    "frame": 4796,
+    "confidence": 0.835
+  },
+  {
+    "phrase": 15,
+    "word": "автор",
+    "start": 160.319979,
+    "end": 160.594979,
+    "frame": 4810,
+    "confidence": 0.795
+  },
+  {
+    "phrase": 15,
+    "word": "ролика.",
+    "start": 160.594979,
+    "end": 161.019979,
+    "frame": 4818,
+    "confidence": 0.999
+  },
+  {
+    "phrase": 15,
+    "word": "На",
+    "start": 161.359979,
+    "end": 161.479979,
+    "frame": 4841,
+    "confidence": 0.5
+  },
+  {
+    "phrase": 15,
+    "word": "полной",
+    "start": 161.559979,
+    "end": 161.934979,
+    "frame": 4847,
+    "confidence": 0.802
+  },
+  {
+    "phrase": 15,
+    "word": "записи",
+    "start": 161.939979,
+    "end": 162.399979,
+    "frame": 4858,
+    "confidence": 0.834
+  },
+  {
+    "phrase": 15,
+    "word": "никакого",
+    "start": 162.419979,
+    "end": 163.024979,
+    "frame": 4873,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 15,
+    "word": "обратного",
+    "start": 163.024979,
+    "end": 163.574979,
+    "frame": 4891,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 15,
+    "word": "отсчёта",
+    "start": 163.579979,
+    "end": 164.019979,
+    "frame": 4907,
+    "confidence": 0.717
+  },
+  {
+    "phrase": 15,
+    "word": "нет.",
+    "start": 164.039979,
+    "end": 164.299979,
+    "frame": 4921,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 15,
+    "word": "Человек",
+    "start": 164.699979,
+    "end": 165.184979,
+    "frame": 4941,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 15,
+    "word": "у",
+    "start": 165.184979,
+    "end": 165.264979,
+    "frame": 4956,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 15,
+    "word": "микрофона",
+    "start": 165.264979,
+    "end": 165.919979,
+    "frame": 4958,
+    "confidence": 0.999
+  },
+  {
+    "phrase": 15,
+    "word": "начинает",
+    "start": 166.139979,
+    "end": 166.664979,
+    "frame": 4984,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 15,
+    "word": "давать",
+    "start": 166.664979,
+    "end": 166.934979,
+    "frame": 5000,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 15,
+    "word": "показания.",
+    "start": 166.934979,
+    "end": 167.499979,
+    "frame": 5008,
+    "confidence": 0.897
+  },
+  {
+    "phrase": 16,
+    "word": "У",
+    "start": 169.106833,
+    "end": 169.206833,
+    "frame": 5073,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 16,
+    "word": "Хуанга",
+    "start": 169.226833,
+    "end": 169.686833,
+    "frame": 5077,
+    "confidence": 0.952
+  },
+  {
+    "phrase": 16,
+    "word": "было",
+    "start": 169.706833,
+    "end": 169.966833,
+    "frame": 5091,
+    "confidence": 0.996
+  },
+  {
+    "phrase": 16,
+    "word": "инженерное",
+    "start": 169.986833,
+    "end": 170.731833,
+    "frame": 5100,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 16,
+    "word": "образование.",
+    "start": 170.731833,
+    "end": 171.466833,
+    "frame": 5122,
+    "confidence": 0.997
+  },
+  {
+    "phrase": 16,
+    "word": "Он",
+    "start": 171.786833,
+    "end": 171.961833,
+    "frame": 5154,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 16,
+    "word": "учился",
+    "start": 171.966833,
+    "end": 172.431833,
+    "frame": 5159,
+    "confidence": 0.998
+  },
+  {
+    "phrase": 16,
+    "word": "в",
+    "start": 172.431833,
+    "end": 172.491833,
+    "frame": 5173,
+    "confidence": 0.999
+  },
+  {
+    "phrase": 16,
+    "word": "Орегоне,",
+    "start": 172.491833,
+    "end": 172.946833,
+    "frame": 5175,
+    "confidence": 0.759
+  },
+  {
+    "phrase": 16,
+    "word": "проектировал",
+    "start": 173.186833,
+    "end": 173.881833,
+    "frame": 5196,
+    "confidence": 0.999
+  },
+  {
+    "phrase": 16,
+    "word": "микропроцессоры",
+    "start": 173.886833,
+    "end": 174.766833,
+    "frame": 5217,
+    "confidence": 0.973
+  },
+  {
+    "phrase": 16,
+    "word": "и",
+    "start": 175.006833,
+    "end": 175.101833,
+    "frame": 5250,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 16,
+    "word": "получил",
+    "start": 175.106833,
+    "end": 175.571833,
+    "frame": 5253,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 16,
+    "word": "в",
+    "start": 175.571833,
+    "end": 175.651833,
+    "frame": 5267,
+    "confidence": 0.993
+  },
+  {
+    "phrase": 16,
+    "word": "Стэнфорде",
+    "start": 175.651833,
+    "end": 176.166833,
+    "frame": 5270,
+    "confidence": 0.444
+  },
+  {
+    "phrase": 16,
+    "word": "степень",
+    "start": 176.186833,
+    "end": 176.581833,
+    "frame": 5286,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 16,
+    "word": "магистра",
+    "start": 176.581833,
+    "end": 177.081833,
+    "frame": 5297,
+    "confidence": 0.99
+  },
+  {
+    "phrase": 16,
+    "word": "электротехники.",
+    "start": 177.086833,
+    "end": 177.946833,
+    "frame": 5313,
+    "confidence": 0.995
+  },
+  {
+    "phrase": 16,
+    "word": "Его",
+    "start": 178.386833,
+    "end": 178.586833,
+    "frame": 5352,
+    "confidence": 0.999
+  },
+  {
+    "phrase": 16,
+    "word": "будущая",
+    "start": 178.606833,
+    "end": 179.091833,
+    "frame": 5358,
+    "confidence": 0.936
+  },
+  {
+    "phrase": 16,
+    "word": "компания",
+    "start": 179.091833,
+    "end": 179.646833,
+    "frame": 5373,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 16,
+    "word": "начинала",
+    "start": 179.846833,
+    "end": 180.371833,
+    "frame": 5395,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 16,
+    "word": "с",
+    "start": 180.371833,
+    "end": 180.451833,
+    "frame": 5411,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 16,
+    "word": "графики.",
+    "start": 180.451833,
+    "end": 180.906833,
+    "frame": 5414,
+    "confidence": 0.977
+  },
+  {
+    "phrase": 17,
+    "word": "В",
+    "start": 181.567604,
+    "end": 181.642604,
+    "frame": 5447,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 17,
+    "word": "закусочной",
+    "start": 181.642604,
+    "end": 182.302604,
+    "frame": 5449,
+    "confidence": 0.908
+  },
+  {
+    "phrase": 17,
+    "word": "в",
+    "start": 182.302604,
+    "end": 182.362604,
+    "frame": 5469,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 17,
+    "word": "Сан-Хосе",
+    "start": 182.362604,
+    "end": 182.847604,
+    "frame": 5471,
+    "confidence": 0.69
+  },
+  {
+    "phrase": 17,
+    "word": "Хуанг",
+    "start": 182.887604,
+    "end": 183.287604,
+    "frame": 5487,
+    "confidence": 0.78
+  },
+  {
+    "phrase": 17,
+    "word": "встречался",
+    "start": 183.547604,
+    "end": 184.247604,
+    "frame": 5506,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 17,
+    "word": "с",
+    "start": 184.287604,
+    "end": 184.372604,
+    "frame": 5529,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 17,
+    "word": "Крисом",
+    "start": 184.372604,
+    "end": 184.742604,
+    "frame": 5531,
+    "confidence": 0.778
+  },
+  {
+    "phrase": 17,
+    "word": "Малаховски",
+    "start": 184.742604,
+    "end": 185.347604,
+    "frame": 5542,
+    "confidence": 0.893
+  },
+  {
+    "phrase": 17,
+    "word": "и",
+    "start": 185.607604,
+    "end": 185.707604,
+    "frame": 5568,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 17,
+    "word": "Кёртисом",
+    "start": 185.727604,
+    "end": 186.252604,
+    "frame": 5572,
+    "confidence": 0.868
+  },
+  {
+    "phrase": 17,
+    "word": "Приэмом.",
+    "start": 186.252604,
+    "end": 186.707604,
+    "frame": 5588,
+    "confidence": 0.817
+  },
+  {
+    "phrase": 17,
+    "word": "Они",
+    "start": 187.067604,
+    "end": 187.287604,
+    "frame": 5612,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 17,
+    "word": "обсуждали",
+    "start": 187.307604,
+    "end": 187.862604,
+    "frame": 5619,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 17,
+    "word": "микросхему,",
+    "start": 187.867604,
+    "end": 188.587604,
+    "frame": 5636,
+    "confidence": 0.859
+  },
+  {
+    "phrase": 17,
+    "word": "которая",
+    "start": 188.847604,
+    "end": 189.302604,
+    "frame": 5665,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 17,
+    "word": "помогла",
+    "start": 189.307604,
+    "end": 189.827604,
+    "frame": 5679,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 17,
+    "word": "бы",
+    "start": 189.847604,
+    "end": 189.972604,
+    "frame": 5695,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 17,
+    "word": "обычному",
+    "start": 189.972604,
+    "end": 190.482604,
+    "frame": 5699,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 17,
+    "word": "компьютеру",
+    "start": 190.487604,
+    "end": 191.087604,
+    "frame": 5715,
+    "confidence": 0.969
+  },
+  {
+    "phrase": 17,
+    "word": "рисовать",
+    "start": 191.287604,
+    "end": 191.752604,
+    "frame": 5739,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 17,
+    "word": "объёмный",
+    "start": 191.752604,
+    "end": 192.192604,
+    "frame": 5753,
+    "confidence": 0.875
+  },
+  {
+    "phrase": 17,
+    "word": "мир.",
+    "start": 192.192604,
+    "end": 192.427604,
+    "frame": 5766,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 18,
+    "word": "Компанию",
+    "start": 193.028708,
+    "end": 193.621208,
+    "frame": 5791,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 18,
+    "word": "основали",
+    "start": 193.626208,
+    "end": 194.206208,
+    "frame": 5809,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 18,
+    "word": "в",
+    "start": 194.386208,
+    "end": 194.451208,
+    "frame": 5832,
+    "confidence": 0.999
+  },
+  {
+    "phrase": 18,
+    "word": "апреле",
+    "start": 194.451208,
+    "end": 194.846208,
+    "frame": 5834,
+    "confidence": 0.999
+  },
+  {
+    "phrase": 18,
+    "word": "тысяча",
+    "start": 194.886208,
+    "end": 195.311208,
+    "frame": 5847,
+    "confidence": 0.999
+  },
+  {
+    "phrase": 18,
+    "word": "девятьсот",
+    "start": 195.311208,
+    "end": 195.781208,
+    "frame": 5859,
+    "confidence": 0.889
+  },
+  {
+    "phrase": 18,
+    "word": "девяносто",
+    "start": 195.786208,
+    "end": 196.366208,
+    "frame": 5874,
+    "confidence": 0.999
+  },
+  {
+    "phrase": 18,
+    "word": "третьего",
+    "start": 196.386208,
+    "end": 196.866208,
+    "frame": 5892,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 18,
+    "word": "года.",
+    "start": 196.886208,
+    "end": 197.206208,
+    "frame": 5907,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 18,
+    "word": "Когда",
+    "start": 197.566208,
+    "end": 197.906208,
+    "frame": 5927,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 18,
+    "word": "через",
+    "start": 197.926208,
+    "end": 198.281208,
+    "frame": 5938,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 18,
+    "word": "тридцать",
+    "start": 198.286208,
+    "end": 198.771208,
+    "frame": 5949,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 18,
+    "word": "лет",
+    "start": 198.771208,
+    "end": 199.031208,
+    "frame": 5963,
+    "confidence": 0.992
+  },
+  {
+    "phrase": 18,
+    "word": "Хуанг",
+    "start": 199.031208,
+    "end": 199.451208,
+    "frame": 5971,
+    "confidence": 0.8
+  },
+  {
+    "phrase": 18,
+    "word": "вернулся",
+    "start": 199.451208,
+    "end": 199.971208,
+    "frame": 5984,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 18,
+    "word": "в",
+    "start": 199.971208,
+    "end": 200.051208,
+    "frame": 5999,
+    "confidence": 0.93
+  },
+  {
+    "phrase": 18,
+    "word": "закусочную,",
+    "start": 200.051208,
+    "end": 200.766208,
+    "frame": 6002,
+    "confidence": 0.8
+  },
+  {
+    "phrase": 18,
+    "word": "у",
+    "start": 201.006208,
+    "end": 201.106208,
+    "frame": 6030,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 18,
+    "word": "столика",
+    "start": 201.166208,
+    "end": 201.586208,
+    "frame": 6035,
+    "confidence": 0.81
+  },
+  {
+    "phrase": 18,
+    "word": "открыли",
+    "start": 201.626208,
+    "end": 202.106208,
+    "frame": 6049,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 18,
+    "word": "памятную",
+    "start": 202.126208,
+    "end": 202.681208,
+    "frame": 6064,
+    "confidence": 0.998
+  },
+  {
+    "phrase": 18,
+    "word": "табличку.",
+    "start": 202.681208,
+    "end": 203.226208,
+    "frame": 6080,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 19,
+    "word": "Представим",
+    "start": 203.852062,
+    "end": 204.444562,
+    "frame": 6116,
+    "confidence": 0.999
+  },
+  {
+    "phrase": 19,
+    "word": "игру",
+    "start": 204.449563,
+    "end": 204.709563,
+    "frame": 6133,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 19,
+    "word": "того",
+    "start": 204.729562,
+    "end": 204.989563,
+    "frame": 6142,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 19,
+    "word": "времени.",
+    "start": 205.009562,
+    "end": 205.449563,
+    "frame": 6150,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 19,
+    "word": "Игрок",
+    "start": 205.869563,
+    "end": 206.194562,
+    "frame": 6176,
+    "confidence": 0.638
+  },
+  {
+    "phrase": 19,
+    "word": "поворачивает",
+    "start": 206.194562,
+    "end": 206.929563,
+    "frame": 6186,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 19,
+    "word": "голову,",
+    "start": 206.969562,
+    "end": 207.409562,
+    "frame": 6209,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 19,
+    "word": "и",
+    "start": 207.669563,
+    "end": 207.754562,
+    "frame": 6230,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 19,
+    "word": "машина",
+    "start": 207.754562,
+    "end": 208.214562,
+    "frame": 6233,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 19,
+    "word": "должна",
+    "start": 208.214562,
+    "end": 208.609563,
+    "frame": 6246,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 19,
+    "word": "заново",
+    "start": 208.669563,
+    "end": 209.089562,
+    "frame": 6260,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 19,
+    "word": "вычислить,",
+    "start": 209.109563,
+    "end": 209.729562,
+    "frame": 6273,
+    "confidence": 0.998
+  },
+  {
+    "phrase": 19,
+    "word": "куда",
+    "start": 209.909562,
+    "end": 210.154562,
+    "frame": 6297,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 19,
+    "word": "на",
+    "start": 210.154562,
+    "end": 210.284562,
+    "frame": 6305,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 19,
+    "word": "экране",
+    "start": 210.289562,
+    "end": 210.709563,
+    "frame": 6309,
+    "confidence": 0.833
+  },
+  {
+    "phrase": 19,
+    "word": "упадёт",
+    "start": 210.729562,
+    "end": 211.149563,
+    "frame": 6322,
+    "confidence": 0.667
+  },
+  {
+    "phrase": 19,
+    "word": "свет",
+    "start": 211.189562,
+    "end": 211.509562,
+    "frame": 6336,
+    "confidence": 0.969
+  },
+  {
+    "phrase": 19,
+    "word": "и",
+    "start": 211.749562,
+    "end": 211.844562,
+    "frame": 6352,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 19,
+    "word": "какая",
+    "start": 211.849562,
+    "end": 212.309562,
+    "frame": 6355,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 19,
+    "word": "поверхность",
+    "start": 212.329563,
+    "end": 213.034562,
+    "frame": 6370,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 19,
+    "word": "закроет",
+    "start": 213.034562,
+    "end": 213.464562,
+    "frame": 6391,
+    "confidence": 0.999
+  },
+  {
+    "phrase": 19,
+    "word": "другую.",
+    "start": 213.469562,
+    "end": 213.949563,
+    "frame": 6404,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 20,
+    "word": "Для",
+    "start": 214.601167,
+    "end": 214.756167,
+    "frame": 6438,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 20,
+    "word": "одного",
+    "start": 214.761167,
+    "end": 215.101167,
+    "frame": 6443,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 20,
+    "word": "участка",
+    "start": 215.121167,
+    "end": 215.581167,
+    "frame": 6454,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 20,
+    "word": "картинки",
+    "start": 215.601167,
+    "end": 216.141167,
+    "frame": 6468,
+    "confidence": 0.907
+  },
+  {
+    "phrase": 20,
+    "word": "ответ",
+    "start": 216.361167,
+    "end": 216.721167,
+    "frame": 6491,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 20,
+    "word": "отличается",
+    "start": 216.741167,
+    "end": 217.396167,
+    "frame": 6502,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 20,
+    "word": "от",
+    "start": 217.401167,
+    "end": 217.506167,
+    "frame": 6522,
+    "confidence": 0.445
+  },
+  {
+    "phrase": 20,
+    "word": "соседнего.",
+    "start": 217.506167,
+    "end": 218.201167,
+    "frame": 6525,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 20,
+    "word": "Зато",
+    "start": 218.461167,
+    "end": 218.721167,
+    "frame": 6554,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 20,
+    "word": "правила",
+    "start": 218.781167,
+    "end": 219.166167,
+    "frame": 6563,
+    "confidence": 0.854
+  },
+  {
+    "phrase": 20,
+    "word": "похожи.",
+    "start": 219.166167,
+    "end": 219.641167,
+    "frame": 6575,
+    "confidence": 0.833
+  },
+  {
+    "phrase": 20,
+    "word": "Можно",
+    "start": 220.041167,
+    "end": 220.386167,
+    "frame": 6601,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 20,
+    "word": "раздать",
+    "start": 220.386167,
+    "end": 220.866167,
+    "frame": 6612,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 20,
+    "word": "однотипные",
+    "start": 220.866167,
+    "end": 221.566167,
+    "frame": 6626,
+    "confidence": 0.907
+  },
+  {
+    "phrase": 20,
+    "word": "вычисления",
+    "start": 221.566167,
+    "end": 222.281167,
+    "frame": 6647,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 20,
+    "word": "множеству",
+    "start": 222.321167,
+    "end": 222.901167,
+    "frame": 6670,
+    "confidence": 0.894
+  },
+  {
+    "phrase": 20,
+    "word": "исполнителей",
+    "start": 222.941167,
+    "end": 223.781167,
+    "frame": 6688,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 20,
+    "word": "и",
+    "start": 224.021167,
+    "end": 224.106167,
+    "frame": 6721,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 20,
+    "word": "обрабатывать",
+    "start": 224.106167,
+    "end": 224.796167,
+    "frame": 6723,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 20,
+    "word": "разные",
+    "start": 224.801167,
+    "end": 225.236167,
+    "frame": 6744,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 20,
+    "word": "участки",
+    "start": 225.241167,
+    "end": 225.746167,
+    "frame": 6757,
+    "confidence": 0.805
+  },
+  {
+    "phrase": 20,
+    "word": "одновременно.",
+    "start": 225.746167,
+    "end": 226.381167,
+    "frame": 6772,
+    "confidence": 0.999
+  },
+  {
+    "phrase": 21,
+    "word": "В",
+    "start": 227.937458,
+    "end": 228.012458,
+    "frame": 6838,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 21,
+    "word": "девяносто",
+    "start": 228.012458,
+    "end": 228.542458,
+    "frame": 6840,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 21,
+    "word": "девятом",
+    "start": 228.542458,
+    "end": 228.942458,
+    "frame": 6856,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 21,
+    "word": "году",
+    "start": 228.942458,
+    "end": 229.197458,
+    "frame": 6868,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 21,
+    "word": "NVIDIA",
+    "start": 229.437458,
+    "end": 230.097458,
+    "frame": 6883,
+    "confidence": 0.996
+  },
+  {
+    "phrase": 21,
+    "word": "выпустила",
+    "start": 230.377458,
+    "end": 230.932458,
+    "frame": 6911,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 21,
+    "word": "графический",
+    "start": 230.937458,
+    "end": 231.592458,
+    "frame": 6928,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 21,
+    "word": "процессор",
+    "start": 231.597458,
+    "end": 232.137458,
+    "frame": 6948,
+    "confidence": 0.778
+  },
+  {
+    "phrase": 21,
+    "word": "GeForce.",
+    "start": 232.157458,
+    "end": 232.757458,
+    "frame": 6965,
+    "confidence": 0.985
+  },
+  {
+    "phrase": 21,
+    "word": "Часть",
+    "start": 233.137458,
+    "end": 233.452458,
+    "frame": 6994,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 21,
+    "word": "работы",
+    "start": 233.457458,
+    "end": 233.877458,
+    "frame": 7004,
+    "confidence": 0.998
+  },
+  {
+    "phrase": 21,
+    "word": "по",
+    "start": 234.097458,
+    "end": 234.202458,
+    "frame": 7023,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 21,
+    "word": "преобразованию",
+    "start": 234.202458,
+    "end": 234.997458,
+    "frame": 7026,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 21,
+    "word": "и",
+    "start": 235.277458,
+    "end": 235.362458,
+    "frame": 7058,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 21,
+    "word": "освещению",
+    "start": 235.362458,
+    "end": 235.997458,
+    "frame": 7061,
+    "confidence": 0.999
+  },
+  {
+    "phrase": 21,
+    "word": "трёхмерной",
+    "start": 236.097458,
+    "end": 236.702458,
+    "frame": 7083,
+    "confidence": 0.982
+  },
+  {
+    "phrase": 21,
+    "word": "сцены",
+    "start": 236.702458,
+    "end": 237.077458,
+    "frame": 7101,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 21,
+    "word": "теперь",
+    "start": 237.097458,
+    "end": 237.497458,
+    "frame": 7113,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 21,
+    "word": "выполняла",
+    "start": 237.677458,
+    "end": 238.317458,
+    "frame": 7130,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 21,
+    "word": "сама",
+    "start": 238.337458,
+    "end": 238.612458,
+    "frame": 7150,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 21,
+    "word": "видеокарта.",
+    "start": 238.617458,
+    "end": 239.277458,
+    "frame": 7159,
+    "confidence": 0.703
+  },
+  {
+    "phrase": 22,
+    "word": "Обычный",
+    "start": 239.959104,
+    "end": 240.424104,
+    "frame": 7199,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 22,
+    "word": "процессор",
+    "start": 240.424104,
+    "end": 241.054104,
+    "frame": 7213,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 22,
+    "word": "хорошо",
+    "start": 241.059104,
+    "end": 241.459104,
+    "frame": 7232,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 22,
+    "word": "решает",
+    "start": 241.519104,
+    "end": 241.964104,
+    "frame": 7246,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 22,
+    "word": "задачи,",
+    "start": 241.964104,
+    "end": 242.399104,
+    "frame": 7259,
+    "confidence": 0.988
+  },
+  {
+    "phrase": 22,
+    "word": "где",
+    "start": 242.679104,
+    "end": 242.879104,
+    "frame": 7280,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 22,
+    "word": "следующий",
+    "start": 242.919104,
+    "end": 243.559104,
+    "frame": 7288,
+    "confidence": 0.985
+  },
+  {
+    "phrase": 22,
+    "word": "шаг",
+    "start": 243.579104,
+    "end": 243.854104,
+    "frame": 7307,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 22,
+    "word": "зависит",
+    "start": 243.859104,
+    "end": 244.304104,
+    "frame": 7316,
+    "confidence": 0.967
+  },
+  {
+    "phrase": 22,
+    "word": "от",
+    "start": 244.304104,
+    "end": 244.424104,
+    "frame": 7329,
+    "confidence": 0.999
+  },
+  {
+    "phrase": 22,
+    "word": "предыдущего.",
+    "start": 244.424104,
+    "end": 245.159104,
+    "frame": 7333,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 22,
+    "word": "Графический",
+    "start": 245.559104,
+    "end": 246.294104,
+    "frame": 7367,
+    "confidence": 0.914
+  },
+  {
+    "phrase": 22,
+    "word": "выигрывает",
+    "start": 246.299104,
+    "end": 246.854104,
+    "frame": 7389,
+    "confidence": 0.945
+  },
+  {
+    "phrase": 22,
+    "word": "там,",
+    "start": 246.859104,
+    "end": 247.159104,
+    "frame": 7406,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 22,
+    "word": "где",
+    "start": 247.339104,
+    "end": 247.519104,
+    "frame": 7420,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 22,
+    "word": "тысячи",
+    "start": 247.539104,
+    "end": 247.974104,
+    "frame": 7426,
+    "confidence": 0.996
+  },
+  {
+    "phrase": 22,
+    "word": "похожих",
+    "start": 247.979104,
+    "end": 248.559104,
+    "frame": 7439,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 22,
+    "word": "операций",
+    "start": 248.599104,
+    "end": 249.139104,
+    "frame": 7458,
+    "confidence": 0.96
+  },
+  {
+    "phrase": 22,
+    "word": "можно",
+    "start": 249.159104,
+    "end": 249.494104,
+    "frame": 7475,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 22,
+    "word": "выполнять",
+    "start": 249.499104,
+    "end": 250.034104,
+    "frame": 7485,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 22,
+    "word": "одновременно.",
+    "start": 250.039104,
+    "end": 250.699104,
+    "frame": 7501,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 23,
+    "word": "Чтобы",
+    "start": 251.364292,
+    "end": 251.704292,
+    "frame": 7541,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 23,
+    "word": "физик",
+    "start": 251.784292,
+    "end": 252.159292,
+    "frame": 7554,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 23,
+    "word": "мог",
+    "start": 252.164292,
+    "end": 252.384292,
+    "frame": 7565,
+    "confidence": 0.991
+  },
+  {
+    "phrase": 23,
+    "word": "использовать",
+    "start": 252.404292,
+    "end": 253.089292,
+    "frame": 7572,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 23,
+    "word": "видеокарту",
+    "start": 253.089292,
+    "end": 253.724292,
+    "frame": 7593,
+    "confidence": 0.798
+  },
+  {
+    "phrase": 23,
+    "word": "для",
+    "start": 253.764292,
+    "end": 253.929292,
+    "frame": 7613,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 23,
+    "word": "вычислений,",
+    "start": 253.929292,
+    "end": 254.604292,
+    "frame": 7618,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 23,
+    "word": "задачу",
+    "start": 254.904292,
+    "end": 255.359292,
+    "frame": 7647,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 23,
+    "word": "приходилось",
+    "start": 255.364292,
+    "end": 255.979292,
+    "frame": 7661,
+    "confidence": 0.909
+  },
+  {
+    "phrase": 23,
+    "word": "описывать",
+    "start": 255.984292,
+    "end": 256.569292,
+    "frame": 7680,
+    "confidence": 0.996
+  },
+  {
+    "phrase": 23,
+    "word": "через",
+    "start": 256.569292,
+    "end": 256.889292,
+    "frame": 7697,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 23,
+    "word": "графические",
+    "start": 256.889292,
+    "end": 257.539292,
+    "frame": 7707,
+    "confidence": 0.999
+  },
+  {
+    "phrase": 23,
+    "word": "команды.",
+    "start": 257.544292,
+    "end": 258.044292,
+    "frame": 7726,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 23,
+    "word": "Даже",
+    "start": 258.424292,
+    "end": 258.679292,
+    "frame": 7753,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 23,
+    "word": "тогда,",
+    "start": 258.684292,
+    "end": 259.024292,
+    "frame": 7761,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 23,
+    "word": "когда",
+    "start": 259.084292,
+    "end": 259.399292,
+    "frame": 7773,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 23,
+    "word": "ему",
+    "start": 259.404292,
+    "end": 259.589292,
+    "frame": 7782,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 23,
+    "word": "вообще",
+    "start": 259.589292,
+    "end": 259.944292,
+    "frame": 7788,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 23,
+    "word": "не",
+    "start": 260.164292,
+    "end": 260.289292,
+    "frame": 7805,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 23,
+    "word": "требовалась",
+    "start": 260.289292,
+    "end": 260.869292,
+    "frame": 7809,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 23,
+    "word": "картинка.",
+    "start": 260.869292,
+    "end": 261.404292,
+    "frame": 7826,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 24,
+    "word": "В",
+    "start": 262.112708,
+    "end": 262.197708,
+    "frame": 7863,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 24,
+    "word": "две",
+    "start": 262.197708,
+    "end": 262.392708,
+    "frame": 7866,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 24,
+    "word": "тысячи",
+    "start": 262.432708,
+    "end": 262.892708,
+    "frame": 7873,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 24,
+    "word": "шестом",
+    "start": 262.932708,
+    "end": 263.347708,
+    "frame": 7888,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 24,
+    "word": "году",
+    "start": 263.352708,
+    "end": 263.632708,
+    "frame": 7901,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 24,
+    "word": "NVIDIA",
+    "start": 264.052708,
+    "end": 264.547708,
+    "frame": 7922,
+    "confidence": 0.977
+  },
+  {
+    "phrase": 24,
+    "word": "представила",
+    "start": 264.552708,
+    "end": 265.172708,
+    "frame": 7937,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 24,
+    "word": "архитектуру",
+    "start": 265.212708,
+    "end": 265.892708,
+    "frame": 7956,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 24,
+    "word": "CUDA.",
+    "start": 265.952708,
+    "end": 266.272708,
+    "frame": 7979,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 24,
+    "word": "Программисты",
+    "start": 266.672708,
+    "end": 267.452708,
+    "frame": 8000,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 24,
+    "word": "получили",
+    "start": 267.652708,
+    "end": 268.172708,
+    "frame": 8030,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 24,
+    "word": "доступ",
+    "start": 268.192708,
+    "end": 268.647708,
+    "frame": 8046,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 24,
+    "word": "к",
+    "start": 268.652708,
+    "end": 268.747708,
+    "frame": 8060,
+    "confidence": 0.956
+  },
+  {
+    "phrase": 24,
+    "word": "параллельным",
+    "start": 268.752708,
+    "end": 269.387708,
+    "frame": 8063,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 24,
+    "word": "вычислениям,",
+    "start": 269.387708,
+    "end": 270.092708,
+    "frame": 8082,
+    "confidence": 0.999
+  },
+  {
+    "phrase": 24,
+    "word": "даже",
+    "start": 270.232708,
+    "end": 270.512708,
+    "frame": 8107,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 24,
+    "word": "если",
+    "start": 270.552708,
+    "end": 270.837708,
+    "frame": 8117,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 24,
+    "word": "на",
+    "start": 270.837708,
+    "end": 270.957708,
+    "frame": 8125,
+    "confidence": 0.989
+  },
+  {
+    "phrase": 24,
+    "word": "экране",
+    "start": 270.957708,
+    "end": 271.367708,
+    "frame": 8129,
+    "confidence": 0.833
+  },
+  {
+    "phrase": 24,
+    "word": "не",
+    "start": 271.372708,
+    "end": 271.487708,
+    "frame": 8141,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 24,
+    "word": "появится",
+    "start": 271.492708,
+    "end": 272.072708,
+    "frame": 8145,
+    "confidence": 0.855
+  },
+  {
+    "phrase": 24,
+    "word": "ни",
+    "start": 272.092708,
+    "end": 272.207708,
+    "frame": 8163,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 24,
+    "word": "одного",
+    "start": 272.212708,
+    "end": 272.552708,
+    "frame": 8166,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 24,
+    "word": "пикселя.",
+    "start": 272.592708,
+    "end": 273.072708,
+    "frame": 8178,
+    "confidence": 0.924
+  },
+  {
+    "phrase": 25,
+    "word": "Теперь",
+    "start": 273.723896,
+    "end": 274.108896,
+    "frame": 8212,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 25,
+    "word": "представьте",
+    "start": 274.108896,
+    "end": 274.678896,
+    "frame": 8223,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 25,
+    "word": "таблицу",
+    "start": 274.683896,
+    "end": 275.243896,
+    "frame": 8241,
+    "confidence": 0.985
+  },
+  {
+    "phrase": 25,
+    "word": "чисел",
+    "start": 275.503896,
+    "end": 275.858896,
+    "frame": 8265,
+    "confidence": 0.999
+  },
+  {
+    "phrase": 25,
+    "word": "вместо",
+    "start": 275.858896,
+    "end": 276.248896,
+    "frame": 8276,
+    "confidence": 0.998
+  },
+  {
+    "phrase": 25,
+    "word": "изображения.",
+    "start": 276.248896,
+    "end": 276.883896,
+    "frame": 8287,
+    "confidence": 0.992
+  },
+  {
+    "phrase": 25,
+    "word": "Если",
+    "start": 277.323896,
+    "end": 277.638896,
+    "frame": 8320,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 25,
+    "word": "значения",
+    "start": 277.643896,
+    "end": 278.203896,
+    "frame": 8329,
+    "confidence": 0.992
+  },
+  {
+    "phrase": 25,
+    "word": "в",
+    "start": 278.243896,
+    "end": 278.328896,
+    "frame": 8347,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 25,
+    "word": "тысячах",
+    "start": 278.328896,
+    "end": 278.898896,
+    "frame": 8350,
+    "confidence": 0.911
+  },
+  {
+    "phrase": 25,
+    "word": "ячеек",
+    "start": 278.903896,
+    "end": 279.423896,
+    "frame": 8367,
+    "confidence": 0.644
+  },
+  {
+    "phrase": 25,
+    "word": "можно",
+    "start": 279.463896,
+    "end": 279.818896,
+    "frame": 8384,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 25,
+    "word": "обрабатывать",
+    "start": 279.823896,
+    "end": 280.438896,
+    "frame": 8395,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 25,
+    "word": "независимо,",
+    "start": 280.438896,
+    "end": 281.123896,
+    "frame": 8413,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 25,
+    "word": "всё",
+    "start": 281.323896,
+    "end": 281.523896,
+    "frame": 8440,
+    "confidence": 0.667
+  },
+  {
+    "phrase": 25,
+    "word": "тот",
+    "start": 281.583896,
+    "end": 281.798896,
+    "frame": 8448,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 25,
+    "word": "же",
+    "start": 281.803896,
+    "end": 281.923896,
+    "frame": 8454,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 25,
+    "word": "принцип",
+    "start": 281.963896,
+    "end": 282.388896,
+    "frame": 8459,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 25,
+    "word": "ускоряет",
+    "start": 282.388896,
+    "end": 282.898896,
+    "frame": 8472,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 25,
+    "word": "работу.",
+    "start": 282.903896,
+    "end": 283.363896,
+    "frame": 8487,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 25,
+    "word": "И",
+    "start": 283.683896,
+    "end": 283.778896,
+    "frame": 8511,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 25,
+    "word": "тут",
+    "start": 283.783896,
+    "end": 283.988896,
+    "frame": 8514,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 25,
+    "word": "появляется",
+    "start": 283.988896,
+    "end": 284.698896,
+    "frame": 8520,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 25,
+    "word": "нейронная",
+    "start": 284.703896,
+    "end": 285.218896,
+    "frame": 8541,
+    "confidence": 0.698
+  },
+  {
+    "phrase": 25,
+    "word": "сеть.",
+    "start": 285.223896,
+    "end": 285.543896,
+    "frame": 8557,
+    "confidence": 0.997
+  },
+  {
+    "phrase": 26,
+    "word": "В",
+    "start": 287.123917,
+    "end": 287.208917,
+    "frame": 8614,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 26,
+    "word": "две",
+    "start": 287.208917,
+    "end": 287.403917,
+    "frame": 8616,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 26,
+    "word": "тысячи",
+    "start": 287.423917,
+    "end": 287.858917,
+    "frame": 8623,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 26,
+    "word": "двенадцатом",
+    "start": 287.863917,
+    "end": 288.408917,
+    "frame": 8636,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 26,
+    "word": "году",
+    "start": 288.408917,
+    "end": 288.663917,
+    "frame": 8652,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 26,
+    "word": "исследователи",
+    "start": 289.023917,
+    "end": 289.788917,
+    "frame": 8671,
+    "confidence": 0.941
+  },
+  {
+    "phrase": 26,
+    "word": "из",
+    "start": 289.788917,
+    "end": 289.888917,
+    "frame": 8694,
+    "confidence": 0.949
+  },
+  {
+    "phrase": 26,
+    "word": "Университета",
+    "start": 289.888917,
+    "end": 290.663917,
+    "frame": 8697,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 26,
+    "word": "Торонто",
+    "start": 290.683917,
+    "end": 291.183917,
+    "frame": 8721,
+    "confidence": 0.811
+  },
+  {
+    "phrase": 26,
+    "word": "описали",
+    "start": 291.263917,
+    "end": 291.783917,
+    "frame": 8738,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 26,
+    "word": "сеть,",
+    "start": 291.803917,
+    "end": 292.083917,
+    "frame": 8754,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 26,
+    "word": "которая",
+    "start": 292.223917,
+    "end": 292.678917,
+    "frame": 8767,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 26,
+    "word": "училась",
+    "start": 292.683917,
+    "end": 293.138917,
+    "frame": 8781,
+    "confidence": 0.997
+  },
+  {
+    "phrase": 26,
+    "word": "различать",
+    "start": 293.143917,
+    "end": 293.683917,
+    "frame": 8794,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 26,
+    "word": "объекты",
+    "start": 293.883917,
+    "end": 294.388917,
+    "frame": 8817,
+    "confidence": 0.903
+  },
+  {
+    "phrase": 26,
+    "word": "на",
+    "start": 294.388917,
+    "end": 294.498917,
+    "frame": 8832,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 26,
+    "word": "фотографиях.",
+    "start": 294.498917,
+    "end": 295.263917,
+    "frame": 8835,
+    "confidence": 0.939
+  },
+  {
+    "phrase": 26,
+    "word": "Эту",
+    "start": 295.643917,
+    "end": 295.923917,
+    "frame": 8869,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 26,
+    "word": "работу",
+    "start": 295.983917,
+    "end": 296.443917,
+    "frame": 8880,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 26,
+    "word": "сегодня",
+    "start": 296.483917,
+    "end": 296.923917,
+    "frame": 8895,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 26,
+    "word": "знают",
+    "start": 296.963917,
+    "end": 297.358917,
+    "frame": 8909,
+    "confidence": 0.916
+  },
+  {
+    "phrase": 26,
+    "word": "под",
+    "start": 297.363917,
+    "end": 297.578917,
+    "frame": 8921,
+    "confidence": 0.992
+  },
+  {
+    "phrase": 26,
+    "word": "именем",
+    "start": 297.583917,
+    "end": 297.958917,
+    "frame": 8928,
+    "confidence": 0.834
+  },
+  {
+    "phrase": 26,
+    "word": "AlexNet.",
+    "start": 297.958917,
+    "end": 298.503917,
+    "frame": 8939,
+    "confidence": 0.993
+  },
+  {
+    "phrase": 27,
+    "word": "Для",
+    "start": 299.189313,
+    "end": 299.364312,
+    "frame": 8976,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 27,
+    "word": "обучения",
+    "start": 299.369312,
+    "end": 299.909312,
+    "frame": 8981,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 27,
+    "word": "одной",
+    "start": 299.929312,
+    "end": 300.249312,
+    "frame": 8998,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 27,
+    "word": "сети",
+    "start": 300.269313,
+    "end": 300.589313,
+    "frame": 9008,
+    "confidence": 0.998
+  },
+  {
+    "phrase": 27,
+    "word": "понадобились",
+    "start": 300.609312,
+    "end": 301.414312,
+    "frame": 9018,
+    "confidence": 0.995
+  },
+  {
+    "phrase": 27,
+    "word": "две",
+    "start": 301.414312,
+    "end": 301.629313,
+    "frame": 9042,
+    "confidence": 0.443
+  },
+  {
+    "phrase": 27,
+    "word": "видеокарты",
+    "start": 301.649313,
+    "end": 302.289312,
+    "frame": 9049,
+    "confidence": 0.646
+  },
+  {
+    "phrase": 27,
+    "word": "NVIDIA",
+    "start": 302.309312,
+    "end": 302.869312,
+    "frame": 9069,
+    "confidence": 0.715
+  },
+  {
+    "phrase": 27,
+    "word": "и",
+    "start": 303.149313,
+    "end": 303.249312,
+    "frame": 9094,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 27,
+    "word": "примерно",
+    "start": 303.269313,
+    "end": 303.789312,
+    "frame": 9098,
+    "confidence": 0.889
+  },
+  {
+    "phrase": 27,
+    "word": "пять",
+    "start": 303.829313,
+    "end": 304.154313,
+    "frame": 9115,
+    "confidence": 0.75
+  },
+  {
+    "phrase": 27,
+    "word": "или",
+    "start": 304.154313,
+    "end": 304.329313,
+    "frame": 9125,
+    "confidence": 0.667
+  },
+  {
+    "phrase": 27,
+    "word": "шесть",
+    "start": 304.369312,
+    "end": 304.674312,
+    "frame": 9131,
+    "confidence": 0.961
+  },
+  {
+    "phrase": 27,
+    "word": "дней.",
+    "start": 304.674312,
+    "end": 305.029313,
+    "frame": 9140,
+    "confidence": 0.999
+  },
+  {
+    "phrase": 27,
+    "word": "Обучающая",
+    "start": 305.409312,
+    "end": 306.164312,
+    "frame": 9162,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 27,
+    "word": "выборка",
+    "start": 306.169312,
+    "end": 306.584313,
+    "frame": 9185,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 27,
+    "word": "включала",
+    "start": 306.589313,
+    "end": 307.209313,
+    "frame": 9198,
+    "confidence": 0.998
+  },
+  {
+    "phrase": 27,
+    "word": "около",
+    "start": 307.469313,
+    "end": 307.869312,
+    "frame": 9224,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 27,
+    "word": "миллиона",
+    "start": 307.909312,
+    "end": 308.444313,
+    "frame": 9237,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 27,
+    "word": "двухсот",
+    "start": 308.449313,
+    "end": 308.969313,
+    "frame": 9253,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 27,
+    "word": "тысяч",
+    "start": 308.989312,
+    "end": 309.344313,
+    "frame": 9270,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 27,
+    "word": "изображений.",
+    "start": 309.344313,
+    "end": 310.069313,
+    "frame": 9280,
+    "confidence": 0.974
+  },
+  {
+    "phrase": 28,
+    "word": "Пока",
+    "start": 310.666979,
+    "end": 310.944479,
+    "frame": 9320,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 28,
+    "word": "одна",
+    "start": 310.964479,
+    "end": 311.244479,
+    "frame": 9329,
+    "confidence": 0.995
+  },
+  {
+    "phrase": 28,
+    "word": "и",
+    "start": 311.384479,
+    "end": 311.484479,
+    "frame": 9342,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 28,
+    "word": "та",
+    "start": 311.504479,
+    "end": 311.644479,
+    "frame": 9345,
+    "confidence": 0.993
+  },
+  {
+    "phrase": 28,
+    "word": "же",
+    "start": 311.664479,
+    "end": 311.804479,
+    "frame": 9350,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 28,
+    "word": "операция",
+    "start": 311.844479,
+    "end": 312.444479,
+    "frame": 9355,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 28,
+    "word": "повторялась",
+    "start": 312.464479,
+    "end": 313.169479,
+    "frame": 9374,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 28,
+    "word": "для",
+    "start": 313.169479,
+    "end": 313.324479,
+    "frame": 9395,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 28,
+    "word": "разных",
+    "start": 313.344479,
+    "end": 313.729479,
+    "frame": 9400,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 28,
+    "word": "участков",
+    "start": 313.729479,
+    "end": 314.239479,
+    "frame": 9412,
+    "confidence": 0.998
+  },
+  {
+    "phrase": 28,
+    "word": "снимка,",
+    "start": 314.244479,
+    "end": 314.664479,
+    "frame": 9427,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 28,
+    "word": "сеть",
+    "start": 315.044479,
+    "end": 315.289479,
+    "frame": 9451,
+    "confidence": 0.906
+  },
+  {
+    "phrase": 28,
+    "word": "меняла",
+    "start": 315.289479,
+    "end": 315.704479,
+    "frame": 9459,
+    "confidence": 0.996
+  },
+  {
+    "phrase": 28,
+    "word": "свои",
+    "start": 315.744479,
+    "end": 316.009479,
+    "frame": 9472,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 28,
+    "word": "внутренние",
+    "start": 316.009479,
+    "end": 316.639479,
+    "frame": 9480,
+    "confidence": 0.906
+  },
+  {
+    "phrase": 28,
+    "word": "числа.",
+    "start": 316.644479,
+    "end": 317.084479,
+    "frame": 9499,
+    "confidence": 0.976
+  },
+  {
+    "phrase": 28,
+    "word": "Постепенно",
+    "start": 317.424479,
+    "end": 318.124479,
+    "frame": 9523,
+    "confidence": 0.862
+  },
+  {
+    "phrase": 28,
+    "word": "из",
+    "start": 318.164479,
+    "end": 318.299479,
+    "frame": 9545,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 28,
+    "word": "таких",
+    "start": 318.299479,
+    "end": 318.629479,
+    "frame": 9549,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 28,
+    "word": "изменений",
+    "start": 318.629479,
+    "end": 319.204479,
+    "frame": 9559,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 28,
+    "word": "и",
+    "start": 319.444479,
+    "end": 319.544479,
+    "frame": 9583,
+    "confidence": 0.865
+  },
+  {
+    "phrase": 28,
+    "word": "складывалось",
+    "start": 319.604479,
+    "end": 320.284479,
+    "frame": 9588,
+    "confidence": 0.982
+  },
+  {
+    "phrase": 28,
+    "word": "распознавание.",
+    "start": 320.304479,
+    "end": 321.104479,
+    "frame": 9609,
+    "confidence": 0.992
+  },
+  {
+    "phrase": 29,
+    "word": "На",
+    "start": 321.814979,
+    "end": 321.934979,
+    "frame": 9654,
+    "confidence": 0.5
+  },
+  {
+    "phrase": 29,
+    "word": "конкурсе",
+    "start": 321.974979,
+    "end": 322.554979,
+    "frame": 9659,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 29,
+    "word": "можно",
+    "start": 322.574979,
+    "end": 322.909979,
+    "frame": 9677,
+    "confidence": 0.998
+  },
+  {
+    "phrase": 29,
+    "word": "было",
+    "start": 322.914979,
+    "end": 323.169979,
+    "frame": 9687,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 29,
+    "word": "предложить",
+    "start": 323.174979,
+    "end": 323.729979,
+    "frame": 9695,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 29,
+    "word": "пять",
+    "start": 323.734979,
+    "end": 324.009979,
+    "frame": 9712,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 29,
+    "word": "ответов.",
+    "start": 324.014979,
+    "end": 324.554979,
+    "frame": 9720,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 29,
+    "word": "Ошибка",
+    "start": 324.854979,
+    "end": 325.334979,
+    "frame": 9746,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 29,
+    "word": "засчитывалась,",
+    "start": 325.354979,
+    "end": 326.134979,
+    "frame": 9761,
+    "confidence": 0.943
+  },
+  {
+    "phrase": 29,
+    "word": "если",
+    "start": 326.414979,
+    "end": 326.729979,
+    "frame": 9792,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 29,
+    "word": "правильной",
+    "start": 326.734979,
+    "end": 327.219979,
+    "frame": 9802,
+    "confidence": 0.835
+  },
+  {
+    "phrase": 29,
+    "word": "категории",
+    "start": 327.219979,
+    "end": 327.894979,
+    "frame": 9817,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 29,
+    "word": "среди",
+    "start": 327.914979,
+    "end": 328.229979,
+    "frame": 9837,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 29,
+    "word": "них",
+    "start": 328.234979,
+    "end": 328.439979,
+    "frame": 9847,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 29,
+    "word": "не",
+    "start": 328.439979,
+    "end": 328.554979,
+    "frame": 9853,
+    "confidence": 0.987
+  },
+  {
+    "phrase": 29,
+    "word": "было.",
+    "start": 328.594979,
+    "end": 328.914979,
+    "frame": 9858,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 29,
+    "word": "Поэтому",
+    "start": 329.234979,
+    "end": 329.694979,
+    "frame": 9877,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 29,
+    "word": "сравнивать",
+    "start": 329.734979,
+    "end": 330.269979,
+    "frame": 9892,
+    "confidence": 0.999
+  },
+  {
+    "phrase": 29,
+    "word": "команды",
+    "start": 330.274979,
+    "end": 330.834979,
+    "frame": 9908,
+    "confidence": 0.857
+  },
+  {
+    "phrase": 29,
+    "word": "надо",
+    "start": 330.854979,
+    "end": 331.134979,
+    "frame": 9926,
+    "confidence": 0.98
+  },
+  {
+    "phrase": 29,
+    "word": "по",
+    "start": 331.154979,
+    "end": 331.289979,
+    "frame": 9935,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 29,
+    "word": "одной",
+    "start": 331.294979,
+    "end": 331.734979,
+    "frame": 9939,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 29,
+    "word": "и",
+    "start": 331.774979,
+    "end": 331.859979,
+    "frame": 9953,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 29,
+    "word": "той",
+    "start": 331.859979,
+    "end": 332.079979,
+    "frame": 9956,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 29,
+    "word": "же",
+    "start": 332.079979,
+    "end": 332.214979,
+    "frame": 9962,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 29,
+    "word": "мере.",
+    "start": 332.234979,
+    "end": 332.514979,
+    "frame": 9967,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 30,
+    "word": "У",
+    "start": 333.176542,
+    "end": 333.261542,
+    "frame": 9995,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 30,
+    "word": "победившей",
+    "start": 333.261542,
+    "end": 333.961542,
+    "frame": 9998,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 30,
+    "word": "системы",
+    "start": 333.961542,
+    "end": 334.476542,
+    "frame": 10019,
+    "confidence": 0.876
+  },
+  {
+    "phrase": 30,
+    "word": "ошибка",
+    "start": 334.496542,
+    "end": 334.936542,
+    "frame": 10035,
+    "confidence": 0.998
+  },
+  {
+    "phrase": 30,
+    "word": "составила",
+    "start": 334.956542,
+    "end": 335.616542,
+    "frame": 10049,
+    "confidence": 0.999
+  },
+  {
+    "phrase": 30,
+    "word": "около",
+    "start": 335.656542,
+    "end": 336.001542,
+    "frame": 10070,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 30,
+    "word": "пятнадцати",
+    "start": 336.001542,
+    "end": 336.636542,
+    "frame": 10080,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 30,
+    "word": "процентов,",
+    "start": 336.656542,
+    "end": 337.316542,
+    "frame": 10100,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 30,
+    "word": "у",
+    "start": 337.556542,
+    "end": 337.651542,
+    "frame": 10127,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 30,
+    "word": "следующей",
+    "start": 337.656542,
+    "end": 338.241542,
+    "frame": 10130,
+    "confidence": 0.998
+  },
+  {
+    "phrase": 30,
+    "word": "команды —",
+    "start": 338.241542,
+    "end": 338.756542,
+    "frame": 10147,
+    "confidence": 0.857
+  },
+  {
+    "phrase": 30,
+    "word": "около",
+    "start": 339.136542,
+    "end": 339.481542,
+    "frame": 10174,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 30,
+    "word": "двадцати",
+    "start": 339.481542,
+    "end": 339.956542,
+    "frame": 10184,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 30,
+    "word": "шести.",
+    "start": 339.976542,
+    "end": 340.376542,
+    "frame": 10199,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 30,
+    "word": "Разница",
+    "start": 340.836542,
+    "end": 341.371542,
+    "frame": 10225,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 30,
+    "word": "была",
+    "start": 341.376542,
+    "end": 341.621542,
+    "frame": 10241,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 30,
+    "word": "видна",
+    "start": 341.621542,
+    "end": 341.936542,
+    "frame": 10249,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 30,
+    "word": "прямо",
+    "start": 342.116542,
+    "end": 342.461542,
+    "frame": 10263,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 30,
+    "word": "в",
+    "start": 342.461542,
+    "end": 342.531542,
+    "frame": 10274,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 30,
+    "word": "таблице",
+    "start": 342.531542,
+    "end": 342.996542,
+    "frame": 10276,
+    "confidence": 0.986
+  },
+  {
+    "phrase": 30,
+    "word": "результатов.",
+    "start": 343.016542,
+    "end": 343.676542,
+    "frame": 10290,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 31,
+    "word": "Карты,",
+    "start": 344.270062,
+    "end": 344.727562,
+    "frame": 10328,
+    "confidence": 0.976
+  },
+  {
+    "phrase": 31,
+    "word": "задуманные",
+    "start": 344.807563,
+    "end": 345.487563,
+    "frame": 10344,
+    "confidence": 0.996
+  },
+  {
+    "phrase": 31,
+    "word": "для",
+    "start": 345.507563,
+    "end": 345.687563,
+    "frame": 10365,
+    "confidence": 0.996
+  },
+  {
+    "phrase": 31,
+    "word": "игр,",
+    "start": 345.767562,
+    "end": 346.067563,
+    "frame": 10373,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 31,
+    "word": "помогли",
+    "start": 346.327562,
+    "end": 346.727562,
+    "frame": 10390,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 31,
+    "word": "компьютеру",
+    "start": 346.747563,
+    "end": 347.367563,
+    "frame": 10402,
+    "confidence": 0.825
+  },
+  {
+    "phrase": 31,
+    "word": "узнавать",
+    "start": 347.387563,
+    "end": 347.932563,
+    "frame": 10422,
+    "confidence": 0.999
+  },
+  {
+    "phrase": 31,
+    "word": "то,",
+    "start": 347.932563,
+    "end": 348.047563,
+    "frame": 10438,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 31,
+    "word": "что",
+    "start": 348.127563,
+    "end": 348.327562,
+    "frame": 10444,
+    "confidence": 0.994
+  },
+  {
+    "phrase": 31,
+    "word": "изображено",
+    "start": 348.347562,
+    "end": 348.927563,
+    "frame": 10450,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 31,
+    "word": "на",
+    "start": 348.947563,
+    "end": 349.067563,
+    "frame": 10468,
+    "confidence": 0.999
+  },
+  {
+    "phrase": 31,
+    "word": "снимке.",
+    "start": 349.087562,
+    "end": 349.527562,
+    "frame": 10473,
+    "confidence": 0.887
+  },
+  {
+    "phrase": 31,
+    "word": "Отсюда",
+    "start": 349.967562,
+    "end": 350.422563,
+    "frame": 10499,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 31,
+    "word": "уже",
+    "start": 350.427563,
+    "end": 350.647562,
+    "frame": 10513,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 31,
+    "word": "видна",
+    "start": 350.667562,
+    "end": 350.967562,
+    "frame": 10520,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 31,
+    "word": "дорога",
+    "start": 350.987563,
+    "end": 351.407562,
+    "frame": 10530,
+    "confidence": 0.997
+  },
+  {
+    "phrase": 31,
+    "word": "к",
+    "start": 351.587562,
+    "end": 351.662562,
+    "frame": 10548,
+    "confidence": 0.149
+  },
+  {
+    "phrase": 31,
+    "word": "современным",
+    "start": 351.662562,
+    "end": 352.322563,
+    "frame": 10550,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 31,
+    "word": "вычислительным",
+    "start": 352.327562,
+    "end": 353.087562,
+    "frame": 10570,
+    "confidence": 0.999
+  },
+  {
+    "phrase": 31,
+    "word": "центрам.",
+    "start": 353.107562,
+    "end": 353.587562,
+    "frame": 10593,
+    "confidence": 0.889
+  },
+  {
+    "phrase": 32,
+    "word": "Апрель",
+    "start": 355.190396,
+    "end": 355.565396,
+    "frame": 10656,
+    "confidence": 0.907
+  },
+  {
+    "phrase": 32,
+    "word": "две",
+    "start": 355.570396,
+    "end": 355.790396,
+    "frame": 10667,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 32,
+    "word": "тысячи",
+    "start": 355.810396,
+    "end": 356.265396,
+    "frame": 10674,
+    "confidence": 0.833
+  },
+  {
+    "phrase": 32,
+    "word": "двадцать",
+    "start": 356.270396,
+    "end": 356.735396,
+    "frame": 10688,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 32,
+    "word": "пятого",
+    "start": 356.735396,
+    "end": 357.110396,
+    "frame": 10702,
+    "confidence": 0.842
+  },
+  {
+    "phrase": 32,
+    "word": "года.",
+    "start": 357.150396,
+    "end": 357.470396,
+    "frame": 10715,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 32,
+    "word": "В",
+    "start": 357.790396,
+    "end": 357.855396,
+    "frame": 10734,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 32,
+    "word": "архиве",
+    "start": 357.855396,
+    "end": 358.250396,
+    "frame": 10736,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 32,
+    "word": "комиссии",
+    "start": 358.270396,
+    "end": 358.810396,
+    "frame": 10748,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 32,
+    "word": "по",
+    "start": 358.830396,
+    "end": 358.970396,
+    "frame": 10765,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 32,
+    "word": "ценным",
+    "start": 359.050396,
+    "end": 359.495396,
+    "frame": 10772,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 32,
+    "word": "бумагам",
+    "start": 359.495396,
+    "end": 359.975396,
+    "frame": 10785,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 32,
+    "word": "лежит",
+    "start": 359.975396,
+    "end": 360.325396,
+    "frame": 10799,
+    "confidence": 0.915
+  },
+  {
+    "phrase": 32,
+    "word": "короткий",
+    "start": 360.330396,
+    "end": 360.855396,
+    "frame": 10810,
+    "confidence": 0.985
+  },
+  {
+    "phrase": 32,
+    "word": "отчёт",
+    "start": 360.855396,
+    "end": 361.195396,
+    "frame": 10826,
+    "confidence": 0.402
+  },
+  {
+    "phrase": 32,
+    "word": "NVIDIA.",
+    "start": 361.195396,
+    "end": 361.730396,
+    "frame": 10836,
+    "confidence": 0.856
+  },
+  {
+    "phrase": 32,
+    "word": "Под",
+    "start": 362.110396,
+    "end": 362.305396,
+    "frame": 10863,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 32,
+    "word": "ним",
+    "start": 362.310396,
+    "end": 362.525396,
+    "frame": 10869,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 32,
+    "word": "стоит",
+    "start": 362.530396,
+    "end": 362.910396,
+    "frame": 10876,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 32,
+    "word": "подпись",
+    "start": 362.970396,
+    "end": 363.470396,
+    "frame": 10889,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 32,
+    "word": "финансового",
+    "start": 363.490396,
+    "end": 364.155396,
+    "frame": 10905,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 32,
+    "word": "директора",
+    "start": 364.155396,
+    "end": 364.635396,
+    "frame": 10925,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 32,
+    "word": "компании.",
+    "start": 364.635396,
+    "end": 365.230396,
+    "frame": 10939,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 33,
+    "word": "В",
+    "start": 365.884375,
+    "end": 365.959375,
+    "frame": 10977,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 33,
+    "word": "отчёте",
+    "start": 365.959375,
+    "end": 366.399375,
+    "frame": 10979,
+    "confidence": 0.833
+  },
+  {
+    "phrase": 33,
+    "word": "компания",
+    "start": 366.404375,
+    "end": 366.944375,
+    "frame": 10992,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 33,
+    "word": "сообщила,",
+    "start": 366.984375,
+    "end": 367.584375,
+    "frame": 11010,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 33,
+    "word": "что",
+    "start": 367.624375,
+    "end": 367.804375,
+    "frame": 11029,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 33,
+    "word": "для",
+    "start": 367.844375,
+    "end": 368.024375,
+    "frame": 11035,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 33,
+    "word": "экспорта",
+    "start": 368.044375,
+    "end": 368.524375,
+    "frame": 11041,
+    "confidence": 0.998
+  },
+  {
+    "phrase": 33,
+    "word": "чипа",
+    "start": 368.564375,
+    "end": 368.904375,
+    "frame": 11057,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 33,
+    "word": "H20",
+    "start": 369.144375,
+    "end": 369.779375,
+    "frame": 11074,
+    "confidence": 0.822
+  },
+  {
+    "phrase": 33,
+    "word": "в",
+    "start": 369.779375,
+    "end": 369.839375,
+    "frame": 11093,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 33,
+    "word": "Китай",
+    "start": 369.839375,
+    "end": 370.219375,
+    "frame": 11095,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 33,
+    "word": "нужна",
+    "start": 370.224375,
+    "end": 370.544375,
+    "frame": 11107,
+    "confidence": 0.998
+  },
+  {
+    "phrase": 33,
+    "word": "лицензия.",
+    "start": 370.564375,
+    "end": 371.124375,
+    "frame": 11117,
+    "confidence": 0.834
+  },
+  {
+    "phrase": 33,
+    "word": "Власти",
+    "start": 371.584375,
+    "end": 371.999375,
+    "frame": 11148,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 33,
+    "word": "опасались,",
+    "start": 372.004375,
+    "end": 372.544375,
+    "frame": 11160,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 33,
+    "word": "что",
+    "start": 372.824375,
+    "end": 373.024375,
+    "frame": 11185,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 33,
+    "word": "чипы",
+    "start": 373.084375,
+    "end": 373.384375,
+    "frame": 11193,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 33,
+    "word": "могут",
+    "start": 373.424375,
+    "end": 373.739375,
+    "frame": 11203,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 33,
+    "word": "попасть",
+    "start": 373.744375,
+    "end": 374.199375,
+    "frame": 11212,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 33,
+    "word": "в",
+    "start": 374.199375,
+    "end": 374.259375,
+    "frame": 11226,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 33,
+    "word": "китайский",
+    "start": 374.259375,
+    "end": 374.769375,
+    "frame": 11228,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 33,
+    "word": "суперкомпьютер.",
+    "start": 374.769375,
+    "end": 375.544375,
+    "frame": 11243,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 34,
+    "word": "Верхняя",
+    "start": 376.226396,
+    "end": 376.691396,
+    "frame": 11287,
+    "confidence": 0.716
+  },
+  {
+    "phrase": 34,
+    "word": "граница",
+    "start": 376.691396,
+    "end": 377.166396,
+    "frame": 11301,
+    "confidence": 0.856
+  },
+  {
+    "phrase": 34,
+    "word": "оценки —",
+    "start": 377.186396,
+    "end": 377.706396,
+    "frame": 11316,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 34,
+    "word": "около",
+    "start": 378.166396,
+    "end": 378.526396,
+    "frame": 11345,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 34,
+    "word": "пяти",
+    "start": 378.566396,
+    "end": 378.886396,
+    "frame": 11357,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 34,
+    "word": "с",
+    "start": 378.926396,
+    "end": 379.001396,
+    "frame": 11368,
+    "confidence": 0.999
+  },
+  {
+    "phrase": 34,
+    "word": "половиной",
+    "start": 379.001396,
+    "end": 379.511396,
+    "frame": 11370,
+    "confidence": 0.997
+  },
+  {
+    "phrase": 34,
+    "word": "миллиардов",
+    "start": 379.511396,
+    "end": 380.066396,
+    "frame": 11385,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 34,
+    "word": "долларов.",
+    "start": 380.086396,
+    "end": 380.546396,
+    "frame": 11403,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 34,
+    "word": "Речь",
+    "start": 380.946396,
+    "end": 381.211396,
+    "frame": 11428,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 34,
+    "word": "шла",
+    "start": 381.211396,
+    "end": 381.411396,
+    "frame": 11436,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 34,
+    "word": "о",
+    "start": 381.411396,
+    "end": 381.481396,
+    "frame": 11442,
+    "confidence": 0.991
+  },
+  {
+    "phrase": 34,
+    "word": "возможных",
+    "start": 381.481396,
+    "end": 382.091396,
+    "frame": 11444,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 34,
+    "word": "расходах",
+    "start": 382.091396,
+    "end": 382.631396,
+    "frame": 11463,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 34,
+    "word": "по",
+    "start": 382.631396,
+    "end": 382.731396,
+    "frame": 11479,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 34,
+    "word": "запасам",
+    "start": 382.731396,
+    "end": 383.246396,
+    "frame": 11482,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 34,
+    "word": "чипов,",
+    "start": 383.306396,
+    "end": 383.706396,
+    "frame": 11499,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 34,
+    "word": "обязательствам",
+    "start": 383.966396,
+    "end": 384.731396,
+    "frame": 11519,
+    "confidence": 0.929
+  },
+  {
+    "phrase": 34,
+    "word": "по",
+    "start": 384.731396,
+    "end": 384.831396,
+    "frame": 11542,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 34,
+    "word": "закупкам",
+    "start": 384.831396,
+    "end": 385.421396,
+    "frame": 11545,
+    "confidence": 0.999
+  },
+  {
+    "phrase": 34,
+    "word": "и",
+    "start": 385.426396,
+    "end": 385.511396,
+    "frame": 11563,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 34,
+    "word": "резервам.",
+    "start": 385.511396,
+    "end": 386.046396,
+    "frame": 11565,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 35,
+    "word": "Теперь",
+    "start": 386.614688,
+    "end": 386.967188,
+    "frame": 11598,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 35,
+    "word": "понятнее,",
+    "start": 386.972188,
+    "end": 387.592188,
+    "frame": 11609,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 35,
+    "word": "чем",
+    "start": 387.812187,
+    "end": 388.007187,
+    "frame": 11634,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 35,
+    "word": "занимался",
+    "start": 388.012187,
+    "end": 388.572187,
+    "frame": 11640,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 35,
+    "word": "банковский",
+    "start": 388.592188,
+    "end": 389.177188,
+    "frame": 11658,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 35,
+    "word": "комитет.",
+    "start": 389.177188,
+    "end": 389.672188,
+    "frame": 11675,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 35,
+    "word": "Перед",
+    "start": 390.072187,
+    "end": 390.347188,
+    "frame": 11702,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 35,
+    "word": "ним",
+    "start": 390.352188,
+    "end": 390.547188,
+    "frame": 11711,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 35,
+    "word": "стоял",
+    "start": 390.552188,
+    "end": 390.937187,
+    "frame": 11717,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 35,
+    "word": "вопрос,",
+    "start": 390.937187,
+    "end": 391.432187,
+    "frame": 11728,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 35,
+    "word": "как",
+    "start": 391.672188,
+    "end": 391.857188,
+    "frame": 11750,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 35,
+    "word": "работают",
+    "start": 391.857188,
+    "end": 392.377187,
+    "frame": 11756,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 35,
+    "word": "ограничения,",
+    "start": 392.377187,
+    "end": 393.092188,
+    "frame": 11771,
+    "confidence": 0.997
+  },
+  {
+    "phrase": 35,
+    "word": "когда",
+    "start": 393.352188,
+    "end": 393.647187,
+    "frame": 11801,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 35,
+    "word": "мощные",
+    "start": 393.652188,
+    "end": 394.137187,
+    "frame": 11810,
+    "confidence": 0.997
+  },
+  {
+    "phrase": 35,
+    "word": "вычислительные",
+    "start": 394.137187,
+    "end": 395.017187,
+    "frame": 11824,
+    "confidence": 0.788
+  },
+  {
+    "phrase": 35,
+    "word": "системы",
+    "start": 395.017187,
+    "end": 395.487188,
+    "frame": 11851,
+    "confidence": 0.996
+  },
+  {
+    "phrase": 35,
+    "word": "продаются",
+    "start": 395.492188,
+    "end": 396.187187,
+    "frame": 11865,
+    "confidence": 0.999
+  },
+  {
+    "phrase": 35,
+    "word": "по",
+    "start": 396.192187,
+    "end": 396.327187,
+    "frame": 11886,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 35,
+    "word": "международной",
+    "start": 396.332187,
+    "end": 397.137187,
+    "frame": 11890,
+    "confidence": 0.984
+  },
+  {
+    "phrase": 35,
+    "word": "цепочке",
+    "start": 397.137187,
+    "end": 397.667188,
+    "frame": 11914,
+    "confidence": 0.902
+  },
+  {
+    "phrase": 35,
+    "word": "поставок.",
+    "start": 397.672188,
+    "end": 398.252187,
+    "frame": 11930,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 36,
+    "word": "В",
+    "start": 398.871812,
+    "end": 398.956813,
+    "frame": 11966,
+    "confidence": 0.0
+  },
+  {
+    "phrase": 36,
+    "word": "заключительной",
+    "start": 398.956813,
+    "end": 399.731812,
+    "frame": 11969,
+    "confidence": 0.999
+  },
+  {
+    "phrase": 36,
+    "word": "части",
+    "start": 399.751813,
+    "end": 400.166812,
+    "frame": 11993,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 36,
+    "word": "заседания",
+    "start": 400.171812,
+    "end": 400.771813,
+    "frame": 12005,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 36,
+    "word": "сенатор",
+    "start": 400.831813,
+    "end": 401.331813,
+    "frame": 12025,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 36,
+    "word": "Элизабет",
+    "start": 401.531813,
+    "end": 402.071813,
+    "frame": 12046,
+    "confidence": 0.828
+  },
+  {
+    "phrase": 36,
+    "word": "Уоррен",
+    "start": 402.151813,
+    "end": 402.546812,
+    "frame": 12065,
+    "confidence": 0.794
+  },
+  {
+    "phrase": 36,
+    "word": "спросила,",
+    "start": 402.551812,
+    "end": 403.151813,
+    "frame": 12077,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 36,
+    "word": "опрашивали",
+    "start": 403.451813,
+    "end": 404.036812,
+    "frame": 12104,
+    "confidence": 0.999
+  },
+  {
+    "phrase": 36,
+    "word": "ли",
+    "start": 404.036812,
+    "end": 404.166812,
+    "frame": 12121,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 36,
+    "word": "правоохранительные",
+    "start": 404.171812,
+    "end": 405.091813,
+    "frame": 12125,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 36,
+    "word": "органы",
+    "start": 405.151813,
+    "end": 405.591813,
+    "frame": 12155,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 36,
+    "word": "кого-нибудь",
+    "start": 405.751813,
+    "end": 406.306812,
+    "frame": 12173,
+    "confidence": 0.998
+  },
+  {
+    "phrase": 36,
+    "word": "в",
+    "start": 406.311812,
+    "end": 406.386813,
+    "frame": 12189,
+    "confidence": 0.993
+  },
+  {
+    "phrase": 36,
+    "word": "NVIDIA",
+    "start": 406.386813,
+    "end": 406.891813,
+    "frame": 12192,
+    "confidence": 0.585
+  },
+  {
+    "phrase": 36,
+    "word": "в",
+    "start": 406.911812,
+    "end": 407.006813,
+    "frame": 12207,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 36,
+    "word": "связи",
+    "start": 407.011813,
+    "end": 407.411812,
+    "frame": 12210,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 36,
+    "word": "с",
+    "start": 407.451813,
+    "end": 407.526813,
+    "frame": 12224,
+    "confidence": 0.782
+  },
+  {
+    "phrase": 36,
+    "word": "контрабандой",
+    "start": 407.526813,
+    "end": 408.206813,
+    "frame": 12226,
+    "confidence": 0.993
+  },
+  {
+    "phrase": 36,
+    "word": "чипов.",
+    "start": 408.211813,
+    "end": 408.611812,
+    "frame": 12246,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 36,
+    "word": "Ответ",
+    "start": 408.991812,
+    "end": 409.331813,
+    "frame": 12270,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 36,
+    "word": "стоит",
+    "start": 409.351812,
+    "end": 409.726812,
+    "frame": 12281,
+    "confidence": 0.998
+  },
+  {
+    "phrase": 36,
+    "word": "читать",
+    "start": 409.731812,
+    "end": 410.156813,
+    "frame": 12292,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 36,
+    "word": "целиком.",
+    "start": 410.156813,
+    "end": 410.671812,
+    "frame": 12305,
+    "confidence": 0.985
+  },
+  {
+    "phrase": 37,
+    "word": "Хуанг",
+    "start": 412.246083,
+    "end": 412.711083,
+    "frame": 12367,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 37,
+    "word": "сначала",
+    "start": 412.711083,
+    "end": 413.181083,
+    "frame": 12381,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 37,
+    "word": "сказал,",
+    "start": 413.186083,
+    "end": 413.706083,
+    "frame": 12396,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 37,
+    "word": "что",
+    "start": 413.726083,
+    "end": 413.891083,
+    "frame": 12412,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 37,
+    "word": "не",
+    "start": 413.891083,
+    "end": 414.021083,
+    "frame": 12417,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 37,
+    "word": "знает",
+    "start": 414.026083,
+    "end": 414.381083,
+    "frame": 12421,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 37,
+    "word": "ответа.",
+    "start": 414.386083,
+    "end": 414.826083,
+    "frame": 12432,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 37,
+    "word": "После",
+    "start": 415.206083,
+    "end": 415.481083,
+    "frame": 12456,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 37,
+    "word": "уточнения",
+    "start": 415.481083,
+    "end": 416.106083,
+    "frame": 12464,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 37,
+    "word": "он",
+    "start": 416.226083,
+    "end": 416.411083,
+    "frame": 12487,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 37,
+    "word": "рассказал",
+    "start": 416.411083,
+    "end": 416.966083,
+    "frame": 12492,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 37,
+    "word": "о",
+    "start": 417.006083,
+    "end": 417.101083,
+    "frame": 12510,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 37,
+    "word": "контактах",
+    "start": 417.106083,
+    "end": 417.731083,
+    "frame": 12513,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 37,
+    "word": "компании",
+    "start": 417.731083,
+    "end": 418.326083,
+    "frame": 12532,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 37,
+    "word": "с",
+    "start": 418.546083,
+    "end": 418.631083,
+    "frame": 12556,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 37,
+    "word": "министерством",
+    "start": 418.631083,
+    "end": 419.346083,
+    "frame": 12559,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 37,
+    "word": "юстиции",
+    "start": 419.386083,
+    "end": 419.986083,
+    "frame": 12582,
+    "confidence": 0.915
+  },
+  {
+    "phrase": 37,
+    "word": "и",
+    "start": 420.166083,
+    "end": 420.251083,
+    "frame": 12605,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 37,
+    "word": "комиссией",
+    "start": 420.251083,
+    "end": 420.941083,
+    "frame": 12608,
+    "confidence": 0.992
+  },
+  {
+    "phrase": 37,
+    "word": "по",
+    "start": 420.946083,
+    "end": 421.086083,
+    "frame": 12628,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 37,
+    "word": "ценным",
+    "start": 421.126083,
+    "end": 421.481083,
+    "frame": 12634,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 37,
+    "word": "бумагам.",
+    "start": 421.481083,
+    "end": 421.966083,
+    "frame": 12644,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 38,
+    "word": "Уоррен",
+    "start": 422.607354,
+    "end": 423.107354,
+    "frame": 12678,
+    "confidence": 0.674
+  },
+  {
+    "phrase": 38,
+    "word": "переспросила",
+    "start": 423.127354,
+    "end": 423.927354,
+    "frame": 12694,
+    "confidence": 0.995
+  },
+  {
+    "phrase": 38,
+    "word": "о",
+    "start": 423.947354,
+    "end": 424.022354,
+    "frame": 12718,
+    "confidence": 0.0
+  },
+  {
+    "phrase": 38,
+    "word": "расследовании.",
+    "start": 424.022354,
+    "end": 424.747354,
+    "frame": 12721,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 38,
+    "word": "Хуанг",
+    "start": 424.987354,
+    "end": 425.372354,
+    "frame": 12750,
+    "confidence": 0.799
+  },
+  {
+    "phrase": 38,
+    "word": "уточнил,",
+    "start": 425.372354,
+    "end": 425.887354,
+    "frame": 12761,
+    "confidence": 0.859
+  },
+  {
+    "phrase": 38,
+    "word": "что",
+    "start": 426.007354,
+    "end": 426.142354,
+    "frame": 12780,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 38,
+    "word": "компания",
+    "start": 426.142354,
+    "end": 426.667354,
+    "frame": 12784,
+    "confidence": 0.999
+  },
+  {
+    "phrase": 38,
+    "word": "проводит",
+    "start": 426.707354,
+    "end": 427.187354,
+    "frame": 12801,
+    "confidence": 0.961
+  },
+  {
+    "phrase": 38,
+    "word": "собственную",
+    "start": 427.227354,
+    "end": 427.812354,
+    "frame": 12817,
+    "confidence": 0.913
+  },
+  {
+    "phrase": 38,
+    "word": "проверку.",
+    "start": 427.812354,
+    "end": 428.347354,
+    "frame": 12834,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 38,
+    "word": "Так",
+    "start": 428.707354,
+    "end": 428.942354,
+    "frame": 12861,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 38,
+    "word": "в",
+    "start": 428.942354,
+    "end": 429.022354,
+    "frame": 12868,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 38,
+    "word": "нескольких",
+    "start": 429.022354,
+    "end": 429.562354,
+    "frame": 12871,
+    "confidence": 0.999
+  },
+  {
+    "phrase": 38,
+    "word": "репликах",
+    "start": 429.562354,
+    "end": 430.122354,
+    "frame": 12887,
+    "confidence": 0.921
+  },
+  {
+    "phrase": 38,
+    "word": "разделились",
+    "start": 430.127354,
+    "end": 430.767354,
+    "frame": 12904,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 38,
+    "word": "два",
+    "start": 430.947354,
+    "end": 431.122354,
+    "frame": 12928,
+    "confidence": 0.99
+  },
+  {
+    "phrase": 38,
+    "word": "разных",
+    "start": 431.127354,
+    "end": 431.482354,
+    "frame": 12934,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 38,
+    "word": "вопроса:",
+    "start": 431.482354,
+    "end": 431.947354,
+    "frame": 12944,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 38,
+    "word": "кто",
+    "start": 432.187354,
+    "end": 432.367354,
+    "frame": 12966,
+    "confidence": 0.926
+  },
+  {
+    "phrase": 38,
+    "word": "ищет",
+    "start": 432.407354,
+    "end": 432.682354,
+    "frame": 12972,
+    "confidence": 0.644
+  },
+  {
+    "phrase": 38,
+    "word": "сведения",
+    "start": 432.687354,
+    "end": 433.207354,
+    "frame": 12981,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 38,
+    "word": "и",
+    "start": 433.447354,
+    "end": 433.532354,
+    "frame": 13003,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 38,
+    "word": "у",
+    "start": 433.532354,
+    "end": 433.612354,
+    "frame": 13006,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 38,
+    "word": "кого",
+    "start": 433.612354,
+    "end": 433.867354,
+    "frame": 13008,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 38,
+    "word": "они",
+    "start": 433.887354,
+    "end": 434.087354,
+    "frame": 13017,
+    "confidence": 0.98
+  },
+  {
+    "phrase": 38,
+    "word": "есть.",
+    "start": 434.107354,
+    "end": 434.387354,
+    "frame": 13023,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 39,
+    "word": "В",
+    "start": 435.019542,
+    "end": 435.114542,
+    "frame": 13051,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 39,
+    "word": "письменном",
+    "start": 435.119542,
+    "end": 435.644542,
+    "frame": 13054,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 39,
+    "word": "заявлении",
+    "start": 435.644542,
+    "end": 436.259542,
+    "frame": 13069,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 39,
+    "word": "Хуанг",
+    "start": 436.279542,
+    "end": 436.659542,
+    "frame": 13088,
+    "confidence": 0.959
+  },
+  {
+    "phrase": 39,
+    "word": "пояснил",
+    "start": 436.839542,
+    "end": 437.334542,
+    "frame": 13105,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 39,
+    "word": "свою",
+    "start": 437.339542,
+    "end": 437.619542,
+    "frame": 13120,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 39,
+    "word": "позицию.",
+    "start": 437.659542,
+    "end": 438.239542,
+    "frame": 13130,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 39,
+    "word": "По",
+    "start": 438.559542,
+    "end": 438.699542,
+    "frame": 13157,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 39,
+    "word": "его",
+    "start": 438.719542,
+    "end": 438.899542,
+    "frame": 13162,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 39,
+    "word": "убеждению,",
+    "start": 438.939542,
+    "end": 439.639542,
+    "frame": 13168,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 39,
+    "word": "NVIDIA",
+    "start": 439.999542,
+    "end": 440.524542,
+    "frame": 13200,
+    "confidence": 0.984
+  },
+  {
+    "phrase": 39,
+    "word": "не",
+    "start": 440.524542,
+    "end": 440.644542,
+    "frame": 13216,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 39,
+    "word": "продавала",
+    "start": 440.644542,
+    "end": 441.159542,
+    "frame": 13219,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 39,
+    "word": "чипы",
+    "start": 441.179542,
+    "end": 441.494542,
+    "frame": 13235,
+    "confidence": 0.997
+  },
+  {
+    "phrase": 39,
+    "word": "с",
+    "start": 441.499542,
+    "end": 441.584542,
+    "frame": 13245,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 39,
+    "word": "ограничениями",
+    "start": 441.584542,
+    "end": 442.339542,
+    "frame": 13248,
+    "confidence": 0.999
+  },
+  {
+    "phrase": 39,
+    "word": "тем",
+    "start": 442.519542,
+    "end": 442.704542,
+    "frame": 13276,
+    "confidence": 0.698
+  },
+  {
+    "phrase": 39,
+    "word": "покупателям,",
+    "start": 442.704542,
+    "end": 443.419542,
+    "frame": 13281,
+    "confidence": 0.983
+  },
+  {
+    "phrase": 39,
+    "word": "которых",
+    "start": 443.599542,
+    "end": 443.934542,
+    "frame": 13308,
+    "confidence": 0.759
+  },
+  {
+    "phrase": 39,
+    "word": "считала",
+    "start": 443.934542,
+    "end": 444.344542,
+    "frame": 13318,
+    "confidence": 0.999
+  },
+  {
+    "phrase": 39,
+    "word": "причастными",
+    "start": 444.344542,
+    "end": 444.964542,
+    "frame": 13330,
+    "confidence": 0.997
+  },
+  {
+    "phrase": 39,
+    "word": "к",
+    "start": 444.964542,
+    "end": 445.044542,
+    "frame": 13349,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 39,
+    "word": "перенаправлению",
+    "start": 445.044542,
+    "end": 445.854542,
+    "frame": 13351,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 39,
+    "word": "поставок",
+    "start": 445.859542,
+    "end": 446.374542,
+    "frame": 13376,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 39,
+    "word": "в",
+    "start": 446.374542,
+    "end": 446.444542,
+    "frame": 13391,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 39,
+    "word": "Китай.",
+    "start": 446.444542,
+    "end": 446.859542,
+    "frame": 13393,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 40,
+    "word": "Возвращаемся",
+    "start": 447.478833,
+    "end": 448.238833,
+    "frame": 13424,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 40,
+    "word": "к",
+    "start": 448.258833,
+    "end": 448.343833,
+    "frame": 13448,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 40,
+    "word": "поднятой",
+    "start": 448.343833,
+    "end": 448.823833,
+    "frame": 13450,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 40,
+    "word": "руке.",
+    "start": 448.823833,
+    "end": 449.098833,
+    "frame": 13465,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 40,
+    "word": "За",
+    "start": 449.498833,
+    "end": 449.623833,
+    "frame": 13485,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 40,
+    "word": "ней",
+    "start": 449.623833,
+    "end": 449.823833,
+    "frame": 13489,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 40,
+    "word": "уже",
+    "start": 449.823833,
+    "end": 450.023833,
+    "frame": 13495,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 40,
+    "word": "видны",
+    "start": 450.023833,
+    "end": 450.338833,
+    "frame": 13501,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 40,
+    "word": "две",
+    "start": 450.378833,
+    "end": 450.578833,
+    "frame": 13511,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 40,
+    "word": "даты,",
+    "start": 450.618833,
+    "end": 450.958833,
+    "frame": 13519,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 40,
+    "word": "две",
+    "start": 451.218833,
+    "end": 451.398833,
+    "frame": 13537,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 40,
+    "word": "палаты",
+    "start": 451.418833,
+    "end": 451.823833,
+    "frame": 13543,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 40,
+    "word": "Конгресса",
+    "start": 451.823833,
+    "end": 452.398833,
+    "frame": 13555,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 40,
+    "word": "и",
+    "start": 452.618833,
+    "end": 452.713833,
+    "frame": 13579,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 40,
+    "word": "восемь",
+    "start": 452.718833,
+    "end": 453.073833,
+    "frame": 13582,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 40,
+    "word": "советников.",
+    "start": 453.073833,
+    "end": 453.678833,
+    "frame": 13592,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 40,
+    "word": "У",
+    "start": 454.058833,
+    "end": 454.158833,
+    "frame": 13622,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 40,
+    "word": "каждого",
+    "start": 454.178833,
+    "end": 454.663833,
+    "frame": 13625,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 40,
+    "word": "из",
+    "start": 454.663833,
+    "end": 454.803833,
+    "frame": 13640,
+    "confidence": 0.999
+  },
+  {
+    "phrase": 40,
+    "word": "этих",
+    "start": 454.803833,
+    "end": 455.113833,
+    "frame": 13644,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 40,
+    "word": "фактов",
+    "start": 455.118833,
+    "end": 455.558833,
+    "frame": 13654,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 40,
+    "word": "есть",
+    "start": 455.638833,
+    "end": 455.918833,
+    "frame": 13669,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 40,
+    "word": "свой",
+    "start": 455.958833,
+    "end": 456.213833,
+    "frame": 13679,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 40,
+    "word": "источник.",
+    "start": 456.218833,
+    "end": 456.838833,
+    "frame": 13687,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 41,
+    "word": "Но",
+    "start": 457.431438,
+    "end": 457.571438,
+    "frame": 13723,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 41,
+    "word": "главный",
+    "start": 457.591437,
+    "end": 458.046438,
+    "frame": 13728,
+    "confidence": 0.955
+  },
+  {
+    "phrase": 41,
+    "word": "документ",
+    "start": 458.046438,
+    "end": 458.631438,
+    "frame": 13741,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 41,
+    "word": "этой",
+    "start": 458.751438,
+    "end": 458.986438,
+    "frame": 13763,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 41,
+    "word": "сцены",
+    "start": 458.991438,
+    "end": 459.371438,
+    "frame": 13770,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 41,
+    "word": "ещё",
+    "start": 459.411437,
+    "end": 459.631438,
+    "frame": 13782,
+    "confidence": 0.667
+  },
+  {
+    "phrase": 41,
+    "word": "проще:",
+    "start": 459.671438,
+    "end": 460.091437,
+    "frame": 13790,
+    "confidence": 0.997
+  },
+  {
+    "phrase": 41,
+    "word": "строка,",
+    "start": 460.411437,
+    "end": 460.811438,
+    "frame": 13812,
+    "confidence": 0.985
+  },
+  {
+    "phrase": 41,
+    "word": "где",
+    "start": 460.951437,
+    "end": 461.151437,
+    "frame": 13829,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 41,
+    "word": "указано,",
+    "start": 461.171438,
+    "end": 461.731438,
+    "frame": 13835,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 41,
+    "word": "кто",
+    "start": 461.891437,
+    "end": 462.066438,
+    "frame": 13857,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 41,
+    "word": "даёт",
+    "start": 462.071438,
+    "end": 462.406437,
+    "frame": 13862,
+    "confidence": 0.75
+  },
+  {
+    "phrase": 41,
+    "word": "показания.",
+    "start": 462.411437,
+    "end": 463.051438,
+    "frame": 13872,
+    "confidence": 0.891
+  },
+  {
+    "phrase": 41,
+    "word": "Сколько",
+    "start": 463.511437,
+    "end": 463.916437,
+    "frame": 13905,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 41,
+    "word": "бы",
+    "start": 463.916437,
+    "end": 464.071438,
+    "frame": 13917,
+    "confidence": 0.996
+  },
+  {
+    "phrase": 41,
+    "word": "опытных",
+    "start": 464.111438,
+    "end": 464.651437,
+    "frame": 13923,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 41,
+    "word": "юристов",
+    "start": 464.671438,
+    "end": 465.136437,
+    "frame": 13940,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 41,
+    "word": "ни",
+    "start": 465.136437,
+    "end": 465.256438,
+    "frame": 13954,
+    "confidence": 0.5
+  },
+  {
+    "phrase": 41,
+    "word": "поместилось",
+    "start": 465.256438,
+    "end": 465.916437,
+    "frame": 13958,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 41,
+    "word": "в",
+    "start": 465.916437,
+    "end": 466.016437,
+    "frame": 13977,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 41,
+    "word": "кадре,",
+    "start": 466.016437,
+    "end": 466.371438,
+    "frame": 13980,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 41,
+    "word": "у",
+    "start": 466.731438,
+    "end": 466.806438,
+    "frame": 14002,
+    "confidence": 0.995
+  },
+  {
+    "phrase": 41,
+    "word": "микрофона",
+    "start": 466.806438,
+    "end": 467.411437,
+    "frame": 14004,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 41,
+    "word": "сидит",
+    "start": 467.431438,
+    "end": 467.806438,
+    "frame": 14023,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 41,
+    "word": "один",
+    "start": 467.811438,
+    "end": 468.076437,
+    "frame": 14034,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 41,
+    "word": "человек.",
+    "start": 468.076437,
+    "end": 468.571438,
+    "frame": 14042,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 42,
+    "word": "Его",
+    "start": 469.279958,
+    "end": 469.479958,
+    "frame": 14078,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 42,
+    "word": "ответ",
+    "start": 469.519958,
+    "end": 469.879958,
+    "frame": 14086,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 42,
+    "word": "можно",
+    "start": 469.919958,
+    "end": 470.254958,
+    "frame": 14098,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 42,
+    "word": "сопоставить",
+    "start": 470.259958,
+    "end": 470.979958,
+    "frame": 14108,
+    "confidence": 0.999
+  },
+  {
+    "phrase": 42,
+    "word": "с",
+    "start": 471.019958,
+    "end": 471.094958,
+    "frame": 14131,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 42,
+    "word": "вопросом",
+    "start": 471.094958,
+    "end": 471.659958,
+    "frame": 14133,
+    "confidence": 0.886
+  },
+  {
+    "phrase": 42,
+    "word": "слово",
+    "start": 471.679958,
+    "end": 471.974958,
+    "frame": 14150,
+    "confidence": 0.932
+  },
+  {
+    "phrase": 42,
+    "word": "за",
+    "start": 471.979958,
+    "end": 472.119958,
+    "frame": 14159,
+    "confidence": 0.985
+  },
+  {
+    "phrase": 42,
+    "word": "словом.",
+    "start": 472.139958,
+    "end": 472.539958,
+    "frame": 14164,
+    "confidence": 0.934
+  },
+  {
+    "phrase": 42,
+    "word": "А",
+    "start": 472.919958,
+    "end": 473.014958,
+    "frame": 14188,
+    "confidence": 0.993
+  },
+  {
+    "phrase": 42,
+    "word": "вот",
+    "start": 473.019958,
+    "end": 473.234958,
+    "frame": 14191,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 42,
+    "word": "выяснить",
+    "start": 473.239958,
+    "end": 473.744958,
+    "frame": 14197,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 42,
+    "word": "по",
+    "start": 473.744958,
+    "end": 473.854958,
+    "frame": 14212,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 42,
+    "word": "выражению",
+    "start": 473.859958,
+    "end": 474.479958,
+    "frame": 14216,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 42,
+    "word": "лица",
+    "start": 474.499958,
+    "end": 474.819958,
+    "frame": 14235,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 42,
+    "word": "за",
+    "start": 474.879958,
+    "end": 475.014958,
+    "frame": 14246,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 42,
+    "word": "его",
+    "start": 475.019958,
+    "end": 475.199958,
+    "frame": 14251,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 42,
+    "word": "спиной,",
+    "start": 475.239958,
+    "end": 475.739958,
+    "frame": 14257,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 42,
+    "word": "что",
+    "start": 476.019958,
+    "end": 476.199958,
+    "frame": 14281,
+    "confidence": 0.998
+  },
+  {
+    "phrase": 42,
+    "word": "произошло",
+    "start": 476.259958,
+    "end": 476.874958,
+    "frame": 14288,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 42,
+    "word": "с",
+    "start": 476.879958,
+    "end": 476.954958,
+    "frame": 14306,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 42,
+    "word": "конкретной",
+    "start": 476.954958,
+    "end": 477.494958,
+    "frame": 14309,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 42,
+    "word": "поставкой,",
+    "start": 477.499958,
+    "end": 478.159958,
+    "frame": 14325,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 42,
+    "word": "камера",
+    "start": 478.319958,
+    "end": 478.734958,
+    "frame": 14350,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 42,
+    "word": "не",
+    "start": 478.739958,
+    "end": 478.854958,
+    "frame": 14362,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 42,
+    "word": "может.",
+    "start": 478.859958,
+    "end": 479.219958,
+    "frame": 14366,
+    "confidence": 1.0
+  }
+]

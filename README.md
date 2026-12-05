@@ -1,4 +1,16 @@
-# Nikita Shorts Engine
+# @nikita.shorts · видео и монтажный проект
+
+**[Открыть все выпуски и скачать файлы](https://github.com/timaskar/nikita-shorts-engine/releases/latest)**
+
+| Выпуск | Русская озвучка | Музыка без диктора | Проект и исходники |
+| --- | --- | --- | --- |
+| Дженсен Хуанг · YouTube 4K · 8:00 | [Скачать MP4](https://github.com/timaskar/nikita-shorts-engine/releases/download/v3.0/huang-8min-4k.mp4) | [Скачать MP4](https://github.com/timaskar/nikita-shorts-engine/releases/download/v3.0/huang-8min-4k-instrumental.mp4) | [Полный ZIP](https://github.com/timaskar/nikita-shorts-engine/releases/download/v3.0/huang-8min-complete.zip) |
+| «Гайя» · YouTube 4K · 8:00 | [Скачать MP4](https://github.com/timaskar/nikita-shorts-engine/releases/download/v3.0/gaia-8min-4k.mp4) | [Скачать MP4](https://github.com/timaskar/nikita-shorts-engine/releases/download/v3.0/gaia-8min-4k-instrumental.mp4) | [Полный ZIP](https://github.com/timaskar/nikita-shorts-engine/releases/download/v3.0/gaia-8min-complete.zip) |
+| Пять юристов Хуанга · короткие версии | [Reels](https://github.com/timaskar/nikita-shorts-engine/releases/download/v2.0/nikita-shorts-huang-ru-v2.mp4) · [YouTube](https://github.com/timaskar/nikita-shorts-engine/releases/download/v2.0/nikita-shorts-huang-ru-youtube.mp4) | [Reels](https://github.com/timaskar/nikita-shorts-engine/releases/download/v2.0/nikita-shorts-huang-ru-v2-music.mp4) · [YouTube](https://github.com/timaskar/nikita-shorts-engine/releases/download/v2.0/nikita-shorts-huang-ru-youtube-music.mp4) | [Полный ZIP](https://github.com/timaskar/nikita-shorts-engine/releases/download/v2.0/nikita-shorts-complete.zip) |
+
+В длинном выпуске о Хуанге кадр присяги сопоставлен со стенограммой. Затем фильм проходит через историю NVIDIA, две видеокарты в Торонто и апрельский отчёт об экспортных ограничениях. В папках выпусков лежат монтаж, русские субтитры, пословные таймкоды и ссылки на первоисточники. В каждом полном ZIP есть готовые ролики и исходные материалы для автономной сборки. [Сборка длинных выпусков](next/README.md) · [Подлинные документы Хуанга](next/huang/documents/README.md) · [Промпты](prompts/)
+
+## Движок короткого выпуска
 
 Локальный монтажный движок для вертикальных роликов на русском языке. На входе — сценарий, видео автора и проект в JSON. На выходе — MP4 в 1080 × 1920 при 30 кадрах в секунду, с русской озвучкой, титрами по словам и финальным призывом. В комплекте есть короткий редактируемый пример, вертикальный монтаж и горизонтальная версия 4K о Дженсене Хуанге и пяти юристах.
 
