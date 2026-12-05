@@ -20,7 +20,7 @@
       "layout": "film",
       "source": "assets/disappears.mp4",
       "source_id": "gaia-disappears",
-      "source_start_seconds": 1.04824
+      "source_start_seconds": 1.048235294117647
     },
     {
       "start": 139,
@@ -30,7 +30,8 @@
       "layout": "figure",
       "source": "assets/galaxy.mp4",
       "source_id": "dr4-face-on",
-      "source_start_seconds": 89.73765
+      "source_start_seconds": 89.73764705882353,
+      "cue": 0.8313333333333334
     },
     {
       "start": 197,
@@ -40,7 +41,7 @@
       "layout": "film",
       "source": "assets/retire.mp4",
       "source_id": "gaia-trajectory",
-      "source_start_seconds": 14.82667
+      "source_start_seconds": 14.826666666666666
     },
     {
       "start": 270,
@@ -50,7 +51,7 @@
       "layout": "film",
       "source": "assets/observatory-work.mp4",
       "source_id": "eso-site",
-      "source_start_seconds": 1.6149
+      "source_start_seconds": 1.6149019607843138
     },
     {
       "start": 337,
@@ -60,7 +61,7 @@
       "layout": "film",
       "source": "assets/retire.mp4",
       "source_id": "gaia-sunshield",
-      "source_start_seconds": 55.21647
+      "source_start_seconds": 55.216470588235296
     },
     {
       "start": 409,
@@ -70,7 +71,7 @@
       "layout": "film",
       "source": "assets/galaxy.mp4",
       "source_id": "dr4-disk-edge",
-      "source_start_seconds": 73.38039
+      "source_start_seconds": 73.38039215686274
     },
     {
       "start": 501,
@@ -80,7 +81,7 @@
       "layout": "film",
       "source": "assets/retire.mp4",
       "source_id": "retirement-orbit",
-      "source_start_seconds": 92.28863
+      "source_start_seconds": 92.28862745098039
     },
     {
       "start": 577,
@@ -90,7 +91,7 @@
       "layout": "film",
       "source": "assets/galaxy.mp4",
       "source_id": "dr4-finale",
-      "source_start_seconds": 209.43294
+      "source_start_seconds": 209.4329411764706
     },
     {
       "start": 655,
@@ -100,7 +101,7 @@
       "layout": "film",
       "source": "assets/observatory-work.mp4",
       "source_id": "eso-site",
-      "source_start_seconds": 5.87941
+      "source_start_seconds": 5.879411764705884
     },
     {
       "start": 734,
@@ -109,8 +110,9 @@
       "chapter": 1,
       "layout": "figure",
       "source": "assets/galaxy.mp4",
-      "source_id": "dr4-far",
-      "source_start_seconds": 49.5749
+      "source_id": "dr4-face-on",
+      "source_start_seconds": 106,
+      "cue": 0.1
     },
     {
       "start": 804,
@@ -120,7 +122,7 @@
       "layout": "film",
       "source": "assets/disappears.mp4",
       "source_id": "gaia-disappears",
-      "source_start_seconds": 3.46471
+      "source_start_seconds": 3.4647058823529404
     },
     {
       "start": 885,
@@ -130,8 +132,11 @@
       "layout": "diagram",
       "source": "assets/dome-eso.mp4",
       "source_id": "vst-night",
-      "source_start_seconds": 6.65804,
-      "overlay": "assets/diagrams/01-overlay.png"
+      "source_start_seconds": 6.658039215686275,
+      "overlay": "assets/diagrams/01-overlay.png",
+      "overlay_label": "Наблюдения и публикация",
+      "overlay_start": 885,
+      "overlay_end": 1024
     },
     {
       "start": 941,
@@ -141,8 +146,11 @@
       "layout": "diagram",
       "source": "assets/observatory-work.mp4",
       "source_id": "eso-engineer",
-      "source_start_seconds": 116.59941,
-      "overlay": "assets/diagrams/01-overlay.png"
+      "source_start_seconds": 116.59941176470588,
+      "overlay": "assets/diagrams/01-overlay.png",
+      "overlay_label": "Наблюдения и публикация",
+      "overlay_start": 885,
+      "overlay_end": 1024
     },
     {
       "start": 1024,
@@ -162,7 +170,8 @@
       "layout": "figure",
       "source": "assets/galaxy.mp4",
       "source_id": "dr4-solar-system",
-      "source_start_seconds": 196.60784
+      "source_start_seconds": 196.60784313725492,
+      "cue": 0.6
     },
     {
       "start": 1166,
@@ -172,7 +181,7 @@
       "layout": "film",
       "source": "assets/retire.mp4",
       "source_id": "gaia-trajectory",
-      "source_start_seconds": 17.6451
+      "source_start_seconds": 17.645098039215686
     },
     {
       "start": 1231,
@@ -192,7 +201,7 @@
       "layout": "film",
       "source": "assets/retire.mp4",
       "source_id": "retirement-orbit",
-      "source_start_seconds": 99.72941
+      "source_start_seconds": 99.72941176470587
     },
     {
       "start": 1379,
@@ -202,7 +211,7 @@
       "layout": "film",
       "source": "assets/observatory-work.mp4",
       "source_id": "eso-site",
-      "source_start_seconds": 8.60157
+      "source_start_seconds": 8.601568627450982
     },
     {
       "start": 1459,
@@ -212,7 +221,7 @@
       "layout": "film",
       "source": "assets/galaxy.mp4",
       "source_id": "dr4-face-on",
-      "source_start_seconds": 106.40745
+      "source_start_seconds": 106.40745098039216
     },
     {
       "start": 1548,
@@ -232,7 +241,7 @@
       "layout": "film",
       "source": "assets/retire.mp4",
       "source_id": "gaia-sunshield",
-      "source_start_seconds": 41.67569
+      "source_start_seconds": 41.67568627450981
     },
     {
       "start": 1718,
@@ -240,9 +249,9 @@
       "line": 6,
       "chapter": 2,
       "layout": "chapter",
-      "source": "assets/chemistry.mp4",
-      "source_id": "rvs-one",
-      "source_start_seconds": 5.58353
+      "source": "assets/assembly.jpg",
+      "source_id": "spacecraft-cleanroom",
+      "source_start_seconds": 0
     },
     {
       "start": 1793,
@@ -252,7 +261,8 @@
       "layout": "figure",
       "source": "assets/stars.mp4",
       "source_id": "proper-motions",
-      "source_start_seconds": 19.74431
+      "source_start_seconds": 19.744313725490198,
+      "cue": 0
     },
     {
       "start": 1875,
@@ -262,8 +272,11 @@
       "layout": "diagram",
       "source": "assets/dome-eso.mp4",
       "source_id": "vst-track",
-      "source_start_seconds": 28.13647,
-      "overlay": "assets/diagrams/02-overlay.png"
+      "source_start_seconds": 28.136470588235294,
+      "overlay": "assets/diagrams/02-overlay.png",
+      "overlay_label": "Две линии зрения",
+      "overlay_start": 1875,
+      "overlay_end": 2030
     },
     {
       "start": 1947,
@@ -273,8 +286,11 @@
       "layout": "diagram",
       "source": "assets/observatory-work.mp4",
       "source_id": "eso-controls",
-      "source_start_seconds": 57.59373,
-      "overlay": "assets/diagrams/02-overlay.png"
+      "source_start_seconds": 39.4,
+      "overlay": "assets/diagrams/02-overlay.png",
+      "overlay_label": "Две линии зрения",
+      "overlay_start": 1875,
+      "overlay_end": 2030
     },
     {
       "start": 2030,
@@ -284,7 +300,7 @@
       "layout": "film",
       "source": "assets/ground-orbit.mp4",
       "source_id": "orbit-earth",
-      "source_start_seconds": 2.66588
+      "source_start_seconds": 2.6658823529411766
     },
     {
       "start": 2099,
@@ -294,7 +310,7 @@
       "layout": "film",
       "source": "assets/chemistry.mp4",
       "source_id": "rvs-focal-plane",
-      "source_start_seconds": 51.61882
+      "source_start_seconds": 51.61882352941176
     },
     {
       "start": 2184,
@@ -324,7 +340,7 @@
       "layout": "film",
       "source": "assets/stars.mp4",
       "source_id": "annual-parallax",
-      "source_start_seconds": 13.18647
+      "source_start_seconds": 13.186470588235295
     },
     {
       "start": 2403,
@@ -334,7 +350,7 @@
       "layout": "film",
       "source": "assets/ground-orbit.mp4",
       "source_id": "orbit-earth",
-      "source_start_seconds": 5.24549
+      "source_start_seconds": 5.245490196078431
     },
     {
       "start": 2483,
@@ -344,7 +360,7 @@
       "layout": "film",
       "source": "assets/observatory-work.mp4",
       "source_id": "eso-observer",
-      "source_start_seconds": 170.16647
+      "source_start_seconds": 170.16647058823528
     },
     {
       "start": 2568,
@@ -354,7 +370,8 @@
       "layout": "feature",
       "source": "assets/ground-track.jpg",
       "source_id": "real-ground-pair",
-      "source_start_seconds": 0.0
+      "source_start_seconds": 0.0,
+      "cue": 0
     },
     {
       "start": 2667,
@@ -373,8 +390,8 @@
       "chapter": 2,
       "layout": "film",
       "source": "assets/chemistry.mp4",
-      "source_id": "rvs-one",
-      "source_start_seconds": 14.47137
+      "source_id": "rvs-focal-plane",
+      "source_start_seconds": 42
     },
     {
       "start": 2814,
@@ -384,7 +401,7 @@
       "layout": "film",
       "source": "assets/dome-eso.mp4",
       "source_id": "vst-track",
-      "source_start_seconds": 22.07745
+      "source_start_seconds": 22.077450980392157
     },
     {
       "start": 2899,
@@ -394,7 +411,7 @@
       "layout": "film",
       "source": "assets/stars.mp4",
       "source_id": "annual-parallax",
-      "source_start_seconds": 8.32588
+      "source_start_seconds": 8.325882352941177
     },
     {
       "start": 2966,
@@ -404,7 +421,7 @@
       "layout": "film",
       "source": "assets/observatory-work.mp4",
       "source_id": "eso-console",
-      "source_start_seconds": 140.67059
+      "source_start_seconds": 140.67058823529413
     },
     {
       "start": 3042,
@@ -424,7 +441,7 @@
       "layout": "film",
       "source": "assets/chemistry.mp4",
       "source_id": "rvs-focal-plane",
-      "source_start_seconds": 48.39294
+      "source_start_seconds": 48.392941176470586
     },
     {
       "start": 3184,
@@ -434,7 +451,7 @@
       "layout": "film",
       "source": "assets/dome-eso.mp4",
       "source_id": "vst-night",
-      "source_start_seconds": 8.6
+      "source_start_seconds": 8.600000000000001
     },
     {
       "start": 3265,
@@ -444,7 +461,7 @@
       "layout": "film",
       "source": "assets/stars.mp4",
       "source_id": "proper-motions",
-      "source_start_seconds": 24.20118
+      "source_start_seconds": 24.201176470588237
     },
     {
       "start": 3340,
@@ -454,7 +471,8 @@
       "layout": "feature",
       "source": "assets/observatory-work.mp4",
       "source_id": "eso-discuss",
-      "source_start_seconds": 87.95647
+      "source_start_seconds": 87.95647058823529,
+      "cue": 1.0333333333333334
     },
     {
       "start": 3416,
@@ -474,7 +492,7 @@
       "layout": "chapter",
       "source": "assets/nursery.mp4",
       "source_id": "cloud-depth",
-      "source_start_seconds": 69.62529
+      "source_start_seconds": 69.62529411764706
     },
     {
       "start": 3570,
@@ -484,7 +502,7 @@
       "layout": "film",
       "source": "assets/galaxy.mp4",
       "source_id": "dr4-dust",
-      "source_start_seconds": 161.05647
+      "source_start_seconds": 161.0564705882353
     },
     {
       "start": 3642,
@@ -494,7 +512,7 @@
       "layout": "film",
       "source": "assets/nursery.mp4",
       "source_id": "stellar-birth",
-      "source_start_seconds": 20.33804
+      "source_start_seconds": 20.338039215686276
     },
     {
       "start": 3724,
@@ -504,7 +522,7 @@
       "layout": "film",
       "source": "assets/ground-orbit.mp4",
       "source_id": "orbit-earth",
-      "source_start_seconds": 15.83059
+      "source_start_seconds": 15.830588235294119
     },
     {
       "start": 3800,
@@ -524,7 +542,7 @@
       "layout": "film",
       "source": "assets/stars.mp4",
       "source_id": "annual-parallax",
-      "source_start_seconds": 5.43294
+      "source_start_seconds": 5.432941176470589
     },
     {
       "start": 3948,
@@ -534,7 +552,7 @@
       "layout": "film",
       "source": "assets/nursery.mp4",
       "source_id": "cloud-depth",
-      "source_start_seconds": 115.0198
+      "source_start_seconds": 115.01980392156862
     },
     {
       "start": 4033,
@@ -544,7 +562,7 @@
       "layout": "film",
       "source": "assets/galaxy.mp4",
       "source_id": "dr4-dust",
-      "source_start_seconds": 131.06118
+      "source_start_seconds": 131.06117647058824
     },
     {
       "start": 4099,
@@ -554,7 +572,7 @@
       "layout": "film",
       "source": "assets/ground-orbit.mp4",
       "source_id": "orbit-earth",
-      "source_start_seconds": 13.44706
+      "source_start_seconds": 13.447058823529412
     },
     {
       "start": 4162,
@@ -574,8 +592,11 @@
       "layout": "diagram",
       "source": "assets/dome-eso.mp4",
       "source_id": "vst-night",
-      "source_start_seconds": 11.33765,
-      "overlay": "assets/diagrams/03-overlay.png"
+      "source_start_seconds": 11.33764705882353,
+      "overlay": "assets/diagrams/03-overlay.png",
+      "overlay_label": "Орбитальный параллакс",
+      "overlay_start": 4235,
+      "overlay_end": 4385
     },
     {
       "start": 4315,
@@ -585,8 +606,11 @@
       "layout": "diagram",
       "source": "assets/observatory-work.mp4",
       "source_id": "eso-engineer",
-      "source_start_seconds": 112.77333,
-      "overlay": "assets/diagrams/03-overlay.png"
+      "source_start_seconds": 112.77333333333333,
+      "overlay": "assets/diagrams/03-overlay.png",
+      "overlay_label": "Орбитальный параллакс",
+      "overlay_start": 4235,
+      "overlay_end": 4385
     },
     {
       "start": 4385,
@@ -596,7 +620,8 @@
       "layout": "figure",
       "source": "assets/nursery.mp4",
       "source_id": "stellar-birth",
-      "source_start_seconds": 13.16569
+      "source_start_seconds": 13.165686274509804,
+      "cue": 0
     },
     {
       "start": 4446,
@@ -606,7 +631,7 @@
       "layout": "film",
       "source": "assets/galaxy.mp4",
       "source_id": "dr4-disk-edge",
-      "source_start_seconds": 77.14941
+      "source_start_seconds": 77.14941176470589
     },
     {
       "start": 4523,
@@ -616,7 +641,7 @@
       "layout": "film",
       "source": "assets/stars.mp4",
       "source_id": "proper-motions",
-      "source_start_seconds": 31.82235
+      "source_start_seconds": 31.822352941176476
     },
     {
       "start": 4595,
@@ -626,7 +651,7 @@
       "layout": "film",
       "source": "assets/dome-eso.mp4",
       "source_id": "vst-track",
-      "source_start_seconds": 25.05647
+      "source_start_seconds": 25.056470588235292
     },
     {
       "start": 4674,
@@ -646,7 +671,7 @@
       "layout": "film",
       "source": "assets/nursery.mp4",
       "source_id": "cloud-depth",
-      "source_start_seconds": 72.91118
+      "source_start_seconds": 72.91117647058823
     },
     {
       "start": 4815,
@@ -656,7 +681,7 @@
       "layout": "film",
       "source": "assets/galaxy.mp4",
       "source_id": "dr4-dust",
-      "source_start_seconds": 139.68824
+      "source_start_seconds": 139.68823529411765
     },
     {
       "start": 4893,
@@ -666,7 +691,7 @@
       "layout": "film",
       "source": "assets/stars.mp4",
       "source_id": "annual-parallax",
-      "source_start_seconds": 2.1951
+      "source_start_seconds": 2.1950980392156865
     },
     {
       "start": 4984,
@@ -676,7 +701,8 @@
       "layout": "feature",
       "source": "assets/dome-eso.mp4",
       "source_id": "vst-night",
-      "source_start_seconds": 14.22118
+      "source_start_seconds": 14.221176470588237,
+      "cue": 0.05
     },
     {
       "start": 5071,
@@ -686,7 +712,7 @@
       "layout": "film",
       "source": "assets/retire.mp4",
       "source_id": "retirement-orbit",
-      "source_start_seconds": 89.07451
+      "source_start_seconds": 89.07450980392157
     },
     {
       "start": 5156,
@@ -696,7 +722,7 @@
       "layout": "chapter",
       "source": "assets/observatory-work.mp4",
       "source_id": "eso-controls",
-      "source_start_seconds": 53.60902
+      "source_start_seconds": 53.60901960784314
     },
     {
       "start": 5242,
@@ -706,7 +732,7 @@
       "layout": "film",
       "source": "assets/galaxy.mp4",
       "source_id": "dr4-solar-system",
-      "source_start_seconds": 183.20941
+      "source_start_seconds": 183.2094117647059
     },
     {
       "start": 5313,
@@ -716,7 +742,7 @@
       "layout": "film",
       "source": "assets/stars.mp4",
       "source_id": "proper-motions",
-      "source_start_seconds": 29.22059
+      "source_start_seconds": 29.220588235294123
     },
     {
       "start": 5382,
@@ -726,7 +752,7 @@
       "layout": "film",
       "source": "assets/observatory-work.mp4",
       "source_id": "eso-observer",
-      "source_start_seconds": 150.61882
+      "source_start_seconds": 153.5
     },
     {
       "start": 5463,
@@ -736,7 +762,8 @@
       "layout": "feature",
       "source": "assets/ground-orbit.mp4",
       "source_id": "orbit-earth",
-      "source_start_seconds": 10.63216
+      "source_start_seconds": 10.632156862745099,
+      "cue": 1.0176666666666667
     },
     {
       "start": 5534,
@@ -746,7 +773,7 @@
       "layout": "film",
       "source": "assets/observatory-work.mp4",
       "source_id": "eso-console",
-      "source_start_seconds": 143.59333
+      "source_start_seconds": 143.59333333333333
     },
     {
       "start": 5605,
@@ -756,7 +783,7 @@
       "layout": "film",
       "source": "assets/dome-eso.mp4",
       "source_id": "vst-track",
-      "source_start_seconds": 30.63235
+      "source_start_seconds": 30.63235294117647
     },
     {
       "start": 5680,
@@ -766,7 +793,7 @@
       "layout": "film",
       "source": "assets/observatory-work.mp4",
       "source_id": "eso-discuss",
-      "source_start_seconds": 83.35647
+      "source_start_seconds": 83.35647058823528
     },
     {
       "start": 5755,
@@ -776,7 +803,7 @@
       "layout": "film",
       "source": "assets/galaxy.mp4",
       "source_id": "dr4-solar-system",
-      "source_start_seconds": 172.01255
+      "source_start_seconds": 172.01254901960783
     },
     {
       "start": 5831,
@@ -794,10 +821,13 @@
       "line": 18,
       "chapter": 4,
       "layout": "diagram",
-      "source": "assets/disappears.mp4",
-      "source_id": "gaia-disappears",
-      "source_start_seconds": 0.4,
-      "overlay": "assets/diagrams/04-overlay.png"
+      "source": "assets/observatory-work.mp4",
+      "source_id": "eso-console",
+      "source_start_seconds": 128.7,
+      "overlay": "assets/diagrams/04-overlay.png",
+      "overlay_label": "Годовой и поступательный ход",
+      "overlay_start": 5910,
+      "overlay_end": 6055
     },
     {
       "start": 5974,
@@ -807,8 +837,11 @@
       "layout": "diagram",
       "source": "assets/dome-eso.mp4",
       "source_id": "vst-track",
-      "source_start_seconds": 33.42118,
-      "overlay": "assets/diagrams/04-overlay.png"
+      "source_start_seconds": 28.0,
+      "overlay": "assets/diagrams/04-overlay.png",
+      "overlay_label": "Годовой и поступательный ход",
+      "overlay_start": 5910,
+      "overlay_end": 6055
     },
     {
       "start": 6055,
@@ -818,7 +851,7 @@
       "layout": "film",
       "source": "assets/observatory-work.mp4",
       "source_id": "eso-observer",
-      "source_start_seconds": 167.03176
+      "source_start_seconds": 167.03176470588238
     },
     {
       "start": 6122,
@@ -828,7 +861,7 @@
       "layout": "film",
       "source": "assets/stars.mp4",
       "source_id": "proper-motions",
-      "source_start_seconds": 26.72157
+      "source_start_seconds": 26.72156862745098
     },
     {
       "start": 6204,
@@ -838,7 +871,7 @@
       "layout": "film",
       "source": "assets/galaxy.mp4",
       "source_id": "dr4-solar-system",
-      "source_start_seconds": 180.18353
+      "source_start_seconds": 180.1835294117647
     },
     {
       "start": 6272,
@@ -848,7 +881,7 @@
       "layout": "film",
       "source": "assets/ground-orbit.mp4",
       "source_id": "orbit-earth",
-      "source_start_seconds": 18.66118
+      "source_start_seconds": 18.661176470588238
     },
     {
       "start": 6341,
@@ -858,7 +891,8 @@
       "layout": "feature",
       "source": "assets/observatory-work.mp4",
       "source_id": "eso-discuss",
-      "source_start_seconds": 65.81412
+      "source_start_seconds": 65.81411764705882,
+      "cue": 0.8886666666666667
     },
     {
       "start": 6403,
@@ -878,7 +912,7 @@
       "layout": "film",
       "source": "assets/stars.mp4",
       "source_id": "annual-parallax",
-      "source_start_seconds": 10.36804
+      "source_start_seconds": 10.368039215686276
     },
     {
       "start": 6552,
@@ -888,7 +922,7 @@
       "layout": "film",
       "source": "assets/observatory-work.mp4",
       "source_id": "eso-console",
-      "source_start_seconds": 125.54353
+      "source_start_seconds": 125.54352941176471
     },
     {
       "start": 6624,
@@ -908,7 +942,7 @@
       "layout": "film",
       "source": "assets/observatory-work.mp4",
       "source_id": "eso-controls",
-      "source_start_seconds": 60.62667
+      "source_start_seconds": 51.2
     },
     {
       "start": 6779,
@@ -918,7 +952,7 @@
       "layout": "film",
       "source": "assets/galaxy.mp4",
       "source_id": "dr4-solar-system",
-      "source_start_seconds": 186.14412
+      "source_start_seconds": 186.14411764705883
     },
     {
       "start": 6858,
@@ -928,7 +962,7 @@
       "layout": "chapter",
       "source": "assets/pulsars.mp4",
       "source_id": "variables-short",
-      "source_start_seconds": 2.96784
+      "source_start_seconds": 2.967843137254902
     },
     {
       "start": 6940,
@@ -938,7 +972,8 @@
       "layout": "feature",
       "source": "assets/chemistry.mp4",
       "source_id": "rvs-map",
-      "source_start_seconds": 120.75392
+      "source_start_seconds": 120.75392156862745,
+      "cue": 1.2183333333333333
     },
     {
       "start": 7025,
@@ -946,10 +981,13 @@
       "line": 21,
       "chapter": 5,
       "layout": "diagram",
-      "source": "assets/disappears.mp4",
-      "source_id": "gaia-disappears",
-      "source_start_seconds": 2.71324,
-      "overlay": "assets/diagrams/05-overlay.png"
+      "source": "assets/dome-eso.mp4",
+      "source_id": "vst-night",
+      "source_start_seconds": 13.5,
+      "overlay": "assets/diagrams/05-overlay.png",
+      "overlay_label": "Смещение спектральных линий",
+      "overlay_start": 7025,
+      "overlay_end": 7191
     },
     {
       "start": 7105,
@@ -959,8 +997,11 @@
       "layout": "diagram",
       "source": "assets/observatory-work.mp4",
       "source_id": "eso-engineer",
-      "source_start_seconds": 109.41059,
-      "overlay": "assets/diagrams/05-overlay.png"
+      "source_start_seconds": 109.41058823529411,
+      "overlay": "assets/diagrams/05-overlay.png",
+      "overlay_label": "Смещение спектральных линий",
+      "overlay_start": 7025,
+      "overlay_end": 7191
     },
     {
       "start": 7191,
@@ -970,7 +1011,7 @@
       "layout": "film",
       "source": "assets/pulsars.mp4",
       "source_id": "variables-long",
-      "source_start_seconds": 23.96863
+      "source_start_seconds": 23.968627450980392
     },
     {
       "start": 7253,
@@ -980,7 +1021,7 @@
       "layout": "film",
       "source": "assets/chemistry.mp4",
       "source_id": "rvs-points",
-      "source_start_seconds": 357.33176
+      "source_start_seconds": 357.33176470588234
     },
     {
       "start": 7331,
@@ -990,7 +1031,7 @@
       "layout": "film",
       "source": "assets/pulsars.mp4",
       "source_id": "variables-long",
-      "source_start_seconds": 19.98588
+      "source_start_seconds": 19.985882352941175
     },
     {
       "start": 7397,
@@ -1000,7 +1041,7 @@
       "layout": "film",
       "source": "assets/chemistry.mp4",
       "source_id": "rvs-absorption",
-      "source_start_seconds": 85.89412
+      "source_start_seconds": 85.89411764705882
     },
     {
       "start": 7463,
@@ -1010,7 +1051,7 @@
       "layout": "film",
       "source": "assets/pulsars.mp4",
       "source_id": "variables-short",
-      "source_start_seconds": 13.95922
+      "source_start_seconds": 13.959215686274511
     },
     {
       "start": 7531,
@@ -1020,7 +1061,7 @@
       "layout": "film",
       "source": "assets/chemistry.mp4",
       "source_id": "rvs-metal",
-      "source_start_seconds": 187.9751
+      "source_start_seconds": 187.97509803921568
     },
     {
       "start": 7602,
@@ -1030,7 +1071,7 @@
       "layout": "film",
       "source": "assets/pulsars.mp4",
       "source_id": "variables-long",
-      "source_start_seconds": 28.8
+      "source_start_seconds": 28.800000000000004
     },
     {
       "start": 7671,
@@ -1040,7 +1081,7 @@
       "layout": "film",
       "source": "assets/chemistry.mp4",
       "source_id": "rvs-absorption",
-      "source_start_seconds": 103.34647
+      "source_start_seconds": 103.34647058823528
     },
     {
       "start": 7750,
@@ -1050,7 +1091,7 @@
       "layout": "film",
       "source": "assets/pulsars.mp4",
       "source_id": "variables-short",
-      "source_start_seconds": 6.69176
+      "source_start_seconds": 6.6917647058823535
     },
     {
       "start": 7816,
@@ -1060,7 +1101,7 @@
       "layout": "film",
       "source": "assets/chemistry.mp4",
       "source_id": "rvs-points",
-      "source_start_seconds": 362.10294
+      "source_start_seconds": 362.10294117647055
     },
     {
       "start": 7885,
@@ -1080,7 +1121,8 @@
       "layout": "feature",
       "source": "assets/chemistry.mp4",
       "source_id": "rvs-metal",
-      "source_start_seconds": 200.81333
+      "source_start_seconds": 200.81333333333333,
+      "cue": 0.1
     },
     {
       "start": 8034,
@@ -1090,7 +1132,7 @@
       "layout": "film",
       "source": "assets/nursery.mp4",
       "source_id": "stellar-birth",
-      "source_start_seconds": 43.46471
+      "source_start_seconds": 43.464705882352945
     },
     {
       "start": 8113,
@@ -1100,7 +1142,7 @@
       "layout": "film",
       "source": "assets/chemistry.mp4",
       "source_id": "rvs-map",
-      "source_start_seconds": 125.48941
+      "source_start_seconds": 125.48941176470588
     },
     {
       "start": 8183,
@@ -1110,7 +1152,7 @@
       "layout": "film",
       "source": "assets/pulsars.mp4",
       "source_id": "variables-long",
-      "source_start_seconds": 31.33216
+      "source_start_seconds": 31.332156862745094
     },
     {
       "start": 8268,
@@ -1130,7 +1172,7 @@
       "layout": "film",
       "source": "assets/pulsars.mp4",
       "source_id": "variables-short",
-      "source_start_seconds": 9.17294
+      "source_start_seconds": 9.172941176470589
     },
     {
       "start": 8418,
@@ -1140,7 +1182,7 @@
       "layout": "film",
       "source": "assets/chemistry.mp4",
       "source_id": "rvs-points",
-      "source_start_seconds": 366.16824
+      "source_start_seconds": 366.1682352941176
     },
     {
       "start": 8506,
@@ -1150,7 +1192,7 @@
       "layout": "film",
       "source": "assets/nursery.mp4",
       "source_id": "stellar-birth",
-      "source_start_seconds": 15.53588
+      "source_start_seconds": 15.535882352941178
     },
     {
       "start": 8581,
@@ -1170,7 +1212,8 @@
       "layout": "figure",
       "source": "assets/avionics.jpg",
       "source_id": "engineering-delivery",
-      "source_start_seconds": 0.0
+      "source_start_seconds": 0.0,
+      "cue": 0
     },
     {
       "start": 8727,
@@ -1190,7 +1233,7 @@
       "layout": "film",
       "source": "assets/galaxy.mp4",
       "source_id": "dr4-far",
-      "source_start_seconds": 42.79745
+      "source_start_seconds": 42.797450980392156
     },
     {
       "start": 8881,
@@ -1210,7 +1253,7 @@
       "layout": "film",
       "source": "assets/chemistry.mp4",
       "source_id": "rvs-absorption",
-      "source_start_seconds": 88.66118
+      "source_start_seconds": 88.66117647058823
     },
     {
       "start": 9031,
@@ -1250,7 +1293,7 @@
       "layout": "film",
       "source": "assets/galaxy.mp4",
       "source_id": "dr4-far",
-      "source_start_seconds": 56.18765
+      "source_start_seconds": 56.18764705882353
     },
     {
       "start": 9317,
@@ -1260,7 +1303,7 @@
       "layout": "film",
       "source": "assets/chemistry.mp4",
       "source_id": "rvs-map",
-      "source_start_seconds": 128.90353
+      "source_start_seconds": 128.9035294117647
     },
     {
       "start": 9394,
@@ -1270,7 +1313,7 @@
       "layout": "film",
       "source": "assets/pulsars.mp4",
       "source_id": "variables-long",
-      "source_start_seconds": 34.39765
+      "source_start_seconds": 34.39764705882353
     },
     {
       "start": 9472,
@@ -1278,10 +1321,13 @@
       "line": 28,
       "chapter": 6,
       "layout": "diagram",
-      "source": "assets/disappears.mp4",
-      "source_id": "gaia-disappears",
-      "source_start_seconds": 5.81,
-      "overlay": "assets/diagrams/06-overlay.png"
+      "source": "assets/observatory-work.mp4",
+      "source_id": "eso-discuss",
+      "source_start_seconds": 64.3,
+      "overlay": "assets/diagrams/06-overlay.png",
+      "overlay_label": "Охват каталога DR4",
+      "overlay_start": 9472,
+      "overlay_end": 9608
     },
     {
       "start": 9547,
@@ -1291,8 +1337,11 @@
       "layout": "diagram",
       "source": "assets/dome-eso.mp4",
       "source_id": "vst-night",
-      "source_start_seconds": 17.42667,
-      "overlay": "assets/diagrams/06-overlay.png"
+      "source_start_seconds": 17.42666666666667,
+      "overlay": "assets/diagrams/06-overlay.png",
+      "overlay_label": "Охват каталога DR4",
+      "overlay_start": 9472,
+      "overlay_end": 9608
     },
     {
       "start": 9608,
@@ -1302,7 +1351,8 @@
       "layout": "figure",
       "source": "assets/galaxy.mp4",
       "source_id": "dr4-face-on",
-      "source_start_seconds": 113.75882
+      "source_start_seconds": 113.75882352941176,
+      "cue": 0
     },
     {
       "start": 9687,
@@ -1312,7 +1362,7 @@
       "layout": "film",
       "source": "assets/chemistry.mp4",
       "source_id": "rvs-metal",
-      "source_start_seconds": 190.49529
+      "source_start_seconds": 190.49529411764706
     },
     {
       "start": 9763,
@@ -1342,7 +1392,7 @@
       "layout": "film",
       "source": "assets/chemistry.mp4",
       "source_id": "rvs-focal-plane",
-      "source_start_seconds": 40.23451
+      "source_start_seconds": 40.23450980392157
     },
     {
       "start": 9975,
@@ -1352,7 +1402,7 @@
       "layout": "film",
       "source": "assets/galaxy.mp4",
       "source_id": "dr4-disk-edge",
-      "source_start_seconds": 81.40941
+      "source_start_seconds": 81.40941176470588
     },
     {
       "start": 10045,
@@ -1360,9 +1410,9 @@
       "line": 30,
       "chapter": 6,
       "layout": "film",
-      "source": "assets/chemistry.mp4",
-      "source_id": "rvs-one",
-      "source_start_seconds": 8.32235
+      "source": "assets/galaxy.mp4",
+      "source_id": "dr4-disk-edge",
+      "source_start_seconds": 75
     },
     {
       "start": 10123,
@@ -1372,7 +1422,8 @@
       "layout": "feature",
       "source": "assets/pulsars.mp4",
       "source_id": "variables-long",
-      "source_start_seconds": 26.23235
+      "source_start_seconds": 26.23235294117647,
+      "cue": 0.2
     },
     {
       "start": 10200,
@@ -1402,7 +1453,7 @@
       "layout": "film",
       "source": "assets/galaxy.mp4",
       "source_id": "dr4-far",
-      "source_start_seconds": 45.32843
+      "source_start_seconds": 45.32843137254902
     },
     {
       "start": 10413,
@@ -1412,7 +1463,7 @@
       "layout": "chapter",
       "source": "assets/black-hole.mp4",
       "source_id": "bh2-orbit",
-      "source_start_seconds": 57.66627
+      "source_start_seconds": 57.66627450980392
     },
     {
       "start": 10492,
@@ -1422,7 +1473,7 @@
       "layout": "film",
       "source": "assets/black-hole.mp4",
       "source_id": "bh2-orbit",
-      "source_start_seconds": 76.37725
+      "source_start_seconds": 76.37725490196078
     },
     {
       "start": 10568,
@@ -1432,7 +1483,7 @@
       "layout": "film",
       "source": "assets/black-hole.mp4",
       "source_id": "bh2-orbit",
-      "source_start_seconds": 93.74627
+      "source_start_seconds": 93.74627450980392
     },
     {
       "start": 10644,
@@ -1442,7 +1493,7 @@
       "layout": "film",
       "source": "assets/observatory-work.mp4",
       "source_id": "eso-observer",
-      "source_start_seconds": 155.27686
+      "source_start_seconds": 155.27686274509804
     },
     {
       "start": 10720,
@@ -1452,7 +1503,7 @@
       "layout": "film",
       "source": "assets/black-hole.mp4",
       "source_id": "bh2-orbit",
-      "source_start_seconds": 82.81059
+      "source_start_seconds": 82.81058823529412
     },
     {
       "start": 10808,
@@ -1472,7 +1523,8 @@
       "layout": "feature",
       "source": "assets/black-hole.mp4",
       "source_id": "bh2-orbit",
-      "source_start_seconds": 72.1651
+      "source_start_seconds": 72.16509803921568,
+      "cue": 0.43333333333333335
     },
     {
       "start": 10983,
@@ -1482,7 +1534,7 @@
       "layout": "film",
       "source": "assets/observatory-work.mp4",
       "source_id": "eso-discuss",
-      "source_start_seconds": 91.28902
+      "source_start_seconds": 91.28901960784313
     },
     {
       "start": 11071,
@@ -1492,7 +1544,7 @@
       "layout": "film",
       "source": "assets/black-hole.mp4",
       "source_id": "bh2-orbit",
-      "source_start_seconds": 61.7049
+      "source_start_seconds": 61.70490196078431
     },
     {
       "start": 11142,
@@ -1500,10 +1552,13 @@
       "line": 33,
       "chapter": 7,
       "layout": "diagram",
-      "source": "assets/disappears.mp4",
-      "source_id": "gaia-disappears",
-      "source_start_seconds": 0.4,
-      "overlay": "assets/diagrams/07-overlay.png"
+      "source": "assets/observatory-work.mp4",
+      "source_id": "eso-observer",
+      "source_start_seconds": 158.2,
+      "overlay": "assets/diagrams/07-overlay.png",
+      "overlay_label": "Орбиты вокруг центра масс",
+      "overlay_start": 11142,
+      "overlay_end": 11299
     },
     {
       "start": 11211,
@@ -1513,8 +1568,11 @@
       "layout": "diagram",
       "source": "assets/observatory-work.mp4",
       "source_id": "eso-controls",
-      "source_start_seconds": 49.66745,
-      "overlay": "assets/diagrams/07-overlay.png"
+      "source_start_seconds": 49.66745098039216,
+      "overlay": "assets/diagrams/07-overlay.png",
+      "overlay_label": "Орбиты вокруг центра масс",
+      "overlay_start": 11142,
+      "overlay_end": 11299
     },
     {
       "start": 11299,
@@ -1524,7 +1582,7 @@
       "layout": "film",
       "source": "assets/black-hole.mp4",
       "source_id": "bh2-orbit",
-      "source_start_seconds": 68.43922
+      "source_start_seconds": 68.43921568627451
     },
     {
       "start": 11367,
@@ -1544,7 +1602,7 @@
       "layout": "film",
       "source": "assets/dome-eso.mp4",
       "source_id": "vst-night",
-      "source_start_seconds": 15.23059
+      "source_start_seconds": 15.230588235294121
     },
     {
       "start": 11509,
@@ -1554,7 +1612,7 @@
       "layout": "film",
       "source": "assets/black-hole.mp4",
       "source_id": "bh2-orbit",
-      "source_start_seconds": 79.08471
+      "source_start_seconds": 79.08470588235294
     },
     {
       "start": 11583,
@@ -1584,7 +1642,7 @@
       "layout": "film",
       "source": "assets/observatory-work.mp4",
       "source_id": "eso-observer",
-      "source_start_seconds": 173.76
+      "source_start_seconds": 173.76000000000002
     },
     {
       "start": 11807,
@@ -1594,7 +1652,7 @@
       "layout": "film",
       "source": "assets/dome-eso.mp4",
       "source_id": "vst-night",
-      "source_start_seconds": 12.40176
+      "source_start_seconds": 12.401764705882353
     },
     {
       "start": 11885,
@@ -1604,7 +1662,8 @@
       "layout": "figure",
       "source": "assets/black-hole.mp4",
       "source_id": "bh2-orbit",
-      "source_start_seconds": 64.29078
+      "source_start_seconds": 64.29078431372548,
+      "cue": 0
     },
     {
       "start": 11970,
@@ -1624,7 +1683,7 @@
       "layout": "film",
       "source": "assets/observatory-work.mp4",
       "source_id": "eso-observer",
-      "source_start_seconds": 147.15373
+      "source_start_seconds": 175.3
     },
     {
       "start": 12128,
@@ -1634,7 +1693,7 @@
       "layout": "film",
       "source": "assets/black-hole.mp4",
       "source_id": "bh2-orbit",
-      "source_start_seconds": 86.97176
+      "source_start_seconds": 86.97176470588235
     },
     {
       "start": 12208,
@@ -1644,7 +1703,7 @@
       "layout": "chapter",
       "source": "assets/retire.mp4",
       "source_id": "gaia-sunshield",
-      "source_start_seconds": 52.01235
+      "source_start_seconds": 52.012352941176474
     },
     {
       "start": 12283,
@@ -1654,7 +1713,7 @@
       "layout": "film",
       "source": "assets/nursery.mp4",
       "source_id": "cloud-depth",
-      "source_start_seconds": 82.68059
+      "source_start_seconds": 82.68058823529411
     },
     {
       "start": 12358,
@@ -1664,7 +1723,7 @@
       "layout": "film",
       "source": "assets/retire.mp4",
       "source_id": "gaia-trajectory",
-      "source_start_seconds": 23.04667
+      "source_start_seconds": 23.046666666666667
     },
     {
       "start": 12431,
@@ -1674,7 +1733,7 @@
       "layout": "film",
       "source": "assets/pulsars.mp4",
       "source_id": "variables-short",
-      "source_start_seconds": 16.12667
+      "source_start_seconds": 16.12666666666667
     },
     {
       "start": 12516,
@@ -1684,7 +1743,7 @@
       "layout": "film",
       "source": "assets/galaxy.mp4",
       "source_id": "dr4-finale",
-      "source_start_seconds": 212.20902
+      "source_start_seconds": 212.20901960784315
     },
     {
       "start": 12581,
@@ -1692,10 +1751,13 @@
       "line": 37,
       "chapter": 8,
       "layout": "diagram",
-      "source": "assets/disappears.mp4",
-      "source_id": "gaia-disappears",
-      "source_start_seconds": 3.33471,
-      "overlay": "assets/diagrams/08-overlay.png"
+      "source": "assets/dome-eso.mp4",
+      "source_id": "vst-track",
+      "source_start_seconds": 23.8,
+      "overlay": "assets/diagrams/08-overlay.png",
+      "overlay_label": "Кривая блеска затменной двойной",
+      "overlay_start": 12581,
+      "overlay_end": 12722
     },
     {
       "start": 12652,
@@ -1705,8 +1767,11 @@
       "layout": "diagram",
       "source": "assets/observatory-work.mp4",
       "source_id": "eso-site",
-      "source_start_seconds": 11.62275,
-      "overlay": "assets/diagrams/08-overlay.png"
+      "source_start_seconds": 11.622745098039216,
+      "overlay": "assets/diagrams/08-overlay.png",
+      "overlay_label": "Кривая блеска затменной двойной",
+      "overlay_start": 12581,
+      "overlay_end": 12722
     },
     {
       "start": 12722,
@@ -1716,7 +1781,8 @@
       "layout": "feature",
       "source": "assets/retire.mp4",
       "source_id": "gaia-trajectory",
-      "source_start_seconds": 20.36941
+      "source_start_seconds": 20.36941176470588,
+      "cue": 0
     },
     {
       "start": 12791,
@@ -1726,7 +1792,7 @@
       "layout": "film",
       "source": "assets/nursery.mp4",
       "source_id": "cloud-depth",
-      "source_start_seconds": 120.35451
+      "source_start_seconds": 120.35450980392156
     },
     {
       "start": 12861,
@@ -1736,7 +1802,7 @@
       "layout": "film",
       "source": "assets/retire.mp4",
       "source_id": "gaia-sunshield",
-      "source_start_seconds": 38.83137
+      "source_start_seconds": 38.831372549019605
     },
     {
       "start": 12931,
@@ -1756,7 +1822,7 @@
       "layout": "film",
       "source": "assets/galaxy.mp4",
       "source_id": "dr4-finale",
-      "source_start_seconds": 214.47765
+      "source_start_seconds": 214.47764705882355
     },
     {
       "start": 13073,
@@ -1766,7 +1832,7 @@
       "layout": "film",
       "source": "assets/chemistry.mp4",
       "source_id": "rvs-map",
-      "source_start_seconds": 133.38118
+      "source_start_seconds": 133.38117647058823
     },
     {
       "start": 13160,
@@ -1776,7 +1842,7 @@
       "layout": "film",
       "source": "assets/nursery.mp4",
       "source_id": "stellar-birth",
-      "source_start_seconds": 40.05647
+      "source_start_seconds": 40.05647058823529
     },
     {
       "start": 13230,
@@ -1786,7 +1852,7 @@
       "layout": "film",
       "source": "assets/retire.mp4",
       "source_id": "gaia-sunshield",
-      "source_start_seconds": 35.67529
+      "source_start_seconds": 35.675294117647056
     },
     {
       "start": 13304,
@@ -1806,7 +1872,7 @@
       "layout": "film",
       "source": "assets/pulsars.mp4",
       "source_id": "variables-short",
-      "source_start_seconds": 11.54824
+      "source_start_seconds": 11.548235294117648
     },
     {
       "start": 13482,
@@ -1816,7 +1882,8 @@
       "layout": "figure",
       "source": "assets/retire.mp4",
       "source_id": "gaia-trajectory",
-      "source_start_seconds": 25.75922
+      "source_start_seconds": 25.75921568627451,
+      "cue": 0.26666666666666666
     },
     {
       "start": 13556,
@@ -1826,7 +1893,7 @@
       "layout": "film",
       "source": "assets/nursery.mp4",
       "source_id": "cloud-depth",
-      "source_start_seconds": 109.79882
+      "source_start_seconds": 109.79882352941176
     },
     {
       "start": 13655,
@@ -1836,7 +1903,7 @@
       "layout": "film",
       "source": "assets/retire.mp4",
       "source_id": "retirement-orbit",
-      "source_start_seconds": 74.05784
+      "source_start_seconds": 74.0578431372549
     },
     {
       "start": 13732,
@@ -1846,7 +1913,7 @@
       "layout": "film",
       "source": "assets/galaxy.mp4",
       "source_id": "dr4-finale",
-      "source_start_seconds": 216.26
+      "source_start_seconds": 216.26000000000002
     },
     {
       "start": 13813,
@@ -1856,7 +1923,7 @@
       "layout": "film",
       "source": "assets/retire.mp4",
       "source_id": "retirement-orbit",
-      "source_start_seconds": 102.54353
+      "source_start_seconds": 102.5435294117647
     },
     {
       "start": 13885,
@@ -1866,7 +1933,7 @@
       "layout": "film",
       "source": "assets/chemistry.mp4",
       "source_id": "rvs-map",
-      "source_start_seconds": 117.30549
+      "source_start_seconds": 117.30549019607844
     },
     {
       "start": 13968,
@@ -1896,7 +1963,7 @@
       "layout": "film",
       "source": "assets/galaxy.mp4",
       "source_id": "dr4-dust",
-      "source_start_seconds": 135.91529
+      "source_start_seconds": 135.91529411764708
     },
     {
       "start": 14226,
@@ -1906,7 +1973,7 @@
       "layout": "film",
       "source": "assets/nursery.mp4",
       "source_id": "cloud-depth",
-      "source_start_seconds": 106.81882
+      "source_start_seconds": 106.81882352941176
     },
     {
       "start": 14315,
@@ -1916,7 +1983,7 @@
       "layout": "outro",
       "source": "assets/retire.mp4",
       "source_id": "gaia-sunshield",
-      "source_start_seconds": 32.53686
+      "source_start_seconds": 32.53686274509804
     }
   ]
 }

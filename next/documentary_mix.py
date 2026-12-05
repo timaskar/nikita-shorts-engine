@@ -9,7 +9,7 @@ import tempfile
 RATE = 48000
 
 
-def export(inputs, filters, destination, samples):
+def export(inputs, filters, destination, samples, frame_size=None):
     destination.parent.mkdir(parents=True, exist_ok=True)
     with tempfile.TemporaryDirectory(dir=destination.parent) as temp:
         result = Path(temp) / destination.name
@@ -18,7 +18,10 @@ def export(inputs, filters, destination, samples):
             command.extend(['-i', str(path)])
         command.extend(['-filter_complex_threads', '2', '-filter_complex', ';'.join(filters),
                         '-map', '[out]', '-map_metadata', '-1', '-c:a', 'flac', '-sample_fmt', 's16',
-                        '-compression_level', '6', str(result)])
+                        '-compression_level', '6'])
+        if frame_size is not None:
+            command.extend(['-frame_size', str(frame_size)])
+        command.append(str(result))
         subprocess.run(command, check=True)
         duration = subprocess.check_output(['ffprobe', '-v', 'error', '-select_streams', 'a:0',
             '-show_entries', 'stream=duration_ts', '-of', 'csv=p=0', str(result)], text=True)
@@ -48,11 +51,35 @@ def music(project, plan):
     export([project/t['file'] for t in sections], filters, project/'audio/instrumental.flac', samples)
 
 
+def replace_interval(filters, source, replacement, start, end, output):
+    filters.extend([
+        f'[{source}]asplit=2[{output}a][{output}b]',
+        f'[{output}a]atrim=end_sample={start},asetpts=PTS-STARTPTS[{output}pre]',
+        f'[{output}b]atrim=start_sample={end},asetpts=PTS-STARTPTS[{output}post]',
+        f'[{output}pre][{replacement}:a][{output}post]concat=n=3:v=0:a=1[{output}]',
+    ])
+
+
 def narrated(project, plan, speech, timeline):
     chapters = json.loads(timeline.read_text(encoding='utf-8'))['chapters']
     starts = {c['id']:c['start'] for c in chapters}
-    filters = ['[0:a]aresample=48000,highpass=f=60,acompressor=threshold=0.23:ratio=1.5:attack=10:release=100,'
-               'pan=stereo|c0=c0|c1=c0[voice]']
+    inputs = [speech, *(project/q['file'] for q in plan['effects'])]
+    filters = []
+    voice = '0:a'
+    approved = plan.get('approved_word')
+    if approved:
+        digest = subprocess.check_output(['ffmpeg', '-v', 'error', '-i', str(speech), '-map', '0:a:0',
+                                          '-c:a', 'pcm_s24le', '-f', 'hash', '-hash', 'sha256', '-'], text=True)
+        if digest.strip() != 'SHA256=' + approved['input_pcm_s24le_sha256']:
+            approved = None
+    if approved:
+        # Preserve the approved dynamics on either side of the edited word.
+        # A newly recorded narration always runs through the normal mix instead.
+        voice = 'levelref'
+        replace_interval(filters, '0:a', len(inputs), approved['start_sample'], approved['end_sample'], voice)
+        inputs.append(project/approved['level_reference'])
+    filters.append(f'[{voice}]aresample=48000,highpass=f=60,acompressor=threshold=0.23:ratio=1.5:attack=10:release=100,'
+                   'pan=stereo|c0=c0|c1=c0[voice]')
     labels = ['[voice]']
     for i,q in enumerate(plan['effects'],1):
         at = starts[q['chapter']] + q['offset']
@@ -64,9 +91,15 @@ def narrated(project, plan, speech, timeline):
                        f'afade=t=in:d=0.008,afade=t=out:st={length-.045}:d=0.045,adelay={round(at*RATE)}S:all=1[f{i}]')
         labels.append(f'[f{i}]')
     samples = round(plan['duration'] * RATE)
+    mixed = 'mixed' if approved else 'out'
     filters.append(''.join(labels)+f'amix=inputs={len(labels)}:duration=first:normalize=0,'
-                   f'loudnorm=I=-16:LRA=8:TP=-1.7,aresample=48000,apad,atrim=end_sample={samples}[out]')
-    export([speech, *(project/q['file'] for q in plan['effects'])], filters, project/'audio/narrated.flac', samples)
+                   f'loudnorm=I=-16:LRA=8:TP=-1.7,aresample=48000,apad,atrim=end_sample={samples}[{mixed}]')
+    if approved:
+        filters.append('[mixed]aformat=sample_fmts=s16[printed]')
+        replace_interval(filters, 'printed', len(inputs), approved['start_sample'], approved['end_sample'], 'out')
+        inputs.append(project/approved['printed_word'])
+    export(inputs, filters, project/'audio/narrated.flac', samples,
+           approved.get('flac_frame_size') if approved else None)
 
 
 def main(project=None):

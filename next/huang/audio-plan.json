@@ -98,5 +98,13 @@
       "duration": 0.33,
       "gain_db": -21
     }
-  ]
+  ],
+  "approved_word": {
+    "input_pcm_s24le_sha256": "99528ff7e7ed39967fe2a06d58553cb0d6903ed542c8bbc5eaf3e218faac132a",
+    "start_sample": 6528544,
+    "end_sample": 6545104,
+    "level_reference": "audio/sources/level-reference.flac",
+    "printed_word": "audio/sources/approved-surname.flac",
+    "flac_frame_size": 4096
+  }
 }

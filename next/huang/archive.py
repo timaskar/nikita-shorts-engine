@@ -1,5 +1,4 @@
 """Frame-accurate archive montage for the opening oath and photographic dossiers."""
-import importlib.util
 import json
 import math
 import subprocess

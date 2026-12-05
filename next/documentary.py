@@ -3,14 +3,10 @@ import argparse
 import concurrent.futures
 import hashlib
 import json
-import math
 import os
 import re
-import shutil
 import subprocess
 import tempfile
-import textwrap
-import threading
 from collections import Counter, defaultdict
 from functools import lru_cache
 from pathlib import Path
@@ -130,6 +126,28 @@ def closest_boundary(start, end, words, ratio):
     return min(near,key=lambda x:abs(x-target)) if near else round(target)
 
 
+def apply_picture_edl(segments, media, filename):
+    """Resolve the approved picture edit against the local, verified media."""
+    edl=read(HERE/filename)
+    if edl["fps"]!=FPS or edl["frames"]!=FRAMES or len(edl["cuts"])!=len(segments):
+        raise ValueError(f"{filename} and the narration clock differ")
+    by_id={s["id"]:s for s in media}
+    for segment,cut in zip(segments,edl["cuts"]):
+        if any(segment[k]!=cut[k] for k in ("start","end","line","chapter")):
+            raise ValueError(f"Edit boundaries differ at frame {cut['start']}")
+        source=by_id[cut["source_id"]]
+        offset=cut["source_start_seconds"]
+        length=(segment["end"]-segment["start"])/FPS
+        if source["type"]=="video" and (offset<source["in"]-.04 or offset+length>source["out"]+.05):
+            raise ValueError(f"Edit exceeds {source['id']} at frame {cut['start']}")
+        segment.update(layout=cut["layout"],source=source,src_start=offset)
+        if "cue" in cut:
+            segment["cue"]=cut["cue"]
+        if cut["layout"]=="diagram":
+            segment.update(diagram_path=HERE/cut["overlay"],diagram_start=cut["overlay_start"],
+                           diagram_end=cut["overlay_end"],diagram_label=cut["overlay_label"])
+
+
 def plan(timeline=None, words=None):
     if timeline is None:
         timeline=read(HERE/"timeline.json")
@@ -181,7 +199,12 @@ def plan(timeline=None, words=None):
         for j,s in enumerate(slide):
             s.update(layout="diagram",diagram_path=file,diagram_label=diag["label"],
                      diagram_start=slide[0]["start"],diagram_end=slide[-1]["end"])
-    media=source_records()
+    all_records=source_records()
+    if PROJECT.get("picture_edl"):
+        apply_picture_edl(segments,all_records,PROJECT["picture_edl"])
+        return segments,chapters
+    include=set(PROJECT.get("selection_pool",[]))
+    media=[a for a in all_records if not include or a["id"] in include]
     usage,path_usage=Counter(),Counter()
     recent,windows=[],defaultdict(list)
     real=[a for a in media if a["type"]=="video" and a.get("kind") in ("footage","observation","documentary","archive","technical_footage")]
@@ -263,6 +286,21 @@ def plan(timeline=None, words=None):
             person=s["source"].get("person")
             if person and s["layout"] not in ("chapter","diagram","outro"):
                 s.update(layout="portrait",person=person,role=s["source"].get("role",""))
+    by_id={a["id"]:a for a in all_records}
+    for s in segments:
+        selection=PROJECT.get("picture_pins",{}).get(f"{s['line']}.{s['part']}")
+        if selection:
+            identifier,offset=selection
+            a=by_id[identifier]
+            secs=(s["end"]-s["start"])/FPS
+            if a["type"]=="video":
+                if a["out"]-a["in"]+.04<secs:
+                    raise ValueError(f"{identifier} is too short for phrase {s['line']}")
+                lo,hi=a["in"],max(a["in"],a["out"]-secs-.01)
+                offset=max(lo,min(hi,lo+.18 if offset is None else float(offset)))
+            else:
+                offset=0.
+            s.update(source=a,src_start=offset)
     if segments[0]["start"]!=0 or segments[-1]["end"]!=FRAMES:
         raise ValueError("Picture does not fill the narration clock")
     return segments,chapters

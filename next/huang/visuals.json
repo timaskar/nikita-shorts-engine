@@ -224,5 +224,168 @@
     "40": "oath raised swear row hand присяга рука",
     "41": "witness huang speaking testimony podium хуанг свидетель",
     "42": "huang row ending microphone уоррен хуанг ряд"
+  },
+  "selection_pool": [
+    "ames-1",
+    "ames-2",
+    "ames-3",
+    "ames-4",
+    "before-oath",
+    "campus-1",
+    "chair-scott",
+    "denny-1",
+    "gaming-1",
+    "gaming-2",
+    "geforce256-1",
+    "gpu-die-1",
+    "gpu-die-2",
+    "gpu-die-3",
+    "gtx580-1",
+    "hearing-intro-1",
+    "hearing-questions-a-1",
+    "hearing-questions-b-1",
+    "hearing-questions-c-1",
+    "hearing-questions-d-1",
+    "huang-hands",
+    "huang-response",
+    "huang-tech-1",
+    "huang-tech-2",
+    "kennedy",
+    "materials-1",
+    "materials-2",
+    "materials-3",
+    "materials-4",
+    "nano-beam-1",
+    "nano-beam-2",
+    "nano-beam-3",
+    "nccs-racks-1",
+    "nccs-racks-2",
+    "nccs-racks-3",
+    "nccs-wall-1",
+    "nccs-wall-2",
+    "nccs-wall-3",
+    "oath-wide",
+    "opening-address",
+    "opening-papers",
+    "portrait-brown",
+    "portrait-fischman",
+    "portrait-haag",
+    "portrait-levy",
+    "portrait-reisner",
+    "warren"
+  ],
+  "picture_pins": {
+    "16.0": [
+      "denny-1",
+      0
+    ],
+    "16.1": [
+      "nanofab-3",
+      59.0
+    ],
+    "18.2": [
+      "campus-1",
+      0
+    ],
+    "19.0": [
+      "geforce256-1",
+      0
+    ],
+    "20.0": [
+      "gigabyte-1",
+      0.3
+    ],
+    "20.3": [
+      "nanofab-2",
+      43.2
+    ],
+    "21.0": [
+      "geforce256-1",
+      0
+    ],
+    "21.3": [
+      "gpu-die-3",
+      null
+    ],
+    "22.1": [
+      "grace-hopper-1",
+      0.47
+    ],
+    "22.3": [
+      "dgx-1",
+      0
+    ],
+    "23.2": [
+      "nanofab-4",
+      86
+    ],
+    "24.3": [
+      "gigabyte-1",
+      0.69
+    ],
+    "25.1": [
+      "dgx-1",
+      0.11
+    ],
+    "25.3": [
+      "grace-hopper-1",
+      1.45
+    ],
+    "26.0": [
+      "gtx580-1",
+      0
+    ],
+    "28.2": [
+      "ames-2",
+      null
+    ],
+    "29.2": [
+      "nccs-wall-1",
+      null
+    ],
+    "31.0": [
+      "gpu-die-2",
+      null
+    ],
+    "31.3": [
+      "nccs-racks-3",
+      36.2
+    ],
+    "32.1": [
+      "fab-1",
+      2.55
+    ],
+    "32.2": [
+      "nanofab-1",
+      8.55
+    ],
+    "33.2": [
+      "fab-3",
+      13.28
+    ],
+    "33.3": [
+      "nanofab-2",
+      48.1
+    ],
+    "34.3": [
+      "fab-1",
+      4.2
+    ],
+    "35.1": [
+      "fab-3",
+      13.02
+    ],
+    "22.0": [
+      "nccs-racks-3",
+      40.0
+    ],
+    "27.0": [
+      "gtx580-1",
+      0
+    ],
+    "28.4": [
+      "nccs-wall-1",
+      4.2
+    ]
   }
 }

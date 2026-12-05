@@ -15,4 +15,6 @@ python next/fetch_media.py gaia
 python next/gaia/render.py --encoder software
 ```
 
+Покадровый монтаж зафиксирован в [монтажном листе](picture-edl.json), включая исходники, точки входа, границы планов и время появления схем и чисел. Для сверки плана без кодирования выполните команду `python next/gaia/render.py --plan-only --work gaia-plan`.
+
 Команда проверки медиа сверяет файлы по SHA-256. Если проект загружен только из Git, она также восстанавливает недостающие записи. Полная ведомость видеоизображений и их условий находится в `next/gaia/SOURCE.md`, информация о музыке и голосе — в `next/gaia/AUDIO.md`, предпосылки и назначение каждого графического слоя — в `next/gaia/FIGURES.md`. [Репозиторий](https://github.com/timaskar/nikita-shorts-engine)
