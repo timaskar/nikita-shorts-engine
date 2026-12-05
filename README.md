@@ -4,7 +4,7 @@
 
 [Скачать все восемь роликов и движок одним архивом](https://github.com/timaskar/nikita-shorts-engine/releases/download/v3.0/all-eight-videos-and-engine.tar.zst) · [Скачать все шесть версий про Хуанга с полными дублями Никиты одним ZIP](https://github.com/timaskar/nikita-shorts-engine/releases/download/v3.0/huang-complete-collection.zip)
 
-Общий архив открывается в 7-Zip, Keka и tar с поддержкой Zstandard. В него включены исходные фрагменты обоих дублей Никиты с запасом до и после монтажа. Их полные записи с камеры также включены в ZIP коллекции Хуанга.
+Для общего TAR.ZST с расширенным окном Zstandard подходят две команды. Выполните `zstd --long=30 -d all-eight-videos-and-engine.tar.zst`, затем `tar -xf all-eight-videos-and-engine.tar`. Обычные ZIP открываются стандартным архиватором. В него включены исходные фрагменты обоих дублей Никиты с запасом до и после монтажа. Их полные записи с камеры также включены в ZIP коллекции Хуанга.
 
 | Выпуск | Русская озвучка | Музыка без диктора | Проект и исходники |
 | --- | --- | --- | --- |
