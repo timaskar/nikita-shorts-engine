@@ -403,6 +403,7 @@ def render(out):
              "-vf","scale=out_color_matrix=bt709:out_range=tv,format=yuv420p",
              "-c:v","libx264","-preset","veryfast","-crf","16","-threads","6",
              "-color_primaries","bt709","-colorspace","bt709","-color_trc","bt709",
+             "-bsf:v","h264_metadata=colour_primaries=1:transfer_characteristics=1:matrix_coefficients=1:sample_aspect_ratio=1/1",
              "-c:a","aac","-b:a","256k","-ar","48000","-ac","2","-movflags","+faststart",str(dest)]
         proc=subprocess.Popen(cmd,stdin=subprocess.PIPE)
         try:
