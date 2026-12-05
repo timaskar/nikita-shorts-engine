@@ -1,0 +1,147 @@
+{
+  "version": 1,
+  "watermark": "../../edit/assets/branding/nikita-shorts.png",
+  "audio": {
+    "mix": "../../edit/assets/audio/reel-mix.flac",
+    "in": 42.23333333
+  },
+  "words": [
+    {
+      "phrase": 1,
+      "word": "Хочешь",
+      "start": 0.0,
+      "end": 0.39467,
+      "frame": 0
+    },
+    {
+      "phrase": 1,
+      "word": "делать",
+      "start": 0.41467,
+      "end": 0.76967,
+      "frame": 12
+    },
+    {
+      "phrase": 1,
+      "word": "такие",
+      "start": 0.77467,
+      "end": 1.18967,
+      "frame": 23
+    },
+    {
+      "phrase": 1,
+      "word": "же",
+      "start": 1.19467,
+      "end": 1.33467,
+      "frame": 36
+    },
+    {
+      "phrase": 1,
+      "word": "видео?",
+      "start": 1.35467,
+      "end": 1.77467,
+      "frame": 41
+    },
+    {
+      "phrase": 2,
+      "word": "Пиши",
+      "start": 1.91467,
+      "end": 2.25467,
+      "frame": 57
+    },
+    {
+      "phrase": 2,
+      "word": "«Ютуб»",
+      "start": 2.37467,
+      "end": 2.62967,
+      "frame": 71
+    },
+    {
+      "phrase": 2,
+      "word": "в",
+      "start": 2.63467,
+      "end": 2.70967,
+      "frame": 79
+    },
+    {
+      "phrase": 2,
+      "word": "комментариях",
+      "start": 2.70967,
+      "end": 3.45467,
+      "frame": 81
+    },
+    {
+      "phrase": 3,
+      "word": "и",
+      "start": 3.63467,
+      "end": 3.72967,
+      "frame": 109
+    },
+    {
+      "phrase": 3,
+      "word": "смотри",
+      "start": 3.73467,
+      "end": 4.07467,
+      "frame": 112
+    },
+    {
+      "phrase": 3,
+      "word": "хайлайт",
+      "start": 4.09467,
+      "end": 4.46967,
+      "frame": 123
+    },
+    {
+      "phrase": 3,
+      "word": "в",
+      "start": 4.47467,
+      "end": 4.55967,
+      "frame": 134
+    },
+    {
+      "phrase": 3,
+      "word": "шапке",
+      "start": 4.55967,
+      "end": 4.92967,
+      "frame": 137
+    },
+    {
+      "phrase": 3,
+      "word": "профиля.",
+      "start": 4.93467,
+      "end": 5.39467,
+      "frame": 148
+    }
+  ],
+  "scenes": [
+    {
+      "type": "clip",
+      "duration": 1.9,
+      "src": "../../edit/assets/video/nikita-cta-v2.mp4",
+      "in": 0,
+      "captions": "bottom",
+      "accent_words": [
+        "видео"
+      ]
+    },
+    {
+      "type": "intertitle",
+      "duration": 1.73333333,
+      "title": "Кодовое слово",
+      "captions": "bottom",
+      "accent_words": [
+        "Ютуб"
+      ]
+    },
+    {
+      "type": "cta",
+      "duration": 1.96666667,
+      "src": "../../edit/assets/video/nikita-cta-v2.mp4",
+      "in": 3.63333333,
+      "captions": "top",
+      "accent_words": [
+        "хайлайт",
+        "профиля"
+      ]
+    }
+  ]
+}
