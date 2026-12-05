@@ -2,6 +2,10 @@
 
 **[Открыть все выпуски и скачать файлы](https://github.com/timaskar/nikita-shorts-engine/releases/latest)**
 
+[Скачать все восемь роликов и движок одним архивом](https://github.com/timaskar/nikita-shorts-engine/releases/download/v3.0/all-eight-videos-and-engine.tar.zst) · [Скачать все шесть версий про Хуанга с полными дублями Никиты одним ZIP](https://github.com/timaskar/nikita-shorts-engine/releases/download/v3.0/huang-complete-collection.zip)
+
+Общий архив открывается в 7-Zip, Keka и tar с поддержкой Zstandard. В него включены исходные фрагменты обоих дублей Никиты с запасом до и после монтажа. Их полные записи с камеры также включены в ZIP коллекции Хуанга.
+
 | Выпуск | Русская озвучка | Музыка без диктора | Проект и исходники |
 | --- | --- | --- | --- |
 | Дженсен Хуанг · YouTube 4K · 8:00 | [Скачать MP4](https://github.com/timaskar/nikita-shorts-engine/releases/download/v3.0/huang-8min-4k.mp4) | [Скачать MP4](https://github.com/timaskar/nikita-shorts-engine/releases/download/v3.0/huang-8min-4k-instrumental.mp4) | [Полный ZIP](https://github.com/timaskar/nikita-shorts-engine/releases/download/v3.0/huang-8min-complete.zip) |
