@@ -1,0 +1,125 @@
+{
+  "url": "https://github.com/timaskar/nikita-shorts-engine/releases/download/v3.0/gaia-production-media.zip",
+  "files": [
+    {
+      "path": "assets/assembly.jpg",
+      "bytes": 720739,
+      "sha256": "a8c235c140da647ff106dd925374b2b328bb78fa6b34fc895619e5cd405ac735"
+    },
+    {
+      "path": "assets/avionics.jpg",
+      "bytes": 1031484,
+      "sha256": "5959caf5a4bac086e6a9ff6d09ca1944335b777d7583440387efabd6160d2003"
+    },
+    {
+      "path": "assets/black-hole.mp4",
+      "bytes": 49305634,
+      "sha256": "0cf9e419e8d7b3f64f57ba5cfc653538bec8c067c8a7f592479da6dbe39a0f05"
+    },
+    {
+      "path": "assets/calibration.jpg",
+      "bytes": 699117,
+      "sha256": "a980c10d52236c5673466912d5480d31542740847b960ae4afdb207a3e740f00"
+    },
+    {
+      "path": "assets/chemistry.mp4",
+      "bytes": 115555468,
+      "sha256": "68277cb9fcac360bd87a853f3e921138ed8ab79fea1bab54fd03229aa328bf78"
+    },
+    {
+      "path": "assets/disappears.mp4",
+      "bytes": 1329117,
+      "sha256": "5d35d153bde7d6857138fc8dfb88ed8702d5237a82ead9dd907ddf86f2dced14"
+    },
+    {
+      "path": "assets/dome-eso.mp4",
+      "bytes": 18944714,
+      "sha256": "374547e3e1d77b64584d34c878bd10a22e62be1a6475e48c70e6c275a884452b"
+    },
+    {
+      "path": "assets/galaxy.mp4",
+      "bytes": 120917307,
+      "sha256": "20da222d7caefa592614292d253ea5265976ad5fcdbec6a1d66113c89586f421"
+    },
+    {
+      "path": "assets/ground-orbit.mp4",
+      "bytes": 2634025,
+      "sha256": "7fb2629e5a2d037007c464d78b99cefbd8e8dc56e57ef88aef38d7d59928ac5b"
+    },
+    {
+      "path": "assets/ground-track.jpg",
+      "bytes": 603077,
+      "sha256": "a8a4bdc7841591c3039acd9c4b8b55e236cc6992c7ff87a26d82183552057508"
+    },
+    {
+      "path": "assets/nursery.mp4",
+      "bytes": 52912305,
+      "sha256": "51c1acacde814744261762b18048690bc853092a2dd0c0020b70a3bffdb96a2c"
+    },
+    {
+      "path": "assets/observatory-work.mp4",
+      "bytes": 55129017,
+      "sha256": "3be83857bd65e043a069d57f6c53725f81804e2fd1cfbb118673f3b7dc08ed25"
+    },
+    {
+      "path": "assets/pulsars.mp4",
+      "bytes": 10081963,
+      "sha256": "8d7eb81b0a8f2291289b4b9a14a566f6f2bc1fc87cd45fa2f234f0353176f0ff"
+    },
+    {
+      "path": "assets/retire.mp4",
+      "bytes": 35710915,
+      "sha256": "963325e95604fef91147b2265120fdd9a4b9c2cb1fd03c24c387b0ff44b45e20"
+    },
+    {
+      "path": "assets/stars.mp4",
+      "bytes": 13440113,
+      "sha256": "0150b1ac32f51226f0367ab4044696403c5e08be69726b3ccd4d16ffc1b63af2"
+    },
+    {
+      "path": "audio/instrumental.flac",
+      "bytes": 47097715,
+      "sha256": "f6931a05bcb1d991e83b05e43b38a1203b9f30decf05f1a7e72e90bb9d323506"
+    },
+    {
+      "path": "audio/narrated.flac",
+      "bytes": 16769313,
+      "sha256": "913521defe4d3a87afd50289ddd009e034ad092d115c20017495427ebc7f37a0"
+    },
+    {
+      "path": "audio/sources/bamboo-swing-24.mp3",
+      "bytes": 18211,
+      "sha256": "d46469f9bdb2d6cff5e516c0ba277879aa60b4bf706a21921108d7f3d2140d35"
+    },
+    {
+      "path": "audio/sources/bamboo-swing.mp3",
+      "bytes": 11897,
+      "sha256": "ebdb219e7f36f7e1aecdb045d6d8bdad059119af319863777c7302a69fa41a92"
+    },
+    {
+      "path": "audio/sources/book-drop.mp3",
+      "bytes": 15343,
+      "sha256": "6777548f19b111405cdf2eadeb1884364a9700a05bd43166d6d7b2513f0a5abf"
+    },
+    {
+      "path": "audio/sources/calm-track.ogg",
+      "bytes": 3453852,
+      "sha256": "ab004477a4f37183beb5b6153fdccd6659181c2cca87b12bee68d29ffb7a4f33"
+    },
+    {
+      "path": "audio/sources/camera-shutter.mp3",
+      "bytes": 9707,
+      "sha256": "b5c29f81b6daedb089273859ce88575549154cbe33fb13d37c12795364f95a5f"
+    },
+    {
+      "path": "audio/sources/steller-dreams.flac",
+      "bytes": 24789446,
+      "sha256": "52bcb8e53ef4b298f368b3ad0a7dcdd72227ab4420cbcc8c902159f0a3b40131"
+    },
+    {
+      "path": "audio/sources/unsolved-investigation.flac",
+      "bytes": 2318777,
+      "sha256": "d32ba78ddb313f354154c657c86a066d327af29206cccf9e909b3a55541cfcb3"
+    }
+  ]
+}

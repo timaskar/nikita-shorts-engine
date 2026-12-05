@@ -1,0 +1,190 @@
+{
+  "slug": "gaia",
+  "title": "Gaia DR4 — Запоздалая карта",
+  "calls": {
+    "1": [
+      "2,8",
+      "МЛРД ИСТОЧНИКОВ СВЕТА"
+    ],
+    "3": [
+      "2014–2020",
+      "НАБЛЮДЕНИЯ ДЛЯ DR4"
+    ],
+    "4": [
+      "1,5",
+      "ТРИЛЛИОНА НАБЛЮДЕНИЙ"
+    ],
+    "6": [
+      "02",
+      "НАПРАВЛЕНИЯ ОБЗОРА"
+    ],
+    "8": [
+      "",
+      "ТА ЖЕ ЗВЕЗДА?"
+    ],
+    "10": [
+      "",
+      "ОТ ИЗМЕРЕНИЯ\nК КООРДИНАТАМ"
+    ],
+    "13": [
+      "½",
+      "ГОДА МЕЖДУ ТОЧКАМИ ЗРЕНИЯ"
+    ],
+    "15": [
+      "",
+      "ПАРАЛЛАКС\nИ ЕГО ПОГРЕШНОСТЬ"
+    ],
+    "17": [
+      "",
+      "ГОДОВОЙ ЦИКЛ"
+    ],
+    "19": [
+      "",
+      "ОДИН УГОЛ\nРАЗНЫЕ РАССТОЯНИЯ"
+    ],
+    "21": [
+      "",
+      "ЭФФЕКТ ДОПЛЕРА"
+    ],
+    "24": [
+      "",
+      "СИНИЙ И КРАСНЫЙ\nДИАПАЗОНЫ"
+    ],
+    "26": [
+      "2,8",
+      "МЛРД ИСТОЧНИКОВ"
+    ],
+    "28": [
+      "85",
+      "МЛН ЛУЧЕВЫХ СКОРОСТЕЙ"
+    ],
+    "30": [
+      "",
+      "ИЗМЕРЕНИЯ ПО ДАТАМ"
+    ],
+    "32": [
+      "",
+      "ОБЩИЙ ЦЕНТР МАСС"
+    ],
+    "35": [
+      "23",
+      "НОВЫЕ СПЯЩИЕ ЧЁРНЫЕ ДЫРЫ"
+    ],
+    "37": [
+      "",
+      "КРИВАЯ БЛЕСКА"
+    ],
+    "39": [
+      "10,5",
+      "ЛЕТ НАБЛЮДЕНИЙ"
+    ],
+    "42": [
+      "",
+      "ГДЕ СКРЫТ\nСЛЕД СПУТНИКА?"
+    ]
+  },
+  "cues": {
+    "1": "gaia spacecraft satellite аппарат телескоп обсерватория dr4 map карта",
+    "2": "control отключен завершен operations farewell космическ аппарат survey",
+    "3": "map full sky карта dr4 release operations земн данн",
+    "4": "scan detection фокальн детектор focal plane transit камера",
+    "5": "scan star detector transit camera датчик поле звездн",
+    "6": "optics telescope зеркал сканир scan spin twin fields аппарат",
+    "7": "ccd detector focal plane transit датчик камер opti",
+    "8": "dense cluster crowded звёзд скоплен map crossmatch плотност",
+    "9": "spacecraft attitude вращ ориентац spin ground control",
+    "10": "data processing data centre scientist engineer центр обработ",
+    "11": "parallax perspective расстоя параллакс nearby",
+    "12": "parallax distance расстоя параллакс perspective",
+    "13": "orbit earth parallax параллакс орбит земл",
+    "14": "parallax nearby distance измерен точност",
+    "15": "star catalogue parallax distance каталог измерен",
+    "16": "proper motion moving stars движен млечн velocity",
+    "17": "proper motion parall орбит движен галактик",
+    "18": "trajectory proper motion линии движен след",
+    "19": "proper motion velocity arrows скорост направлен движен",
+    "20": "velocity radial движен лучев скорост",
+    "21": "spectrum spectroscopy doppler спектр условн",
+    "22": "radial velocity doppler спектр скорост",
+    "23": "radial velocity спектр движен",
+    "24": "spectra colour color colourmap спектр цвет прибор",
+    "25": "dust extinction dark cloud galaxy пыль поглощен",
+    "26": "dr4 density catalogue map карта источник квазар",
+    "27": "quasar galaxy galaxies source catalogue галактик квазар",
+    "28": "velocity radial speed map density dr4 скорост карта",
+    "29": "velocity proper motion arrows скорост движен карта",
+    "30": "archive catalogue scientist scientist operations data база",
+    "31": "wobble orbit motion black hole изгиб орбит",
+    "32": "binary centre companion black hole двойная спутник орбит",
+    "33": "orbit binary black hole companion масс орбит",
+    "34": "black hole dormant bh3 дыра черн тёмн",
+    "35": "black holes dormant bh3 dr4 черн дыр",
+    "36": "eclipse binary variable light curve затме звезд перемен блеск",
+    "37": "variable eclipse light curve data затмен свето блеск",
+    "38": "exoplanet transit planet candidate планет транзит",
+    "39": "gaia spacecraft mission аппарат обсерватория farewell",
+    "40": "binary orbit wobble proper motion орбит спутник",
+    "41": "spacecraft telescope gaia аппарат отключен orbit sky",
+    "42": "sky dr4 map density galaxy карта млечн звёзд галактик"
+  },
+  "anchors": {
+    "1": [
+      "трех",
+      "миллиард"
+    ],
+    "3": [
+      "июля"
+    ],
+    "4": [
+      "полтора"
+    ],
+    "6": [
+      "две"
+    ],
+    "8": [
+      "сопостав"
+    ],
+    "10": [
+      "координат"
+    ],
+    "13": [
+      "полгода"
+    ],
+    "15": [
+      "неопредел"
+    ],
+    "17": [
+      "годово"
+    ],
+    "19": [
+      "угол"
+    ],
+    "21": [
+      "доплер"
+    ],
+    "24": [
+      "синей"
+    ],
+    "26": [
+      "миллиард"
+    ],
+    "28": [
+      "восьмидес"
+    ],
+    "30": [
+      "датам"
+    ],
+    "32": [
+      "центра"
+    ],
+    "35": [
+      "двадцать"
+    ],
+    "37": [
+      "провал"
+    ],
+    "39": [
+      "десять"
+    ]
+  }
+}

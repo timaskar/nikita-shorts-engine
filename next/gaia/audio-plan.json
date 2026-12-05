@@ -1,0 +1,88 @@
+{
+  "duration": 480,
+  "crossfade": 2.5,
+  "music": [
+    {
+      "file": "audio/sources/steller-dreams.flac",
+      "in": 1.5,
+      "duration": 125,
+      "gain_db": 9
+    },
+    {
+      "file": "audio/sources/calm-track.ogg",
+      "in": 10,
+      "duration": 230,
+      "gain_db": -3
+    },
+    {
+      "file": "audio/sources/unsolved-investigation.flac",
+      "in": 0,
+      "duration": 47,
+      "gain_db": 4.5
+    },
+    {
+      "file": "audio/sources/steller-dreams.flac",
+      "in": 65,
+      "duration": 85.5,
+      "gain_db": 9
+    }
+  ],
+  "effects": [
+    {
+      "chapter": 2,
+      "offset": -0.15,
+      "file": "audio/sources/bamboo-swing-24.mp3",
+      "in": 0.13,
+      "duration": 0.32,
+      "gain_db": -19
+    },
+    {
+      "chapter": 3,
+      "offset": -0.15,
+      "file": "audio/sources/bamboo-swing.mp3",
+      "in": 0.01,
+      "duration": 0.3,
+      "gain_db": -21
+    },
+    {
+      "chapter": 4,
+      "offset": -0.15,
+      "file": "audio/sources/bamboo-swing-24.mp3",
+      "in": 0.16,
+      "duration": 0.29,
+      "gain_db": -23
+    },
+    {
+      "chapter": 5,
+      "offset": -0.15,
+      "file": "audio/sources/bamboo-swing.mp3",
+      "in": 0.02,
+      "duration": 0.3,
+      "gain_db": -22
+    },
+    {
+      "chapter": 6,
+      "offset": -0.15,
+      "file": "audio/sources/camera-shutter.mp3",
+      "in": 0.055,
+      "duration": 0.23,
+      "gain_db": -25
+    },
+    {
+      "chapter": 7,
+      "offset": -0.15,
+      "file": "audio/sources/book-drop.mp3",
+      "in": 0.01,
+      "duration": 0.33,
+      "gain_db": -22
+    },
+    {
+      "chapter": 8,
+      "offset": -0.15,
+      "file": "audio/sources/bamboo-swing-24.mp3",
+      "in": 0.14,
+      "duration": 0.32,
+      "gain_db": -20
+    }
+  ]
+}

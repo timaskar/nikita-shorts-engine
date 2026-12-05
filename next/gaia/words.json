@@ -1,0 +1,7666 @@
+[
+  {
+    "phrase": 1,
+    "word": "Телескоп",
+    "start": 0.2375,
+    "end": 0.8125,
+    "frame": 7,
+    "confidence": 0.986
+  },
+  {
+    "phrase": 1,
+    "word": "уже",
+    "start": 0.8175,
+    "end": 1.0375,
+    "frame": 25,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 1,
+    "word": "выключили.",
+    "start": 1.0575,
+    "end": 1.7175,
+    "frame": 32,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 1,
+    "word": "Как",
+    "start": 2.0375,
+    "end": 2.2425,
+    "frame": 61,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 1,
+    "word": "же",
+    "start": 2.2425,
+    "end": 2.3625,
+    "frame": 67,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 1,
+    "word": "второго",
+    "start": 2.3625,
+    "end": 2.8025,
+    "frame": 71,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 1,
+    "word": "декабря",
+    "start": 2.8025,
+    "end": 3.2375,
+    "frame": 84,
+    "confidence": 0.891
+  },
+  {
+    "phrase": 1,
+    "word": "астрономы",
+    "start": 3.3575,
+    "end": 3.9725,
+    "frame": 101,
+    "confidence": 0.767
+  },
+  {
+    "phrase": 1,
+    "word": "получили",
+    "start": 3.9775,
+    "end": 4.5375,
+    "frame": 119,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 1,
+    "word": "карту",
+    "start": 4.6375,
+    "end": 5.0375,
+    "frame": 139,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 1,
+    "word": "почти",
+    "start": 5.0575,
+    "end": 5.4575,
+    "frame": 152,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 1,
+    "word": "трёх",
+    "start": 5.5175,
+    "end": 5.9125,
+    "frame": 166,
+    "confidence": 0.75
+  },
+  {
+    "phrase": 1,
+    "word": "миллиардов",
+    "start": 5.9175,
+    "end": 6.5375,
+    "frame": 178,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 1,
+    "word": "объектов?",
+    "start": 6.5575,
+    "end": 7.0775,
+    "frame": 197,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 1,
+    "word": "В",
+    "start": 7.4975,
+    "end": 7.5725,
+    "frame": 225,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 1,
+    "word": "тот",
+    "start": 7.5725,
+    "end": 7.7975,
+    "frame": 227,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 1,
+    "word": "день",
+    "start": 7.8175,
+    "end": 8.0975,
+    "frame": 235,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 1,
+    "word": "«Гайя»",
+    "start": 8.1175,
+    "end": 8.4175,
+    "frame": 244,
+    "confidence": 0.48
+  },
+  {
+    "phrase": 1,
+    "word": "не",
+    "start": 8.4375,
+    "end": 8.5775,
+    "frame": 253,
+    "confidence": 0.991
+  },
+  {
+    "phrase": 1,
+    "word": "увидела",
+    "start": 8.5975,
+    "end": 9.1975,
+    "frame": 258,
+    "confidence": 0.999
+  },
+  {
+    "phrase": 1,
+    "word": "ни",
+    "start": 9.4375,
+    "end": 9.5575,
+    "frame": 283,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 1,
+    "word": "одной",
+    "start": 9.5775,
+    "end": 9.8725,
+    "frame": 287,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 1,
+    "word": "новой",
+    "start": 9.8775,
+    "end": 10.1825,
+    "frame": 296,
+    "confidence": 0.985
+  },
+  {
+    "phrase": 1,
+    "word": "звезды.",
+    "start": 10.1825,
+    "end": 10.5975,
+    "frame": 305,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 2,
+    "word": "Последний",
+    "start": 11.223437,
+    "end": 11.765937,
+    "frame": 337,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 2,
+    "word": "раз",
+    "start": 11.765937,
+    "end": 11.980937,
+    "frame": 353,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 2,
+    "word": "обсерватория",
+    "start": 12.040938,
+    "end": 12.880937,
+    "frame": 361,
+    "confidence": 0.999
+  },
+  {
+    "phrase": 2,
+    "word": "сканировала",
+    "start": 12.920938,
+    "end": 13.615937,
+    "frame": 388,
+    "confidence": 0.968
+  },
+  {
+    "phrase": 2,
+    "word": "небо",
+    "start": 13.620938,
+    "end": 13.940938,
+    "frame": 409,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 2,
+    "word": "в",
+    "start": 14.160937,
+    "end": 14.245938,
+    "frame": 425,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 2,
+    "word": "январе",
+    "start": 14.245938,
+    "end": 14.620938,
+    "frame": 427,
+    "confidence": 0.996
+  },
+  {
+    "phrase": 2,
+    "word": "прошлого",
+    "start": 14.640937,
+    "end": 15.140937,
+    "frame": 439,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 2,
+    "word": "года.",
+    "start": 15.160937,
+    "end": 15.500937,
+    "frame": 455,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 2,
+    "word": "А",
+    "start": 15.920938,
+    "end": 16.020937,
+    "frame": 478,
+    "confidence": 0.836
+  },
+  {
+    "phrase": 2,
+    "word": "свет,",
+    "start": 16.080938,
+    "end": 16.440938,
+    "frame": 482,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 2,
+    "word": "из",
+    "start": 16.700937,
+    "end": 16.825937,
+    "frame": 501,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 2,
+    "word": "которого",
+    "start": 16.825937,
+    "end": 17.340937,
+    "frame": 505,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 2,
+    "word": "сделана",
+    "start": 17.360937,
+    "end": 17.775938,
+    "frame": 521,
+    "confidence": 0.994
+  },
+  {
+    "phrase": 2,
+    "word": "декабрьская",
+    "start": 17.780938,
+    "end": 18.460938,
+    "frame": 533,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 2,
+    "word": "карта,",
+    "start": 18.480937,
+    "end": 18.880938,
+    "frame": 554,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 2,
+    "word": "попал",
+    "start": 19.240938,
+    "end": 19.615938,
+    "frame": 577,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 2,
+    "word": "в",
+    "start": 19.615938,
+    "end": 19.685938,
+    "frame": 588,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 2,
+    "word": "её",
+    "start": 19.685938,
+    "end": 19.860937,
+    "frame": 591,
+    "confidence": 0.5
+  },
+  {
+    "phrase": 2,
+    "word": "телескопы",
+    "start": 19.880938,
+    "end": 20.460938,
+    "frame": 596,
+    "confidence": 0.889
+  },
+  {
+    "phrase": 2,
+    "word": "ещё",
+    "start": 20.520937,
+    "end": 20.740938,
+    "frame": 616,
+    "confidence": 0.667
+  },
+  {
+    "phrase": 2,
+    "word": "раньше.",
+    "start": 20.780938,
+    "end": 21.180937,
+    "frame": 623,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 3,
+    "word": "Для",
+    "start": 21.854375,
+    "end": 22.034375,
+    "frame": 656,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 3,
+    "word": "четвёртого",
+    "start": 22.074375,
+    "end": 22.814375,
+    "frame": 662,
+    "confidence": 0.9
+  },
+  {
+    "phrase": 3,
+    "word": "выпуска",
+    "start": 22.834375,
+    "end": 23.329375,
+    "frame": 685,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 3,
+    "word": "взяли",
+    "start": 23.334375,
+    "end": 23.694375,
+    "frame": 700,
+    "confidence": 0.813
+  },
+  {
+    "phrase": 3,
+    "word": "наблюдения",
+    "start": 23.714375,
+    "end": 24.394375,
+    "frame": 711,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 3,
+    "word": "с",
+    "start": 24.474375,
+    "end": 24.559375,
+    "frame": 734,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 3,
+    "word": "июля",
+    "start": 24.559375,
+    "end": 24.894375,
+    "frame": 737,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 3,
+    "word": "две",
+    "start": 25.174375,
+    "end": 25.374375,
+    "frame": 755,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 3,
+    "word": "тысячи",
+    "start": 25.434375,
+    "end": 25.909375,
+    "frame": 763,
+    "confidence": 0.889
+  },
+  {
+    "phrase": 3,
+    "word": "четырнадцатого",
+    "start": 25.914375,
+    "end": 26.789375,
+    "frame": 777,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 3,
+    "word": "по",
+    "start": 26.794375,
+    "end": 26.934375,
+    "frame": 804,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 3,
+    "word": "январь",
+    "start": 26.954375,
+    "end": 27.409375,
+    "frame": 809,
+    "confidence": 0.929
+  },
+  {
+    "phrase": 3,
+    "word": "две",
+    "start": 27.414375,
+    "end": 27.614375,
+    "frame": 822,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 3,
+    "word": "тысячи",
+    "start": 27.674375,
+    "end": 28.129375,
+    "frame": 830,
+    "confidence": 0.838
+  },
+  {
+    "phrase": 3,
+    "word": "двадцатого",
+    "start": 28.134375,
+    "end": 28.754375,
+    "frame": 844,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 3,
+    "word": "года.",
+    "start": 28.774375,
+    "end": 29.094375,
+    "frame": 863,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 3,
+    "word": "Между",
+    "start": 29.494375,
+    "end": 29.829375,
+    "frame": 885,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 3,
+    "word": "последней",
+    "start": 29.834375,
+    "end": 30.434375,
+    "frame": 895,
+    "confidence": 0.937
+  },
+  {
+    "phrase": 3,
+    "word": "записью",
+    "start": 30.454375,
+    "end": 30.974375,
+    "frame": 914,
+    "confidence": 0.987
+  },
+  {
+    "phrase": 3,
+    "word": "и",
+    "start": 31.274375,
+    "end": 31.369375,
+    "frame": 938,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 3,
+    "word": "публикацией",
+    "start": 31.374375,
+    "end": 32.109375,
+    "frame": 941,
+    "confidence": 0.996
+  },
+  {
+    "phrase": 3,
+    "word": "прошло",
+    "start": 32.114375,
+    "end": 32.534375,
+    "frame": 963,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 3,
+    "word": "почти",
+    "start": 32.614375,
+    "end": 32.994375,
+    "frame": 978,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 3,
+    "word": "семь",
+    "start": 33.034375,
+    "end": 33.289375,
+    "frame": 991,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 3,
+    "word": "лет.",
+    "start": 33.289375,
+    "end": 33.514375,
+    "frame": 999,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 4,
+    "word": "За",
+    "start": 34.227812,
+    "end": 34.367812,
+    "frame": 1027,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 4,
+    "word": "шестьдесят",
+    "start": 34.387813,
+    "end": 34.987812,
+    "frame": 1032,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 4,
+    "word": "шесть",
+    "start": 35.027813,
+    "end": 35.407812,
+    "frame": 1051,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 4,
+    "word": "месяцев",
+    "start": 35.427813,
+    "end": 35.947812,
+    "frame": 1063,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 4,
+    "word": "приборы",
+    "start": 35.967813,
+    "end": 36.467813,
+    "frame": 1079,
+    "confidence": 0.842
+  },
+  {
+    "phrase": 4,
+    "word": "накопили",
+    "start": 36.727812,
+    "end": 37.287813,
+    "frame": 1102,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 4,
+    "word": "полтора",
+    "start": 37.327813,
+    "end": 37.767812,
+    "frame": 1120,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 4,
+    "word": "триллиона",
+    "start": 37.827813,
+    "end": 38.402813,
+    "frame": 1135,
+    "confidence": 0.888
+  },
+  {
+    "phrase": 4,
+    "word": "наблюдений.",
+    "start": 38.407812,
+    "end": 39.047812,
+    "frame": 1152,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 4,
+    "word": "Чтобы",
+    "start": 39.487812,
+    "end": 39.807812,
+    "frame": 1185,
+    "confidence": 0.997
+  },
+  {
+    "phrase": 4,
+    "word": "представить",
+    "start": 39.827813,
+    "end": 40.467813,
+    "frame": 1195,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 4,
+    "word": "работу",
+    "start": 40.487812,
+    "end": 40.902813,
+    "frame": 1215,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 4,
+    "word": "на",
+    "start": 40.907812,
+    "end": 41.027813,
+    "frame": 1227,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 4,
+    "word": "Земле,",
+    "start": 41.047812,
+    "end": 41.367812,
+    "frame": 1231,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 4,
+    "word": "начнём",
+    "start": 41.727812,
+    "end": 42.122813,
+    "frame": 1252,
+    "confidence": 0.833
+  },
+  {
+    "phrase": 4,
+    "word": "с",
+    "start": 42.122813,
+    "end": 42.207813,
+    "frame": 1264,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 4,
+    "word": "одной",
+    "start": 42.227812,
+    "end": 42.522813,
+    "frame": 1267,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 4,
+    "word": "звезды",
+    "start": 42.527813,
+    "end": 42.967813,
+    "frame": 1276,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 4,
+    "word": "и",
+    "start": 43.247813,
+    "end": 43.342813,
+    "frame": 1297,
+    "confidence": 0.995
+  },
+  {
+    "phrase": 4,
+    "word": "одного",
+    "start": 43.347813,
+    "end": 43.747813,
+    "frame": 1300,
+    "confidence": 0.999
+  },
+  {
+    "phrase": 4,
+    "word": "её",
+    "start": 43.827813,
+    "end": 44.027813,
+    "frame": 1315,
+    "confidence": 0.499
+  },
+  {
+    "phrase": 4,
+    "word": "появления",
+    "start": 44.047812,
+    "end": 44.647813,
+    "frame": 1321,
+    "confidence": 0.935
+  },
+  {
+    "phrase": 4,
+    "word": "на",
+    "start": 44.667812,
+    "end": 44.782812,
+    "frame": 1340,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 4,
+    "word": "датчике.",
+    "start": 44.787813,
+    "end": 45.347813,
+    "frame": 1344,
+    "confidence": 0.857
+  },
+  {
+    "phrase": 5,
+    "word": "Предположим,",
+    "start": 45.973771,
+    "end": 46.691271,
+    "frame": 1379,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 5,
+    "word": "прибор",
+    "start": 46.911271,
+    "end": 47.326271,
+    "frame": 1407,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 5,
+    "word": "заметил",
+    "start": 47.331271,
+    "end": 47.806271,
+    "frame": 1420,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 5,
+    "word": "точку",
+    "start": 47.811271,
+    "end": 48.191271,
+    "frame": 1434,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 5,
+    "word": "света.",
+    "start": 48.211271,
+    "end": 48.611271,
+    "frame": 1446,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 5,
+    "word": "Пока",
+    "start": 48.631271,
+    "end": 48.911271,
+    "frame": 1459,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 5,
+    "word": "известны",
+    "start": 48.971271,
+    "end": 49.436271,
+    "frame": 1469,
+    "confidence": 0.875
+  },
+  {
+    "phrase": 5,
+    "word": "время",
+    "start": 49.436271,
+    "end": 49.771271,
+    "frame": 1483,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 5,
+    "word": "и",
+    "start": 50.031271,
+    "end": 50.126271,
+    "frame": 1501,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 5,
+    "word": "место",
+    "start": 50.131271,
+    "end": 50.486271,
+    "frame": 1504,
+    "confidence": 0.975
+  },
+  {
+    "phrase": 5,
+    "word": "на",
+    "start": 50.491271,
+    "end": 50.606271,
+    "frame": 1515,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 5,
+    "word": "детекторе.",
+    "start": 50.611271,
+    "end": 51.171271,
+    "frame": 1518,
+    "confidence": 0.87
+  },
+  {
+    "phrase": 5,
+    "word": "Как",
+    "start": 51.591271,
+    "end": 51.836271,
+    "frame": 1548,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 5,
+    "word": "из",
+    "start": 51.836271,
+    "end": 51.976271,
+    "frame": 1555,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 5,
+    "word": "этой",
+    "start": 51.976271,
+    "end": 52.266271,
+    "frame": 1559,
+    "confidence": 0.993
+  },
+  {
+    "phrase": 5,
+    "word": "скромной",
+    "start": 52.271271,
+    "end": 52.791271,
+    "frame": 1568,
+    "confidence": 0.755
+  },
+  {
+    "phrase": 5,
+    "word": "записи",
+    "start": 52.811271,
+    "end": 53.271271,
+    "frame": 1584,
+    "confidence": 0.997
+  },
+  {
+    "phrase": 5,
+    "word": "узнать,",
+    "start": 53.291271,
+    "end": 53.711271,
+    "frame": 1599,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 5,
+    "word": "куда",
+    "start": 53.951271,
+    "end": 54.211271,
+    "frame": 1619,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 5,
+    "word": "движется",
+    "start": 54.231271,
+    "end": 54.746271,
+    "frame": 1627,
+    "confidence": 0.999
+  },
+  {
+    "phrase": 5,
+    "word": "далёкая",
+    "start": 54.751271,
+    "end": 55.296271,
+    "frame": 1643,
+    "confidence": 0.848
+  },
+  {
+    "phrase": 5,
+    "word": "звезда?",
+    "start": 55.296271,
+    "end": 55.691271,
+    "frame": 1659,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 6,
+    "word": "«Гайя»",
+    "start": 57.358375,
+    "end": 57.633375,
+    "frame": 1721,
+    "confidence": 0.75
+  },
+  {
+    "phrase": 6,
+    "word": "вращалась",
+    "start": 57.638375,
+    "end": 58.258375,
+    "frame": 1729,
+    "confidence": 0.999
+  },
+  {
+    "phrase": 6,
+    "word": "и",
+    "start": 58.558375,
+    "end": 58.653375,
+    "frame": 1757,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 6,
+    "word": "смотрела",
+    "start": 58.658375,
+    "end": 59.158375,
+    "frame": 1760,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 6,
+    "word": "сразу",
+    "start": 59.178375,
+    "end": 59.513375,
+    "frame": 1775,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 6,
+    "word": "в",
+    "start": 59.513375,
+    "end": 59.583375,
+    "frame": 1785,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 6,
+    "word": "две",
+    "start": 59.583375,
+    "end": 59.738375,
+    "frame": 1788,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 6,
+    "word": "стороны.",
+    "start": 59.758375,
+    "end": 60.218375,
+    "frame": 1793,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 6,
+    "word": "Лучи",
+    "start": 60.618375,
+    "end": 60.918375,
+    "frame": 1819,
+    "confidence": 0.887
+  },
+  {
+    "phrase": 6,
+    "word": "из",
+    "start": 60.958375,
+    "end": 61.093375,
+    "frame": 1829,
+    "confidence": 0.817
+  },
+  {
+    "phrase": 6,
+    "word": "двух",
+    "start": 61.098375,
+    "end": 61.383375,
+    "frame": 1833,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 6,
+    "word": "далеко",
+    "start": 61.383375,
+    "end": 61.718375,
+    "frame": 1842,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 6,
+    "word": "разнесённых",
+    "start": 61.758375,
+    "end": 62.493375,
+    "frame": 1853,
+    "confidence": 0.909
+  },
+  {
+    "phrase": 6,
+    "word": "участков",
+    "start": 62.498375,
+    "end": 63.058375,
+    "frame": 1875,
+    "confidence": 0.751
+  },
+  {
+    "phrase": 6,
+    "word": "неба",
+    "start": 63.338375,
+    "end": 63.583375,
+    "frame": 1900,
+    "confidence": 0.75
+  },
+  {
+    "phrase": 6,
+    "word": "попадали",
+    "start": 63.583375,
+    "end": 64.158375,
+    "frame": 1908,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 6,
+    "word": "на",
+    "start": 64.198375,
+    "end": 64.338375,
+    "frame": 1926,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 6,
+    "word": "общую",
+    "start": 64.378375,
+    "end": 64.858375,
+    "frame": 1931,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 6,
+    "word": "камеру,",
+    "start": 64.898375,
+    "end": 65.338375,
+    "frame": 1947,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 6,
+    "word": "проходя",
+    "start": 65.558375,
+    "end": 65.998375,
+    "frame": 1967,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 6,
+    "word": "по",
+    "start": 66.038375,
+    "end": 66.173375,
+    "frame": 1981,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 6,
+    "word": "разным",
+    "start": 66.178375,
+    "end": 66.533375,
+    "frame": 1985,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 6,
+    "word": "зеркалам.",
+    "start": 66.533375,
+    "end": 67.078375,
+    "frame": 1996,
+    "confidence": 0.997
+  },
+  {
+    "phrase": 7,
+    "word": "Изображение",
+    "start": 67.701813,
+    "end": 68.341813,
+    "frame": 2031,
+    "confidence": 0.957
+  },
+  {
+    "phrase": 7,
+    "word": "звезды",
+    "start": 68.381812,
+    "end": 68.781813,
+    "frame": 2051,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 7,
+    "word": "пересекало",
+    "start": 68.801812,
+    "end": 69.486812,
+    "frame": 2064,
+    "confidence": 0.903
+  },
+  {
+    "phrase": 7,
+    "word": "ряд",
+    "start": 69.486812,
+    "end": 69.721812,
+    "frame": 2085,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 7,
+    "word": "светочувствительных",
+    "start": 69.961812,
+    "end": 70.886813,
+    "frame": 2099,
+    "confidence": 0.945
+  },
+  {
+    "phrase": 7,
+    "word": "датчиков.",
+    "start": 70.886813,
+    "end": 71.441812,
+    "frame": 2127,
+    "confidence": 0.919
+  },
+  {
+    "phrase": 7,
+    "word": "Время",
+    "start": 71.741812,
+    "end": 72.076813,
+    "frame": 2152,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 7,
+    "word": "прохождения",
+    "start": 72.081812,
+    "end": 72.781813,
+    "frame": 2162,
+    "confidence": 0.996
+  },
+  {
+    "phrase": 7,
+    "word": "помогало",
+    "start": 72.801812,
+    "end": 73.301812,
+    "frame": 2184,
+    "confidence": 0.997
+  },
+  {
+    "phrase": 7,
+    "word": "определить",
+    "start": 73.401813,
+    "end": 73.926812,
+    "frame": 2202,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 7,
+    "word": "направление.",
+    "start": 73.926812,
+    "end": 74.561813,
+    "frame": 2218,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 7,
+    "word": "Потом",
+    "start": 74.921813,
+    "end": 75.266813,
+    "frame": 2248,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 7,
+    "word": "звезда",
+    "start": 75.266813,
+    "end": 75.661812,
+    "frame": 2258,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 7,
+    "word": "исчезала",
+    "start": 75.781813,
+    "end": 76.356813,
+    "frame": 2273,
+    "confidence": 0.999
+  },
+  {
+    "phrase": 7,
+    "word": "из",
+    "start": 76.361812,
+    "end": 76.516813,
+    "frame": 2291,
+    "confidence": 0.886
+  },
+  {
+    "phrase": 7,
+    "word": "поля",
+    "start": 76.516813,
+    "end": 76.801812,
+    "frame": 2296,
+    "confidence": 0.996
+  },
+  {
+    "phrase": 7,
+    "word": "зрения,",
+    "start": 76.821812,
+    "end": 77.281813,
+    "frame": 2305,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 7,
+    "word": "а",
+    "start": 77.601812,
+    "end": 77.686813,
+    "frame": 2328,
+    "confidence": 0.928
+  },
+  {
+    "phrase": 7,
+    "word": "спустя",
+    "start": 77.686813,
+    "end": 78.081812,
+    "frame": 2331,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 7,
+    "word": "время",
+    "start": 78.141813,
+    "end": 78.501812,
+    "frame": 2344,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 7,
+    "word": "появлялась",
+    "start": 78.521812,
+    "end": 79.101812,
+    "frame": 2356,
+    "confidence": 0.963
+  },
+  {
+    "phrase": 7,
+    "word": "снова.",
+    "start": 79.121813,
+    "end": 79.481813,
+    "frame": 2374,
+    "confidence": 0.981
+  },
+  {
+    "phrase": 8,
+    "word": "Каждый",
+    "start": 80.093146,
+    "end": 80.515646,
+    "frame": 2403,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 8,
+    "word": "раз",
+    "start": 80.515646,
+    "end": 80.730646,
+    "frame": 2415,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 8,
+    "word": "обсерватория",
+    "start": 80.790646,
+    "end": 81.570646,
+    "frame": 2424,
+    "confidence": 0.989
+  },
+  {
+    "phrase": 8,
+    "word": "видела",
+    "start": 81.950646,
+    "end": 82.365646,
+    "frame": 2459,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 8,
+    "word": "её",
+    "start": 82.370646,
+    "end": 82.530646,
+    "frame": 2471,
+    "confidence": 0.5
+  },
+  {
+    "phrase": 8,
+    "word": "под",
+    "start": 82.550646,
+    "end": 82.755646,
+    "frame": 2477,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 8,
+    "word": "немного",
+    "start": 82.755646,
+    "end": 83.225646,
+    "frame": 2483,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 8,
+    "word": "другим",
+    "start": 83.230646,
+    "end": 83.610646,
+    "frame": 2497,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 8,
+    "word": "углом.",
+    "start": 83.630646,
+    "end": 84.050646,
+    "frame": 2509,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 8,
+    "word": "Наблюдения",
+    "start": 84.290646,
+    "end": 84.910646,
+    "frame": 2529,
+    "confidence": 0.9
+  },
+  {
+    "phrase": 8,
+    "word": "нужно",
+    "start": 84.950646,
+    "end": 85.305646,
+    "frame": 2549,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 8,
+    "word": "было",
+    "start": 85.310646,
+    "end": 85.550646,
+    "frame": 2559,
+    "confidence": 0.999
+  },
+  {
+    "phrase": 8,
+    "word": "сопоставить.",
+    "start": 85.590646,
+    "end": 86.270646,
+    "frame": 2568,
+    "confidence": 0.818
+  },
+  {
+    "phrase": 8,
+    "word": "В",
+    "start": 86.690646,
+    "end": 86.775646,
+    "frame": 2601,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 8,
+    "word": "густом",
+    "start": 86.775646,
+    "end": 87.245646,
+    "frame": 2603,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 8,
+    "word": "звёздном",
+    "start": 87.250646,
+    "end": 87.830646,
+    "frame": 2618,
+    "confidence": 0.663
+  },
+  {
+    "phrase": 8,
+    "word": "поле",
+    "start": 87.870646,
+    "end": 88.170646,
+    "frame": 2636,
+    "confidence": 0.953
+  },
+  {
+    "phrase": 8,
+    "word": "соседние",
+    "start": 88.230646,
+    "end": 88.870646,
+    "frame": 2647,
+    "confidence": 0.896
+  },
+  {
+    "phrase": 8,
+    "word": "точки",
+    "start": 88.910646,
+    "end": 89.350646,
+    "frame": 2667,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 8,
+    "word": "легко",
+    "start": 89.370646,
+    "end": 89.670646,
+    "frame": 2681,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 8,
+    "word": "принять",
+    "start": 89.730646,
+    "end": 90.135646,
+    "frame": 2692,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 8,
+    "word": "друг",
+    "start": 90.135646,
+    "end": 90.365646,
+    "frame": 2704,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 8,
+    "word": "за",
+    "start": 90.370646,
+    "end": 90.510646,
+    "frame": 2711,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 8,
+    "word": "друга.",
+    "start": 90.530646,
+    "end": 90.890646,
+    "frame": 2716,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 9,
+    "word": "Есть",
+    "start": 91.619083,
+    "end": 91.904083,
+    "frame": 2749,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 9,
+    "word": "и",
+    "start": 91.904083,
+    "end": 91.984083,
+    "frame": 2757,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 9,
+    "word": "вторая",
+    "start": 91.984083,
+    "end": 92.414083,
+    "frame": 2760,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 9,
+    "word": "трудность.",
+    "start": 92.419083,
+    "end": 92.999083,
+    "frame": 2773,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 9,
+    "word": "Если",
+    "start": 93.439083,
+    "end": 93.759083,
+    "frame": 2803,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 9,
+    "word": "сразу",
+    "start": 93.799083,
+    "end": 94.174083,
+    "frame": 2814,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 9,
+    "word": "много",
+    "start": 94.179083,
+    "end": 94.519083,
+    "frame": 2825,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 9,
+    "word": "звёзд",
+    "start": 94.559083,
+    "end": 94.919083,
+    "frame": 2837,
+    "confidence": 0.726
+  },
+  {
+    "phrase": 9,
+    "word": "сместились",
+    "start": 94.939083,
+    "end": 95.564083,
+    "frame": 2848,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 9,
+    "word": "на",
+    "start": 95.564083,
+    "end": 95.699083,
+    "frame": 2867,
+    "confidence": 0.993
+  },
+  {
+    "phrase": 9,
+    "word": "датчике,",
+    "start": 95.719083,
+    "end": 96.259083,
+    "frame": 2872,
+    "confidence": 0.851
+  },
+  {
+    "phrase": 9,
+    "word": "возможно,",
+    "start": 96.619083,
+    "end": 97.219083,
+    "frame": 2899,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 9,
+    "word": "чуть",
+    "start": 97.359083,
+    "end": 97.584083,
+    "frame": 2921,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 9,
+    "word": "изменилось",
+    "start": 97.584083,
+    "end": 98.139083,
+    "frame": 2928,
+    "confidence": 0.923
+  },
+  {
+    "phrase": 9,
+    "word": "направление",
+    "start": 98.159083,
+    "end": 98.819083,
+    "frame": 2945,
+    "confidence": 0.952
+  },
+  {
+    "phrase": 9,
+    "word": "самого",
+    "start": 98.859083,
+    "end": 99.274083,
+    "frame": 2966,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 9,
+    "word": "телескопа.",
+    "start": 99.279083,
+    "end": 99.999083,
+    "frame": 2978,
+    "confidence": 0.999
+  },
+  {
+    "phrase": 9,
+    "word": "Тогда",
+    "start": 100.399083,
+    "end": 100.759083,
+    "frame": 3012,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 9,
+    "word": "поправка",
+    "start": 100.839083,
+    "end": 101.394083,
+    "frame": 3025,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 9,
+    "word": "нужна",
+    "start": 101.399083,
+    "end": 101.719083,
+    "frame": 3042,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 9,
+    "word": "всем",
+    "start": 101.739083,
+    "end": 102.094083,
+    "frame": 3052,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 9,
+    "word": "этим",
+    "start": 102.099083,
+    "end": 102.354083,
+    "frame": 3063,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 9,
+    "word": "измерениям.",
+    "start": 102.359083,
+    "end": 103.079083,
+    "frame": 3071,
+    "confidence": 0.935
+  },
+  {
+    "phrase": 10,
+    "word": "Поэтому",
+    "start": 103.665021,
+    "end": 104.117521,
+    "frame": 3110,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 10,
+    "word": "астрономы",
+    "start": 104.122521,
+    "end": 104.717521,
+    "frame": 3124,
+    "confidence": 0.763
+  },
+  {
+    "phrase": 10,
+    "word": "вместе",
+    "start": 104.722521,
+    "end": 105.162521,
+    "frame": 3142,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 10,
+    "word": "уточняли",
+    "start": 105.222521,
+    "end": 105.842521,
+    "frame": 3157,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 10,
+    "word": "направление",
+    "start": 106.122521,
+    "end": 106.797521,
+    "frame": 3184,
+    "confidence": 0.977
+  },
+  {
+    "phrase": 10,
+    "word": "телескопа,",
+    "start": 106.802521,
+    "end": 107.422521,
+    "frame": 3204,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 10,
+    "word": "свойства",
+    "start": 107.682521,
+    "end": 108.122521,
+    "frame": 3230,
+    "confidence": 0.992
+  },
+  {
+    "phrase": 10,
+    "word": "оптики",
+    "start": 108.182521,
+    "end": 108.642521,
+    "frame": 3245,
+    "confidence": 0.835
+  },
+  {
+    "phrase": 10,
+    "word": "и",
+    "start": 108.842521,
+    "end": 108.927521,
+    "frame": 3265,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 10,
+    "word": "положение",
+    "start": 108.927521,
+    "end": 109.502521,
+    "frame": 3268,
+    "confidence": 0.889
+  },
+  {
+    "phrase": 10,
+    "word": "звёзд.",
+    "start": 109.522521,
+    "end": 109.922521,
+    "frame": 3286,
+    "confidence": 0.4
+  },
+  {
+    "phrase": 10,
+    "word": "На",
+    "start": 110.342521,
+    "end": 110.462521,
+    "frame": 3310,
+    "confidence": 0.993
+  },
+  {
+    "phrase": 10,
+    "word": "Землю",
+    "start": 110.502521,
+    "end": 110.882521,
+    "frame": 3315,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 10,
+    "word": "пришли",
+    "start": 110.922521,
+    "end": 111.322521,
+    "frame": 3328,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 10,
+    "word": "измерения,",
+    "start": 111.342521,
+    "end": 111.982521,
+    "frame": 3340,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 10,
+    "word": "а",
+    "start": 112.262521,
+    "end": 112.357521,
+    "frame": 3368,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 10,
+    "word": "координаты",
+    "start": 112.362521,
+    "end": 113.102521,
+    "frame": 3371,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 10,
+    "word": "получились",
+    "start": 113.142521,
+    "end": 113.862521,
+    "frame": 3394,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 10,
+    "word": "уже",
+    "start": 113.882521,
+    "end": 114.097521,
+    "frame": 3416,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 10,
+    "word": "в",
+    "start": 114.102521,
+    "end": 114.187521,
+    "frame": 3423,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 10,
+    "word": "расчёте.",
+    "start": 114.187521,
+    "end": 114.702521,
+    "frame": 3426,
+    "confidence": 0.857
+  },
+  {
+    "phrase": 11,
+    "word": "Представьте",
+    "start": 116.292146,
+    "end": 116.949646,
+    "frame": 3489,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 11,
+    "word": "палец",
+    "start": 117.009646,
+    "end": 117.409646,
+    "frame": 3510,
+    "confidence": 0.815
+  },
+  {
+    "phrase": 11,
+    "word": "перед",
+    "start": 117.449646,
+    "end": 117.724646,
+    "frame": 3523,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 11,
+    "word": "собой",
+    "start": 117.729646,
+    "end": 118.104646,
+    "frame": 3532,
+    "confidence": 0.996
+  },
+  {
+    "phrase": 11,
+    "word": "на",
+    "start": 118.109646,
+    "end": 118.249646,
+    "frame": 3543,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 11,
+    "word": "фоне",
+    "start": 118.289646,
+    "end": 118.569646,
+    "frame": 3549,
+    "confidence": 0.984
+  },
+  {
+    "phrase": 11,
+    "word": "дверной",
+    "start": 118.589646,
+    "end": 119.014646,
+    "frame": 3558,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 11,
+    "word": "рамы.",
+    "start": 119.014646,
+    "end": 119.309646,
+    "frame": 3570,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 11,
+    "word": "Закройте",
+    "start": 119.629646,
+    "end": 120.089646,
+    "frame": 3589,
+    "confidence": 0.997
+  },
+  {
+    "phrase": 11,
+    "word": "по",
+    "start": 120.129646,
+    "end": 120.269646,
+    "frame": 3604,
+    "confidence": 0.983
+  },
+  {
+    "phrase": 11,
+    "word": "очереди",
+    "start": 120.289646,
+    "end": 120.744646,
+    "frame": 3609,
+    "confidence": 0.868
+  },
+  {
+    "phrase": 11,
+    "word": "левый",
+    "start": 120.744646,
+    "end": 121.089646,
+    "frame": 3622,
+    "confidence": 0.999
+  },
+  {
+    "phrase": 11,
+    "word": "и",
+    "start": 121.309646,
+    "end": 121.394646,
+    "frame": 3639,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 11,
+    "word": "правый",
+    "start": 121.394646,
+    "end": 121.774646,
+    "frame": 3642,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 11,
+    "word": "глаз.",
+    "start": 121.774646,
+    "end": 122.109646,
+    "frame": 3653,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 11,
+    "word": "Палец",
+    "start": 122.509646,
+    "end": 122.814646,
+    "frame": 3675,
+    "confidence": 0.654
+  },
+  {
+    "phrase": 11,
+    "word": "словно",
+    "start": 122.814646,
+    "end": 123.264646,
+    "frame": 3684,
+    "confidence": 0.827
+  },
+  {
+    "phrase": 11,
+    "word": "прыгает,",
+    "start": 123.269646,
+    "end": 123.789646,
+    "frame": 3698,
+    "confidence": 0.855
+  },
+  {
+    "phrase": 11,
+    "word": "а",
+    "start": 124.009646,
+    "end": 124.109646,
+    "frame": 3720,
+    "confidence": 0.534
+  },
+  {
+    "phrase": 11,
+    "word": "рама",
+    "start": 124.149646,
+    "end": 124.444646,
+    "frame": 3724,
+    "confidence": 0.997
+  },
+  {
+    "phrase": 11,
+    "word": "почти",
+    "start": 124.449646,
+    "end": 124.849646,
+    "frame": 3733,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 11,
+    "word": "остаётся",
+    "start": 124.889646,
+    "end": 125.464646,
+    "frame": 3747,
+    "confidence": 0.875
+  },
+  {
+    "phrase": 11,
+    "word": "на",
+    "start": 125.469646,
+    "end": 125.604646,
+    "frame": 3764,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 11,
+    "word": "месте.",
+    "start": 125.609646,
+    "end": 126.009646,
+    "frame": 3768,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 12,
+    "word": "Теперь",
+    "start": 126.678083,
+    "end": 127.083083,
+    "frame": 3800,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 12,
+    "word": "вытяните",
+    "start": 127.083083,
+    "end": 127.658083,
+    "frame": 3812,
+    "confidence": 0.993
+  },
+  {
+    "phrase": 12,
+    "word": "руку",
+    "start": 127.718083,
+    "end": 128.038083,
+    "frame": 3832,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 12,
+    "word": "и",
+    "start": 128.278083,
+    "end": 128.363083,
+    "frame": 3848,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 12,
+    "word": "повторите",
+    "start": 128.363083,
+    "end": 128.918083,
+    "frame": 3851,
+    "confidence": 0.89
+  },
+  {
+    "phrase": 12,
+    "word": "опыт.",
+    "start": 129.038083,
+    "end": 129.398083,
+    "frame": 3871,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 12,
+    "word": "Сдвиг",
+    "start": 129.638083,
+    "end": 129.923083,
+    "frame": 3889,
+    "confidence": 0.752
+  },
+  {
+    "phrase": 12,
+    "word": "станет",
+    "start": 129.923083,
+    "end": 130.253083,
+    "frame": 3898,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 12,
+    "word": "меньше.",
+    "start": 130.258083,
+    "end": 130.618083,
+    "frame": 3908,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 12,
+    "word": "Положение",
+    "start": 130.978083,
+    "end": 131.578083,
+    "frame": 3929,
+    "confidence": 0.966
+  },
+  {
+    "phrase": 12,
+    "word": "наблюдателя",
+    "start": 131.598083,
+    "end": 132.283083,
+    "frame": 3948,
+    "confidence": 0.998
+  },
+  {
+    "phrase": 12,
+    "word": "меняется",
+    "start": 132.283083,
+    "end": 132.798083,
+    "frame": 3968,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 12,
+    "word": "на",
+    "start": 133.058083,
+    "end": 133.163083,
+    "frame": 3992,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 12,
+    "word": "то",
+    "start": 133.163083,
+    "end": 133.273083,
+    "frame": 3995,
+    "confidence": 0.924
+  },
+  {
+    "phrase": 12,
+    "word": "же",
+    "start": 133.278083,
+    "end": 133.383083,
+    "frame": 3998,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 12,
+    "word": "расстояние,",
+    "start": 133.383083,
+    "end": 134.118083,
+    "frame": 4001,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 12,
+    "word": "но",
+    "start": 134.438083,
+    "end": 134.558083,
+    "frame": 4033,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 12,
+    "word": "до",
+    "start": 134.578083,
+    "end": 134.718083,
+    "frame": 4037,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 12,
+    "word": "пальца",
+    "start": 134.758083,
+    "end": 135.178083,
+    "frame": 4043,
+    "confidence": 0.947
+  },
+  {
+    "phrase": 12,
+    "word": "теперь",
+    "start": 135.198083,
+    "end": 135.583083,
+    "frame": 4056,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 12,
+    "word": "дальше.",
+    "start": 135.583083,
+    "end": 136.018083,
+    "frame": 4067,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 13,
+    "word": "Тот",
+    "start": 136.644021,
+    "end": 136.846521,
+    "frame": 4099,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 13,
+    "word": "же",
+    "start": 136.846521,
+    "end": 137.001521,
+    "frame": 4105,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 13,
+    "word": "геометрический",
+    "start": 137.021521,
+    "end": 137.941521,
+    "frame": 4111,
+    "confidence": 0.999
+  },
+  {
+    "phrase": 13,
+    "word": "эффект",
+    "start": 138.261521,
+    "end": 138.736521,
+    "frame": 4148,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 13,
+    "word": "называют",
+    "start": 138.741521,
+    "end": 139.321521,
+    "frame": 4162,
+    "confidence": 0.874
+  },
+  {
+    "phrase": 13,
+    "word": "параллаксом.",
+    "start": 139.341521,
+    "end": 140.101521,
+    "frame": 4180,
+    "confidence": 0.908
+  },
+  {
+    "phrase": 13,
+    "word": "Обсерватория",
+    "start": 140.421521,
+    "end": 141.156521,
+    "frame": 4213,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 13,
+    "word": "двигалась",
+    "start": 141.161521,
+    "end": 141.586521,
+    "frame": 4235,
+    "confidence": 0.889
+  },
+  {
+    "phrase": 13,
+    "word": "вокруг",
+    "start": 141.586521,
+    "end": 141.961521,
+    "frame": 4248,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 13,
+    "word": "Солнца",
+    "start": 141.981521,
+    "end": 142.381521,
+    "frame": 4259,
+    "confidence": 0.841
+  },
+  {
+    "phrase": 13,
+    "word": "вместе",
+    "start": 142.421521,
+    "end": 142.881521,
+    "frame": 4273,
+    "confidence": 0.982
+  },
+  {
+    "phrase": 13,
+    "word": "с",
+    "start": 142.901521,
+    "end": 142.986521,
+    "frame": 4287,
+    "confidence": 0.999
+  },
+  {
+    "phrase": 13,
+    "word": "Землёй.",
+    "start": 142.986521,
+    "end": 143.421521,
+    "frame": 4290,
+    "confidence": 0.833
+  },
+  {
+    "phrase": 13,
+    "word": "Через",
+    "start": 143.821521,
+    "end": 144.156521,
+    "frame": 4315,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 13,
+    "word": "полгода",
+    "start": 144.161521,
+    "end": 144.706521,
+    "frame": 4325,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 13,
+    "word": "она",
+    "start": 144.706521,
+    "end": 144.901521,
+    "frame": 4341,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 13,
+    "word": "смотрела",
+    "start": 144.921521,
+    "end": 145.436521,
+    "frame": 4348,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 13,
+    "word": "на",
+    "start": 145.441521,
+    "end": 145.556521,
+    "frame": 4363,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 13,
+    "word": "звезду",
+    "start": 145.561521,
+    "end": 146.001521,
+    "frame": 4367,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 13,
+    "word": "с",
+    "start": 146.161521,
+    "end": 146.246521,
+    "frame": 4385,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 13,
+    "word": "другой",
+    "start": 146.246521,
+    "end": 146.606521,
+    "frame": 4387,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 13,
+    "word": "стороны",
+    "start": 146.606521,
+    "end": 147.021521,
+    "frame": 4398,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 13,
+    "word": "орбиты.",
+    "start": 147.081521,
+    "end": 147.581521,
+    "frame": 4412,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 14,
+    "word": "С",
+    "start": 148.279958,
+    "end": 148.364958,
+    "frame": 4448,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 14,
+    "word": "близкой",
+    "start": 148.364958,
+    "end": 148.814958,
+    "frame": 4451,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 14,
+    "word": "звездой",
+    "start": 148.819958,
+    "end": 149.254958,
+    "frame": 4465,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 14,
+    "word": "перемена",
+    "start": 149.259958,
+    "end": 149.799958,
+    "frame": 4478,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 14,
+    "word": "точки",
+    "start": 149.839958,
+    "end": 150.259958,
+    "frame": 4495,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 14,
+    "word": "зрения",
+    "start": 150.279958,
+    "end": 150.719958,
+    "frame": 4508,
+    "confidence": 0.998
+  },
+  {
+    "phrase": 14,
+    "word": "заметнее.",
+    "start": 150.759958,
+    "end": 151.339958,
+    "frame": 4523,
+    "confidence": 0.75
+  },
+  {
+    "phrase": 14,
+    "word": "Для",
+    "start": 151.799958,
+    "end": 151.979958,
+    "frame": 4554,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 14,
+    "word": "очень",
+    "start": 151.999958,
+    "end": 152.324958,
+    "frame": 4560,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 14,
+    "word": "далёкой",
+    "start": 152.324958,
+    "end": 152.779958,
+    "frame": 4570,
+    "confidence": 0.572
+  },
+  {
+    "phrase": 14,
+    "word": "след",
+    "start": 152.839958,
+    "end": 153.154958,
+    "frame": 4585,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 14,
+    "word": "теряется",
+    "start": 153.159958,
+    "end": 153.724958,
+    "frame": 4595,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 14,
+    "word": "в",
+    "start": 153.724958,
+    "end": 153.804958,
+    "frame": 4612,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 14,
+    "word": "ошибках",
+    "start": 153.804958,
+    "end": 154.284958,
+    "frame": 4614,
+    "confidence": 0.955
+  },
+  {
+    "phrase": 14,
+    "word": "измерения.",
+    "start": 154.284958,
+    "end": 154.879958,
+    "frame": 4629,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 14,
+    "word": "Поэтому",
+    "start": 155.299958,
+    "end": 155.779958,
+    "frame": 4659,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 14,
+    "word": "любую",
+    "start": 155.799958,
+    "end": 156.199958,
+    "frame": 4674,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 14,
+    "word": "крошечную",
+    "start": 156.239958,
+    "end": 156.914958,
+    "frame": 4687,
+    "confidence": 0.78
+  },
+  {
+    "phrase": 14,
+    "word": "величину",
+    "start": 156.919958,
+    "end": 157.399958,
+    "frame": 4708,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 14,
+    "word": "опасно",
+    "start": 157.479958,
+    "end": 157.979958,
+    "frame": 4724,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 14,
+    "word": "сразу",
+    "start": 158.199958,
+    "end": 158.599958,
+    "frame": 4746,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 14,
+    "word": "переводить",
+    "start": 158.619958,
+    "end": 159.174958,
+    "frame": 4759,
+    "confidence": 0.993
+  },
+  {
+    "phrase": 14,
+    "word": "в",
+    "start": 159.174958,
+    "end": 159.244958,
+    "frame": 4775,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 14,
+    "word": "километры.",
+    "start": 159.244958,
+    "end": 159.859958,
+    "frame": 4777,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 15,
+    "word": "В",
+    "start": 160.518396,
+    "end": 160.603396,
+    "frame": 4816,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 15,
+    "word": "каталоге",
+    "start": 160.603396,
+    "end": 161.218396,
+    "frame": 4818,
+    "confidence": 0.998
+  },
+  {
+    "phrase": 15,
+    "word": "рядом",
+    "start": 161.318396,
+    "end": 161.733396,
+    "frame": 4840,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 15,
+    "word": "с",
+    "start": 161.738396,
+    "end": 161.823396,
+    "frame": 4852,
+    "confidence": 0.999
+  },
+  {
+    "phrase": 15,
+    "word": "параллаксом",
+    "start": 161.823396,
+    "end": 162.513396,
+    "frame": 4855,
+    "confidence": 0.909
+  },
+  {
+    "phrase": 15,
+    "word": "указывают",
+    "start": 162.518396,
+    "end": 163.103396,
+    "frame": 4876,
+    "confidence": 0.999
+  },
+  {
+    "phrase": 15,
+    "word": "погрешность.",
+    "start": 163.103396,
+    "end": 163.818396,
+    "frame": 4893,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 15,
+    "word": "По",
+    "start": 164.178396,
+    "end": 164.313396,
+    "frame": 4925,
+    "confidence": 0.598
+  },
+  {
+    "phrase": 15,
+    "word": "ней",
+    "start": 164.318396,
+    "end": 164.503396,
+    "frame": 4930,
+    "confidence": 0.666
+  },
+  {
+    "phrase": 15,
+    "word": "видно,",
+    "start": 164.503396,
+    "end": 164.853396,
+    "frame": 4935,
+    "confidence": 0.999
+  },
+  {
+    "phrase": 15,
+    "word": "когда",
+    "start": 164.858396,
+    "end": 165.233396,
+    "frame": 4946,
+    "confidence": 0.728
+  },
+  {
+    "phrase": 15,
+    "word": "расстояние",
+    "start": 165.233396,
+    "end": 165.898396,
+    "frame": 4957,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 15,
+    "word": "удалось",
+    "start": 166.138396,
+    "end": 166.593396,
+    "frame": 4984,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 15,
+    "word": "уверенно",
+    "start": 166.598396,
+    "end": 167.113396,
+    "frame": 4998,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 15,
+    "word": "определить,",
+    "start": 167.118396,
+    "end": 167.758396,
+    "frame": 5014,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 15,
+    "word": "а",
+    "start": 168.078396,
+    "end": 168.163396,
+    "frame": 5042,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 15,
+    "word": "когда",
+    "start": 168.163396,
+    "end": 168.478396,
+    "frame": 5045,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 15,
+    "word": "данных",
+    "start": 168.578396,
+    "end": 169.023396,
+    "frame": 5057,
+    "confidence": 0.964
+  },
+  {
+    "phrase": 15,
+    "word": "для",
+    "start": 169.023396,
+    "end": 169.193396,
+    "frame": 5071,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 15,
+    "word": "оценки",
+    "start": 169.198396,
+    "end": 169.673396,
+    "frame": 5076,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 15,
+    "word": "пока",
+    "start": 169.678396,
+    "end": 169.958396,
+    "frame": 5090,
+    "confidence": 0.543
+  },
+  {
+    "phrase": 15,
+    "word": "мало.",
+    "start": 169.998396,
+    "end": 170.338396,
+    "frame": 5100,
+    "confidence": 0.762
+  },
+  {
+    "phrase": 16,
+    "word": "Но",
+    "start": 171.9305,
+    "end": 172.0705,
+    "frame": 5158,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 16,
+    "word": "палец",
+    "start": 172.1505,
+    "end": 172.5055,
+    "frame": 5165,
+    "confidence": 0.801
+  },
+  {
+    "phrase": 16,
+    "word": "в",
+    "start": 172.5105,
+    "end": 172.5955,
+    "frame": 5175,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 16,
+    "word": "нашем",
+    "start": 172.5955,
+    "end": 172.9455,
+    "frame": 5178,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 16,
+    "word": "опыте",
+    "start": 172.9505,
+    "end": 173.3305,
+    "frame": 5189,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 16,
+    "word": "стоял",
+    "start": 173.3705,
+    "end": 173.7655,
+    "frame": 5201,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 16,
+    "word": "на",
+    "start": 173.7705,
+    "end": 173.9055,
+    "frame": 5213,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 16,
+    "word": "месте.",
+    "start": 173.9105,
+    "end": 174.3105,
+    "frame": 5217,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 16,
+    "word": "Звезда",
+    "start": 174.7305,
+    "end": 175.1505,
+    "frame": 5242,
+    "confidence": 0.63
+  },
+  {
+    "phrase": 16,
+    "word": "тем",
+    "start": 175.1705,
+    "end": 175.4255,
+    "frame": 5255,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 16,
+    "word": "временем",
+    "start": 175.4305,
+    "end": 175.9305,
+    "frame": 5263,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 16,
+    "word": "сама",
+    "start": 175.9505,
+    "end": 176.2505,
+    "frame": 5279,
+    "confidence": 0.989
+  },
+  {
+    "phrase": 16,
+    "word": "летит",
+    "start": 176.3105,
+    "end": 176.7505,
+    "frame": 5289,
+    "confidence": 0.703
+  },
+  {
+    "phrase": 16,
+    "word": "через",
+    "start": 176.7705,
+    "end": 177.0955,
+    "frame": 5303,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 16,
+    "word": "Галактику.",
+    "start": 177.0955,
+    "end": 177.7305,
+    "frame": 5313,
+    "confidence": 0.997
+  },
+  {
+    "phrase": 16,
+    "word": "На",
+    "start": 178.1905,
+    "end": 178.3255,
+    "frame": 5346,
+    "confidence": 0.839
+  },
+  {
+    "phrase": 16,
+    "word": "небе",
+    "start": 178.3305,
+    "end": 178.7905,
+    "frame": 5350,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 16,
+    "word": "эти",
+    "start": 179.0505,
+    "end": 179.1655,
+    "frame": 5372,
+    "confidence": 0.332
+  },
+  {
+    "phrase": 16,
+    "word": "два",
+    "start": 179.1655,
+    "end": 179.3705,
+    "frame": 5375,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 16,
+    "word": "движения",
+    "start": 179.3905,
+    "end": 179.9255,
+    "frame": 5382,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 16,
+    "word": "накладываются",
+    "start": 179.9305,
+    "end": 180.7455,
+    "frame": 5398,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 16,
+    "word": "друг",
+    "start": 180.7505,
+    "end": 180.9855,
+    "frame": 5423,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 16,
+    "word": "на",
+    "start": 180.9905,
+    "end": 181.1055,
+    "frame": 5430,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 16,
+    "word": "друга.",
+    "start": 181.1105,
+    "end": 181.4705,
+    "frame": 5433,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 17,
+    "word": "Параллакс",
+    "start": 182.101438,
+    "end": 182.683938,
+    "frame": 5463,
+    "confidence": 0.808
+  },
+  {
+    "phrase": 17,
+    "word": "повторяет",
+    "start": 182.683938,
+    "end": 183.338937,
+    "frame": 5481,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 17,
+    "word": "годовой",
+    "start": 183.358937,
+    "end": 183.813938,
+    "frame": 5501,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 17,
+    "word": "цикл.",
+    "start": 183.818938,
+    "end": 184.178937,
+    "frame": 5515,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 17,
+    "word": "Собственное",
+    "start": 184.458937,
+    "end": 185.103938,
+    "frame": 5534,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 17,
+    "word": "движение",
+    "start": 185.103938,
+    "end": 185.738937,
+    "frame": 5553,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 17,
+    "word": "за",
+    "start": 185.778938,
+    "end": 185.933938,
+    "frame": 5573,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 17,
+    "word": "несколько",
+    "start": 185.938938,
+    "end": 186.393937,
+    "frame": 5578,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 17,
+    "word": "лет",
+    "start": 186.398937,
+    "end": 186.598938,
+    "frame": 5592,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 17,
+    "word": "обычно",
+    "start": 186.838937,
+    "end": 187.398937,
+    "frame": 5605,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 17,
+    "word": "выглядит",
+    "start": 187.478938,
+    "end": 187.973938,
+    "frame": 5624,
+    "confidence": 0.877
+  },
+  {
+    "phrase": 17,
+    "word": "как",
+    "start": 187.978938,
+    "end": 188.213937,
+    "frame": 5639,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 17,
+    "word": "постепенный",
+    "start": 188.218938,
+    "end": 188.913938,
+    "frame": 5647,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 17,
+    "word": "уход",
+    "start": 188.918937,
+    "end": 189.233937,
+    "frame": 5668,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 17,
+    "word": "в",
+    "start": 189.238937,
+    "end": 189.323937,
+    "frame": 5677,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 17,
+    "word": "сторону.",
+    "start": 189.323937,
+    "end": 189.798937,
+    "frame": 5680,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 17,
+    "word": "Последовательность",
+    "start": 190.158938,
+    "end": 191.158938,
+    "frame": 5705,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 17,
+    "word": "измерений",
+    "start": 191.198937,
+    "end": 191.833937,
+    "frame": 5736,
+    "confidence": 0.998
+  },
+  {
+    "phrase": 17,
+    "word": "помогает",
+    "start": 191.838937,
+    "end": 192.458937,
+    "frame": 5755,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 17,
+    "word": "различить",
+    "start": 192.478938,
+    "end": 193.058938,
+    "frame": 5774,
+    "confidence": 0.907
+  },
+  {
+    "phrase": 17,
+    "word": "оба",
+    "start": 193.078937,
+    "end": 193.298937,
+    "frame": 5792,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 17,
+    "word": "следа.",
+    "start": 193.318938,
+    "end": 193.758938,
+    "frame": 5800,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 18,
+    "word": "Представьте",
+    "start": 194.374896,
+    "end": 194.992396,
+    "frame": 5831,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 18,
+    "word": "путь",
+    "start": 195.052396,
+    "end": 195.307396,
+    "frame": 5852,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 18,
+    "word": "карандаша,",
+    "start": 195.307396,
+    "end": 195.852396,
+    "frame": 5859,
+    "confidence": 0.582
+  },
+  {
+    "phrase": 18,
+    "word": "который",
+    "start": 196.212396,
+    "end": 196.547396,
+    "frame": 5886,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 18,
+    "word": "рисует",
+    "start": 196.547396,
+    "end": 196.987396,
+    "frame": 5896,
+    "confidence": 0.997
+  },
+  {
+    "phrase": 18,
+    "word": "маленькие",
+    "start": 196.992396,
+    "end": 197.532396,
+    "frame": 5910,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 18,
+    "word": "петли",
+    "start": 197.572396,
+    "end": 197.972396,
+    "frame": 5927,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 18,
+    "word": "и",
+    "start": 198.272396,
+    "end": 198.367396,
+    "frame": 5948,
+    "confidence": 0.999
+  },
+  {
+    "phrase": 18,
+    "word": "одновременно",
+    "start": 198.372396,
+    "end": 199.112396,
+    "frame": 5951,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 18,
+    "word": "скользит",
+    "start": 199.132396,
+    "end": 199.617396,
+    "frame": 5974,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 18,
+    "word": "вдоль",
+    "start": 199.617396,
+    "end": 199.887396,
+    "frame": 5989,
+    "confidence": 0.614
+  },
+  {
+    "phrase": 18,
+    "word": "листа.",
+    "start": 199.887396,
+    "end": 200.272396,
+    "frame": 5997,
+    "confidence": 0.853
+  },
+  {
+    "phrase": 18,
+    "word": "Размах",
+    "start": 200.772396,
+    "end": 201.332396,
+    "frame": 6023,
+    "confidence": 0.995
+  },
+  {
+    "phrase": 18,
+    "word": "петель",
+    "start": 201.392396,
+    "end": 201.827396,
+    "frame": 6042,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 18,
+    "word": "связан",
+    "start": 201.832396,
+    "end": 202.197396,
+    "frame": 6055,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 18,
+    "word": "с",
+    "start": 202.197396,
+    "end": 202.267396,
+    "frame": 6066,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 18,
+    "word": "расстоянием,",
+    "start": 202.267396,
+    "end": 203.052396,
+    "frame": 6068,
+    "confidence": 0.995
+  },
+  {
+    "phrase": 18,
+    "word": "общий",
+    "start": 203.432396,
+    "end": 203.847396,
+    "frame": 6103,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 18,
+    "word": "ход",
+    "start": 203.852396,
+    "end": 204.057396,
+    "frame": 6116,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 18,
+    "word": "показывает",
+    "start": 204.057396,
+    "end": 204.667396,
+    "frame": 6122,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 18,
+    "word": "движение",
+    "start": 204.672396,
+    "end": 205.212396,
+    "frame": 6140,
+    "confidence": 0.89
+  },
+  {
+    "phrase": 18,
+    "word": "поперёк",
+    "start": 205.232396,
+    "end": 205.707396,
+    "frame": 6157,
+    "confidence": 0.722
+  },
+  {
+    "phrase": 18,
+    "word": "взгляда.",
+    "start": 205.707396,
+    "end": 206.192396,
+    "frame": 6171,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 19,
+    "word": "Тут",
+    "start": 206.797729,
+    "end": 206.995229,
+    "frame": 6204,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 19,
+    "word": "есть",
+    "start": 207.015229,
+    "end": 207.295229,
+    "frame": 6210,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 19,
+    "word": "ещё",
+    "start": 207.575229,
+    "end": 207.835229,
+    "frame": 6227,
+    "confidence": 0.667
+  },
+  {
+    "phrase": 19,
+    "word": "одна",
+    "start": 207.895229,
+    "end": 208.135229,
+    "frame": 6237,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 19,
+    "word": "тонкость.",
+    "start": 208.195229,
+    "end": 208.735229,
+    "frame": 6246,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 19,
+    "word": "Две",
+    "start": 209.055229,
+    "end": 209.255229,
+    "frame": 6272,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 19,
+    "word": "звезды",
+    "start": 209.295229,
+    "end": 209.735229,
+    "frame": 6279,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 19,
+    "word": "могут",
+    "start": 209.895229,
+    "end": 210.290229,
+    "frame": 6297,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 19,
+    "word": "сдвигаться",
+    "start": 210.295229,
+    "end": 210.910229,
+    "frame": 6309,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 19,
+    "word": "по",
+    "start": 210.915229,
+    "end": 211.055229,
+    "frame": 6327,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 19,
+    "word": "небу",
+    "start": 211.075229,
+    "end": 211.350229,
+    "frame": 6332,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 19,
+    "word": "на",
+    "start": 211.355229,
+    "end": 211.470229,
+    "frame": 6341,
+    "confidence": 0.999
+  },
+  {
+    "phrase": 19,
+    "word": "один",
+    "start": 211.475229,
+    "end": 211.775229,
+    "frame": 6344,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 19,
+    "word": "и",
+    "start": 212.035229,
+    "end": 212.130229,
+    "frame": 6361,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 19,
+    "word": "тот",
+    "start": 212.135229,
+    "end": 212.350229,
+    "frame": 6364,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 19,
+    "word": "же",
+    "start": 212.355229,
+    "end": 212.495229,
+    "frame": 6371,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 19,
+    "word": "угол,",
+    "start": 212.515229,
+    "end": 212.835229,
+    "frame": 6375,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 19,
+    "word": "хотя",
+    "start": 213.075229,
+    "end": 213.335229,
+    "frame": 6392,
+    "confidence": 0.999
+  },
+  {
+    "phrase": 19,
+    "word": "в",
+    "start": 213.355229,
+    "end": 213.430229,
+    "frame": 6401,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 19,
+    "word": "пространстве",
+    "start": 213.430229,
+    "end": 214.055229,
+    "frame": 6403,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 19,
+    "word": "пройдут",
+    "start": 214.095229,
+    "end": 214.490229,
+    "frame": 6423,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 19,
+    "word": "разный",
+    "start": 214.495229,
+    "end": 214.880229,
+    "frame": 6435,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 19,
+    "word": "путь.",
+    "start": 214.880229,
+    "end": 215.155229,
+    "frame": 6446,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 20,
+    "word": "Чтобы",
+    "start": 215.818667,
+    "end": 216.153667,
+    "frame": 6475,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 20,
+    "word": "перейти",
+    "start": 216.158667,
+    "end": 216.578667,
+    "frame": 6485,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 20,
+    "word": "от",
+    "start": 216.638667,
+    "end": 216.763667,
+    "frame": 6499,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 20,
+    "word": "угла",
+    "start": 216.763667,
+    "end": 217.013667,
+    "frame": 6503,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 20,
+    "word": "к",
+    "start": 217.018667,
+    "end": 217.103667,
+    "frame": 6511,
+    "confidence": 0.954
+  },
+  {
+    "phrase": 20,
+    "word": "скорости,",
+    "start": 217.103667,
+    "end": 217.618667,
+    "frame": 6513,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 20,
+    "word": "нужно",
+    "start": 218.038667,
+    "end": 218.378667,
+    "frame": 6541,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 20,
+    "word": "знать",
+    "start": 218.398667,
+    "end": 218.703667,
+    "frame": 6552,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 20,
+    "word": "расстояние.",
+    "start": 218.703667,
+    "end": 219.378667,
+    "frame": 6561,
+    "confidence": 0.997
+  },
+  {
+    "phrase": 20,
+    "word": "А",
+    "start": 219.798667,
+    "end": 219.898667,
+    "frame": 6594,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 20,
+    "word": "чтобы",
+    "start": 219.958667,
+    "end": 220.313667,
+    "frame": 6599,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 20,
+    "word": "описать",
+    "start": 220.318667,
+    "end": 220.783667,
+    "frame": 6610,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 20,
+    "word": "движение",
+    "start": 220.783667,
+    "end": 221.318667,
+    "frame": 6624,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 20,
+    "word": "целиком,",
+    "start": 221.358667,
+    "end": 221.958667,
+    "frame": 6641,
+    "confidence": 0.999
+  },
+  {
+    "phrase": 20,
+    "word": "не",
+    "start": 222.218667,
+    "end": 222.353667,
+    "frame": 6667,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 20,
+    "word": "хватает",
+    "start": 222.358667,
+    "end": 222.878667,
+    "frame": 6671,
+    "confidence": 0.719
+  },
+  {
+    "phrase": 20,
+    "word": "ещё",
+    "start": 222.918667,
+    "end": 223.178667,
+    "frame": 6688,
+    "confidence": 0.667
+  },
+  {
+    "phrase": 20,
+    "word": "одного",
+    "start": 223.218667,
+    "end": 223.598667,
+    "frame": 6697,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 20,
+    "word": "измерения:",
+    "start": 223.638667,
+    "end": 224.258667,
+    "frame": 6709,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 20,
+    "word": "приближается",
+    "start": 224.658667,
+    "end": 225.453667,
+    "frame": 6740,
+    "confidence": 0.999
+  },
+  {
+    "phrase": 20,
+    "word": "звезда",
+    "start": 225.458667,
+    "end": 225.838667,
+    "frame": 6764,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 20,
+    "word": "к",
+    "start": 225.878667,
+    "end": 225.953667,
+    "frame": 6776,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 20,
+    "word": "нам",
+    "start": 225.953667,
+    "end": 226.178667,
+    "frame": 6779,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 20,
+    "word": "или",
+    "start": 226.238667,
+    "end": 226.403667,
+    "frame": 6787,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 20,
+    "word": "удаляется?",
+    "start": 226.403667,
+    "end": 227.018667,
+    "frame": 6792,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 21,
+    "word": "Ответ",
+    "start": 228.690771,
+    "end": 229.070771,
+    "frame": 6861,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 21,
+    "word": "подсказывает",
+    "start": 229.090771,
+    "end": 229.930771,
+    "frame": 6873,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 21,
+    "word": "свет.",
+    "start": 229.950771,
+    "end": 230.330771,
+    "frame": 6899,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 21,
+    "word": "В",
+    "start": 230.770771,
+    "end": 230.855771,
+    "frame": 6923,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 21,
+    "word": "звёздном",
+    "start": 230.855771,
+    "end": 231.325771,
+    "frame": 6926,
+    "confidence": 0.819
+  },
+  {
+    "phrase": 21,
+    "word": "спектре",
+    "start": 231.330771,
+    "end": 231.755771,
+    "frame": 6940,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 21,
+    "word": "видны",
+    "start": 231.755771,
+    "end": 232.045771,
+    "frame": 6953,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 21,
+    "word": "знакомые",
+    "start": 232.050771,
+    "end": 232.625771,
+    "frame": 6962,
+    "confidence": 0.995
+  },
+  {
+    "phrase": 21,
+    "word": "линии.",
+    "start": 232.630771,
+    "end": 233.050771,
+    "frame": 6979,
+    "confidence": 0.801
+  },
+  {
+    "phrase": 21,
+    "word": "Когда",
+    "start": 233.410771,
+    "end": 233.710771,
+    "frame": 7002,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 21,
+    "word": "звезда",
+    "start": 233.730771,
+    "end": 234.150771,
+    "frame": 7012,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 21,
+    "word": "приближается",
+    "start": 234.170771,
+    "end": 234.950771,
+    "frame": 7025,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 21,
+    "word": "или",
+    "start": 235.130771,
+    "end": 235.325771,
+    "frame": 7054,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 21,
+    "word": "удаляется,",
+    "start": 235.330771,
+    "end": 235.990771,
+    "frame": 7060,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 21,
+    "word": "их",
+    "start": 236.130771,
+    "end": 236.265771,
+    "frame": 7084,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 21,
+    "word": "положение",
+    "start": 236.265771,
+    "end": 236.825771,
+    "frame": 7088,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 21,
+    "word": "меняется.",
+    "start": 236.830771,
+    "end": 237.390771,
+    "frame": 7105,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 21,
+    "word": "Это",
+    "start": 237.830771,
+    "end": 238.070771,
+    "frame": 7135,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 21,
+    "word": "эффект",
+    "start": 238.190771,
+    "end": 238.590771,
+    "frame": 7146,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 21,
+    "word": "Доплера.",
+    "start": 238.610771,
+    "end": 239.070771,
+    "frame": 7158,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 22,
+    "word": "Сравнивая",
+    "start": 239.734208,
+    "end": 240.329208,
+    "frame": 7192,
+    "confidence": 0.828
+  },
+  {
+    "phrase": 22,
+    "word": "линии",
+    "start": 240.334208,
+    "end": 240.689208,
+    "frame": 7210,
+    "confidence": 0.992
+  },
+  {
+    "phrase": 22,
+    "word": "с",
+    "start": 240.694208,
+    "end": 240.789208,
+    "frame": 7221,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 22,
+    "word": "эталоном,",
+    "start": 240.794208,
+    "end": 241.454208,
+    "frame": 7224,
+    "confidence": 0.998
+  },
+  {
+    "phrase": 22,
+    "word": "астрономы",
+    "start": 241.754208,
+    "end": 242.399208,
+    "frame": 7253,
+    "confidence": 0.675
+  },
+  {
+    "phrase": 22,
+    "word": "измеряют",
+    "start": 242.399208,
+    "end": 242.994208,
+    "frame": 7272,
+    "confidence": 0.994
+  },
+  {
+    "phrase": 22,
+    "word": "лучевую",
+    "start": 243.014208,
+    "end": 243.509208,
+    "frame": 7290,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 22,
+    "word": "скорость.",
+    "start": 243.514208,
+    "end": 244.014208,
+    "frame": 7305,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 22,
+    "word": "Представьте",
+    "start": 244.374208,
+    "end": 245.009208,
+    "frame": 7331,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 22,
+    "word": "машину,",
+    "start": 245.014208,
+    "end": 245.469208,
+    "frame": 7350,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 22,
+    "word": "которая",
+    "start": 245.474208,
+    "end": 245.914208,
+    "frame": 7364,
+    "confidence": 0.715
+  },
+  {
+    "phrase": 22,
+    "word": "едет",
+    "start": 245.934208,
+    "end": 246.229208,
+    "frame": 7378,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 22,
+    "word": "прямо",
+    "start": 246.234208,
+    "end": 246.549208,
+    "frame": 7387,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 22,
+    "word": "на",
+    "start": 246.554208,
+    "end": 246.689208,
+    "frame": 7397,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 22,
+    "word": "вас:",
+    "start": 246.694208,
+    "end": 246.974208,
+    "frame": 7401,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 22,
+    "word": "её",
+    "start": 247.414208,
+    "end": 247.614208,
+    "frame": 7422,
+    "confidence": 0.499
+  },
+  {
+    "phrase": 22,
+    "word": "положение",
+    "start": 247.634208,
+    "end": 248.234208,
+    "frame": 7429,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 22,
+    "word": "на",
+    "start": 248.254208,
+    "end": 248.394208,
+    "frame": 7448,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 22,
+    "word": "фоне",
+    "start": 248.434208,
+    "end": 248.734208,
+    "frame": 7453,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 22,
+    "word": "дороги",
+    "start": 248.754208,
+    "end": 249.234208,
+    "frame": 7463,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 22,
+    "word": "почти",
+    "start": 249.274208,
+    "end": 249.649208,
+    "frame": 7478,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 22,
+    "word": "не",
+    "start": 249.654208,
+    "end": 249.779208,
+    "frame": 7490,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 22,
+    "word": "меняется.",
+    "start": 249.779208,
+    "end": 250.374208,
+    "frame": 7493,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 23,
+    "word": "У",
+    "start": 251.077646,
+    "end": 251.162646,
+    "frame": 7532,
+    "confidence": 0.992
+  },
+  {
+    "phrase": 23,
+    "word": "звезды",
+    "start": 251.162646,
+    "end": 251.597646,
+    "frame": 7535,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 23,
+    "word": "такой",
+    "start": 251.617646,
+    "end": 252.032646,
+    "frame": 7549,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 23,
+    "word": "ход",
+    "start": 252.037646,
+    "end": 252.252646,
+    "frame": 7561,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 23,
+    "word": "тоже",
+    "start": 252.257646,
+    "end": 252.537646,
+    "frame": 7568,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 23,
+    "word": "легко",
+    "start": 252.597646,
+    "end": 252.917646,
+    "frame": 7578,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 23,
+    "word": "пропустить,",
+    "start": 252.977646,
+    "end": 253.697646,
+    "frame": 7589,
+    "confidence": 0.9
+  },
+  {
+    "phrase": 23,
+    "word": "если",
+    "start": 253.977646,
+    "end": 254.257646,
+    "frame": 7619,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 23,
+    "word": "следить",
+    "start": 254.317646,
+    "end": 254.817646,
+    "frame": 7630,
+    "confidence": 0.999
+  },
+  {
+    "phrase": 23,
+    "word": "только",
+    "start": 254.957646,
+    "end": 255.317646,
+    "frame": 7649,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 23,
+    "word": "за",
+    "start": 255.337646,
+    "end": 255.492646,
+    "frame": 7660,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 23,
+    "word": "её",
+    "start": 255.497646,
+    "end": 255.677646,
+    "frame": 7665,
+    "confidence": 0.5
+  },
+  {
+    "phrase": 23,
+    "word": "местом",
+    "start": 255.697646,
+    "end": 256.082646,
+    "frame": 7671,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 23,
+    "word": "на",
+    "start": 256.082646,
+    "end": 256.212646,
+    "frame": 7682,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 23,
+    "word": "небе.",
+    "start": 256.217646,
+    "end": 256.557646,
+    "frame": 7687,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 23,
+    "word": "Спектр",
+    "start": 256.897646,
+    "end": 257.312646,
+    "frame": 7707,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 23,
+    "word": "позволяет",
+    "start": 257.317646,
+    "end": 257.832646,
+    "frame": 7720,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 23,
+    "word": "заметить",
+    "start": 257.837646,
+    "end": 258.332646,
+    "frame": 7735,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 23,
+    "word": "именно",
+    "start": 258.337646,
+    "end": 258.697646,
+    "frame": 7750,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 23,
+    "word": "эту",
+    "start": 259.037646,
+    "end": 259.217646,
+    "frame": 7771,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 23,
+    "word": "часть",
+    "start": 259.237646,
+    "end": 259.542646,
+    "frame": 7777,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 23,
+    "word": "пути.",
+    "start": 259.542646,
+    "end": 259.857646,
+    "frame": 7786,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 24,
+    "word": "Кроме",
+    "start": 260.536083,
+    "end": 260.876083,
+    "frame": 7816,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 24,
+    "word": "того,",
+    "start": 260.896083,
+    "end": 261.196083,
+    "frame": 7827,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 24,
+    "word": "два",
+    "start": 261.476083,
+    "end": 261.696083,
+    "frame": 7844,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 24,
+    "word": "прибора",
+    "start": 261.736083,
+    "end": 262.171083,
+    "frame": 7852,
+    "confidence": 0.744
+  },
+  {
+    "phrase": 24,
+    "word": "разделяли",
+    "start": 262.171083,
+    "end": 262.756083,
+    "frame": 7865,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 24,
+    "word": "свет",
+    "start": 262.836083,
+    "end": 263.196083,
+    "frame": 7885,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 24,
+    "word": "по",
+    "start": 263.216083,
+    "end": 263.336083,
+    "frame": 7896,
+    "confidence": 0.999
+  },
+  {
+    "phrase": 24,
+    "word": "цветам.",
+    "start": 263.416083,
+    "end": 263.936083,
+    "frame": 7902,
+    "confidence": 0.981
+  },
+  {
+    "phrase": 24,
+    "word": "Относительная",
+    "start": 264.236083,
+    "end": 265.036083,
+    "frame": 7927,
+    "confidence": 0.992
+  },
+  {
+    "phrase": 24,
+    "word": "яркость",
+    "start": 265.056083,
+    "end": 265.451083,
+    "frame": 7952,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 24,
+    "word": "в",
+    "start": 265.451083,
+    "end": 265.551083,
+    "frame": 7964,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 24,
+    "word": "синей",
+    "start": 265.556083,
+    "end": 265.916083,
+    "frame": 7967,
+    "confidence": 0.556
+  },
+  {
+    "phrase": 24,
+    "word": "и",
+    "start": 266.156083,
+    "end": 266.251083,
+    "frame": 7985,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 24,
+    "word": "красной",
+    "start": 266.256083,
+    "end": 266.701083,
+    "frame": 7988,
+    "confidence": 0.998
+  },
+  {
+    "phrase": 24,
+    "word": "областях",
+    "start": 266.701083,
+    "end": 267.231083,
+    "frame": 8001,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 24,
+    "word": "помогает",
+    "start": 267.236083,
+    "end": 267.811083,
+    "frame": 8017,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 24,
+    "word": "оценить",
+    "start": 267.816083,
+    "end": 268.291083,
+    "frame": 8034,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 24,
+    "word": "температуру.",
+    "start": 268.291083,
+    "end": 268.996083,
+    "frame": 8049,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 24,
+    "word": "Но",
+    "start": 269.436083,
+    "end": 269.541083,
+    "frame": 8083,
+    "confidence": 0.501
+  },
+  {
+    "phrase": 24,
+    "word": "картину",
+    "start": 269.541083,
+    "end": 270.076083,
+    "frame": 8086,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 24,
+    "word": "может",
+    "start": 270.436083,
+    "end": 270.741083,
+    "frame": 8113,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 24,
+    "word": "изменить",
+    "start": 270.741083,
+    "end": 271.191083,
+    "frame": 8122,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 24,
+    "word": "межзвёздная",
+    "start": 271.191083,
+    "end": 271.876083,
+    "frame": 8136,
+    "confidence": 0.642
+  },
+  {
+    "phrase": 24,
+    "word": "пыль.",
+    "start": 271.896083,
+    "end": 272.196083,
+    "frame": 8157,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 25,
+    "word": "Пыль",
+    "start": 272.772042,
+    "end": 273.004542,
+    "frame": 8183,
+    "confidence": 0.99
+  },
+  {
+    "phrase": 25,
+    "word": "сильнее",
+    "start": 273.009542,
+    "end": 273.549542,
+    "frame": 8190,
+    "confidence": 0.975
+  },
+  {
+    "phrase": 25,
+    "word": "ослабляет",
+    "start": 273.589542,
+    "end": 274.269542,
+    "frame": 8208,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 25,
+    "word": "короткие",
+    "start": 274.289542,
+    "end": 274.869542,
+    "frame": 8229,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 25,
+    "word": "волны.",
+    "start": 274.889542,
+    "end": 275.289542,
+    "frame": 8247,
+    "confidence": 0.999
+  },
+  {
+    "phrase": 25,
+    "word": "За",
+    "start": 275.589542,
+    "end": 275.704542,
+    "frame": 8268,
+    "confidence": 0.999
+  },
+  {
+    "phrase": 25,
+    "word": "красноватым",
+    "start": 275.704542,
+    "end": 276.429542,
+    "frame": 8271,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 25,
+    "word": "цветом",
+    "start": 276.449542,
+    "end": 276.909542,
+    "frame": 8293,
+    "confidence": 0.834
+  },
+  {
+    "phrase": 25,
+    "word": "может",
+    "start": 276.929542,
+    "end": 277.289542,
+    "frame": 8308,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 25,
+    "word": "скрываться",
+    "start": 277.309542,
+    "end": 277.869542,
+    "frame": 8319,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 25,
+    "word": "горячая",
+    "start": 277.909542,
+    "end": 278.414542,
+    "frame": 8337,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 25,
+    "word": "звезда.",
+    "start": 278.414542,
+    "end": 278.849542,
+    "frame": 8352,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 25,
+    "word": "Поэтому",
+    "start": 279.289542,
+    "end": 279.809542,
+    "frame": 8379,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 25,
+    "word": "астрономы",
+    "start": 279.869542,
+    "end": 280.529542,
+    "frame": 8396,
+    "confidence": 0.79
+  },
+  {
+    "phrase": 25,
+    "word": "сверяют",
+    "start": 280.589542,
+    "end": 281.049542,
+    "frame": 8418,
+    "confidence": 0.843
+  },
+  {
+    "phrase": 25,
+    "word": "несколько",
+    "start": 281.069542,
+    "end": 281.509542,
+    "frame": 8432,
+    "confidence": 0.998
+  },
+  {
+    "phrase": 25,
+    "word": "признаков,",
+    "start": 281.529542,
+    "end": 282.169542,
+    "frame": 8446,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 25,
+    "word": "прежде",
+    "start": 282.389542,
+    "end": 282.804542,
+    "frame": 8472,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 25,
+    "word": "чем",
+    "start": 282.809542,
+    "end": 283.024542,
+    "frame": 8484,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 25,
+    "word": "оценить",
+    "start": 283.029542,
+    "end": 283.544542,
+    "frame": 8491,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 25,
+    "word": "её",
+    "start": 283.549542,
+    "end": 283.729542,
+    "frame": 8506,
+    "confidence": 0.5
+  },
+  {
+    "phrase": 25,
+    "word": "температуру.",
+    "start": 283.749542,
+    "end": 284.469542,
+    "frame": 8512,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 26,
+    "word": "Теперь",
+    "start": 286.029146,
+    "end": 286.421646,
+    "frame": 8581,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 26,
+    "word": "вернёмся",
+    "start": 286.421646,
+    "end": 286.961646,
+    "frame": 8593,
+    "confidence": 0.875
+  },
+  {
+    "phrase": 26,
+    "word": "к",
+    "start": 286.966646,
+    "end": 287.051646,
+    "frame": 8609,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 26,
+    "word": "двум",
+    "start": 287.051646,
+    "end": 287.366646,
+    "frame": 8612,
+    "confidence": 0.999
+  },
+  {
+    "phrase": 26,
+    "word": "миллиардам",
+    "start": 287.386646,
+    "end": 288.011646,
+    "frame": 8622,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 26,
+    "word": "восьмистам",
+    "start": 288.011646,
+    "end": 288.641646,
+    "frame": 8640,
+    "confidence": 0.932
+  },
+  {
+    "phrase": 26,
+    "word": "миллионам.",
+    "start": 288.646646,
+    "end": 289.246646,
+    "frame": 8659,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 26,
+    "word": "Это",
+    "start": 289.586646,
+    "end": 289.806646,
+    "frame": 8688,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 26,
+    "word": "число",
+    "start": 289.826646,
+    "end": 290.186646,
+    "frame": 8695,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 26,
+    "word": "источников",
+    "start": 290.226646,
+    "end": 290.901646,
+    "frame": 8707,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 26,
+    "word": "света,",
+    "start": 290.906646,
+    "end": 291.306646,
+    "frame": 8727,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 26,
+    "word": "прошедших",
+    "start": 291.526646,
+    "end": 292.161646,
+    "frame": 8746,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 26,
+    "word": "обработку.",
+    "start": 292.161646,
+    "end": 292.786646,
+    "frame": 8765,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 26,
+    "word": "Среди",
+    "start": 293.226646,
+    "end": 293.601646,
+    "frame": 8797,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 26,
+    "word": "них",
+    "start": 293.606646,
+    "end": 293.866646,
+    "frame": 8808,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 26,
+    "word": "есть",
+    "start": 293.906646,
+    "end": 294.206646,
+    "frame": 8817,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 26,
+    "word": "звёзды",
+    "start": 294.246646,
+    "end": 294.681646,
+    "frame": 8827,
+    "confidence": 0.833
+  },
+  {
+    "phrase": 26,
+    "word": "нашей",
+    "start": 294.686646,
+    "end": 295.061646,
+    "frame": 8841,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 26,
+    "word": "Галактики,",
+    "start": 295.066646,
+    "end": 295.746646,
+    "frame": 8852,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 26,
+    "word": "далёкие",
+    "start": 296.046646,
+    "end": 296.506646,
+    "frame": 8881,
+    "confidence": 0.855
+  },
+  {
+    "phrase": 26,
+    "word": "галактики",
+    "start": 296.546646,
+    "end": 297.166646,
+    "frame": 8896,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 26,
+    "word": "и",
+    "start": 297.206646,
+    "end": 297.301646,
+    "frame": 8916,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 26,
+    "word": "квазары.",
+    "start": 297.306646,
+    "end": 297.826646,
+    "frame": 8919,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 27,
+    "word": "Слово",
+    "start": 298.507375,
+    "end": 298.907375,
+    "frame": 8955,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 27,
+    "word": "«источник»",
+    "start": 298.947375,
+    "end": 299.502375,
+    "frame": 8968,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 27,
+    "word": "здесь",
+    "start": 299.502375,
+    "end": 299.782375,
+    "frame": 8985,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 27,
+    "word": "выбрано",
+    "start": 299.787375,
+    "end": 300.202375,
+    "frame": 8994,
+    "confidence": 0.999
+  },
+  {
+    "phrase": 27,
+    "word": "точно.",
+    "start": 300.207375,
+    "end": 300.647375,
+    "frame": 9006,
+    "confidence": 0.987
+  },
+  {
+    "phrase": 27,
+    "word": "Одна",
+    "start": 301.027375,
+    "end": 301.307375,
+    "frame": 9031,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 27,
+    "word": "точка",
+    "start": 301.327375,
+    "end": 301.692375,
+    "frame": 9040,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 27,
+    "word": "может",
+    "start": 301.692375,
+    "end": 301.987375,
+    "frame": 9051,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 27,
+    "word": "оказаться",
+    "start": 302.167375,
+    "end": 302.727375,
+    "frame": 9065,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 27,
+    "word": "далёкой",
+    "start": 302.767375,
+    "end": 303.212375,
+    "frame": 9083,
+    "confidence": 0.857
+  },
+  {
+    "phrase": 27,
+    "word": "галактикой.",
+    "start": 303.212375,
+    "end": 303.907375,
+    "frame": 9096,
+    "confidence": 0.987
+  },
+  {
+    "phrase": 27,
+    "word": "Другая",
+    "start": 304.307375,
+    "end": 304.747375,
+    "frame": 9129,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 27,
+    "word": "кажется",
+    "start": 304.767375,
+    "end": 305.262375,
+    "frame": 9143,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 27,
+    "word": "одиночной",
+    "start": 305.267375,
+    "end": 305.832375,
+    "frame": 9158,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 27,
+    "word": "звездой,",
+    "start": 305.832375,
+    "end": 306.387375,
+    "frame": 9175,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 27,
+    "word": "пока",
+    "start": 306.607375,
+    "end": 306.887375,
+    "frame": 9198,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 27,
+    "word": "новые",
+    "start": 306.927375,
+    "end": 307.272375,
+    "frame": 9208,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 27,
+    "word": "измерения",
+    "start": 307.272375,
+    "end": 307.887375,
+    "frame": 9218,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 27,
+    "word": "не",
+    "start": 308.147375,
+    "end": 308.287375,
+    "frame": 9244,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 27,
+    "word": "выдадут",
+    "start": 308.307375,
+    "end": 308.762375,
+    "frame": 9249,
+    "confidence": 0.876
+  },
+  {
+    "phrase": 27,
+    "word": "рядом",
+    "start": 308.767375,
+    "end": 309.092375,
+    "frame": 9263,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 27,
+    "word": "с",
+    "start": 309.092375,
+    "end": 309.172375,
+    "frame": 9273,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 27,
+    "word": "ней",
+    "start": 309.172375,
+    "end": 309.367375,
+    "frame": 9275,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 27,
+    "word": "спутника.",
+    "start": 309.387375,
+    "end": 309.927375,
+    "frame": 9282,
+    "confidence": 0.999
+  },
+  {
+    "phrase": 28,
+    "word": "В",
+    "start": 310.615813,
+    "end": 310.690812,
+    "frame": 9318,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 28,
+    "word": "основной",
+    "start": 310.690812,
+    "end": 311.230813,
+    "frame": 9321,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 28,
+    "word": "таблице —",
+    "start": 311.235813,
+    "end": 311.795813,
+    "frame": 9337,
+    "confidence": 0.857
+  },
+  {
+    "phrase": 28,
+    "word": "около",
+    "start": 312.315812,
+    "end": 312.735813,
+    "frame": 9369,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 28,
+    "word": "двух",
+    "start": 312.755812,
+    "end": 313.130812,
+    "frame": 9383,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 28,
+    "word": "миллиардов",
+    "start": 313.135812,
+    "end": 313.795813,
+    "frame": 9394,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 28,
+    "word": "источников",
+    "start": 313.835812,
+    "end": 314.555813,
+    "frame": 9415,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 28,
+    "word": "с",
+    "start": 314.655813,
+    "end": 314.740813,
+    "frame": 9440,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 28,
+    "word": "хорошо",
+    "start": 314.740813,
+    "end": 315.155813,
+    "frame": 9442,
+    "confidence": 0.981
+  },
+  {
+    "phrase": 28,
+    "word": "измеренным",
+    "start": 315.215813,
+    "end": 315.730813,
+    "frame": 9456,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 28,
+    "word": "положением",
+    "start": 315.730813,
+    "end": 316.375812,
+    "frame": 9472,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 28,
+    "word": "и",
+    "start": 316.555813,
+    "end": 316.655813,
+    "frame": 9497,
+    "confidence": 0.985
+  },
+  {
+    "phrase": 28,
+    "word": "яркостью.",
+    "start": 316.675813,
+    "end": 317.255812,
+    "frame": 9500,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 28,
+    "word": "Надёжную",
+    "start": 317.675813,
+    "end": 318.230813,
+    "frame": 9530,
+    "confidence": 0.875
+  },
+  {
+    "phrase": 28,
+    "word": "лучевую",
+    "start": 318.230813,
+    "end": 318.775812,
+    "frame": 9547,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 28,
+    "word": "скорость",
+    "start": 318.815812,
+    "end": 319.315812,
+    "frame": 9564,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 28,
+    "word": "получили",
+    "start": 319.495812,
+    "end": 320.075812,
+    "frame": 9585,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 28,
+    "word": "для",
+    "start": 320.095813,
+    "end": 320.270812,
+    "frame": 9603,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 28,
+    "word": "восьмидесяти",
+    "start": 320.275812,
+    "end": 320.995812,
+    "frame": 9608,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 28,
+    "word": "пяти",
+    "start": 321.035813,
+    "end": 321.335812,
+    "frame": 9631,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 28,
+    "word": "миллионов",
+    "start": 321.375812,
+    "end": 321.975813,
+    "frame": 9641,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 28,
+    "word": "из",
+    "start": 321.995812,
+    "end": 322.150812,
+    "frame": 9660,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 28,
+    "word": "них.",
+    "start": 322.155813,
+    "end": 322.368313,
+    "frame": 9665,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 29,
+    "word": "Это",
+    "start": 322.94925,
+    "end": 323.16925,
+    "frame": 9688,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 29,
+    "word": "важно,",
+    "start": 323.20925,
+    "end": 323.64925,
+    "frame": 9696,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 29,
+    "word": "если",
+    "start": 323.84925,
+    "end": 324.14425,
+    "frame": 9715,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 29,
+    "word": "хочется",
+    "start": 324.14925,
+    "end": 324.60425,
+    "frame": 9724,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 29,
+    "word": "нарисовать",
+    "start": 324.60925,
+    "end": 325.09425,
+    "frame": 9738,
+    "confidence": 0.899
+  },
+  {
+    "phrase": 29,
+    "word": "карту",
+    "start": 325.09425,
+    "end": 325.43425,
+    "frame": 9753,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 29,
+    "word": "в",
+    "start": 325.43425,
+    "end": 325.52425,
+    "frame": 9763,
+    "confidence": 0.999
+  },
+  {
+    "phrase": 29,
+    "word": "движении.",
+    "start": 325.52425,
+    "end": 326.10925,
+    "frame": 9766,
+    "confidence": 0.937
+  },
+  {
+    "phrase": 29,
+    "word": "Направление",
+    "start": 326.48925,
+    "end": 327.18925,
+    "frame": 9795,
+    "confidence": 0.927
+  },
+  {
+    "phrase": 29,
+    "word": "на",
+    "start": 327.20925,
+    "end": 327.32925,
+    "frame": 9816,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 29,
+    "word": "объект,",
+    "start": 327.34925,
+    "end": 327.80925,
+    "frame": 9820,
+    "confidence": 0.764
+  },
+  {
+    "phrase": 29,
+    "word": "его",
+    "start": 328.04925,
+    "end": 328.22425,
+    "frame": 9841,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 29,
+    "word": "расстояние",
+    "start": 328.22925,
+    "end": 328.86925,
+    "frame": 9847,
+    "confidence": 0.968
+  },
+  {
+    "phrase": 29,
+    "word": "и",
+    "start": 329.06925,
+    "end": 329.16425,
+    "frame": 9872,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 29,
+    "word": "полный",
+    "start": 329.16925,
+    "end": 329.53425,
+    "frame": 9875,
+    "confidence": 0.999
+  },
+  {
+    "phrase": 29,
+    "word": "вектор",
+    "start": 329.53425,
+    "end": 329.92925,
+    "frame": 9886,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 29,
+    "word": "скорости",
+    "start": 329.96925,
+    "end": 330.46925,
+    "frame": 9899,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 29,
+    "word": "требуют",
+    "start": 330.62925,
+    "end": 331.14925,
+    "frame": 9919,
+    "confidence": 0.9
+  },
+  {
+    "phrase": 29,
+    "word": "разных",
+    "start": 331.16925,
+    "end": 331.56425,
+    "frame": 9935,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 29,
+    "word": "измерений.",
+    "start": 331.56425,
+    "end": 332.12925,
+    "frame": 9947,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 29,
+    "word": "Полнота",
+    "start": 332.48925,
+    "end": 332.94925,
+    "frame": 9975,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 29,
+    "word": "данных",
+    "start": 333.04925,
+    "end": 333.41425,
+    "frame": 9991,
+    "confidence": 0.902
+  },
+  {
+    "phrase": 29,
+    "word": "тоже",
+    "start": 333.41425,
+    "end": 333.72925,
+    "frame": 10002,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 29,
+    "word": "разная.",
+    "start": 333.74925,
+    "end": 334.22925,
+    "frame": 10012,
+    "confidence": 0.667
+  },
+  {
+    "phrase": 30,
+    "word": "Теперь",
+    "start": 334.840188,
+    "end": 335.222688,
+    "frame": 10045,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 30,
+    "word": "доступны",
+    "start": 335.222688,
+    "end": 335.817687,
+    "frame": 10057,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 30,
+    "word": "и",
+    "start": 336.057687,
+    "end": 336.152688,
+    "frame": 10082,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 30,
+    "word": "отдельные",
+    "start": 336.157688,
+    "end": 336.742687,
+    "frame": 10085,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 30,
+    "word": "наблюдения",
+    "start": 336.742687,
+    "end": 337.377687,
+    "frame": 10102,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 30,
+    "word": "по",
+    "start": 337.417687,
+    "end": 337.557687,
+    "frame": 10123,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 30,
+    "word": "датам.",
+    "start": 337.617687,
+    "end": 337.937687,
+    "frame": 10129,
+    "confidence": 0.401
+  },
+  {
+    "phrase": 30,
+    "word": "Исследователь",
+    "start": 338.337688,
+    "end": 339.112687,
+    "frame": 10150,
+    "confidence": 0.998
+  },
+  {
+    "phrase": 30,
+    "word": "может",
+    "start": 339.117687,
+    "end": 339.457688,
+    "frame": 10174,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 30,
+    "word": "вернуться",
+    "start": 339.477688,
+    "end": 340.002687,
+    "frame": 10184,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 30,
+    "word": "к",
+    "start": 340.002687,
+    "end": 340.082688,
+    "frame": 10200,
+    "confidence": 0.668
+  },
+  {
+    "phrase": 30,
+    "word": "конкретной",
+    "start": 340.082688,
+    "end": 340.702688,
+    "frame": 10202,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 30,
+    "word": "дате,",
+    "start": 340.702688,
+    "end": 341.017688,
+    "frame": 10221,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 30,
+    "word": "сравнить",
+    "start": 341.297687,
+    "end": 341.737687,
+    "frame": 10239,
+    "confidence": 0.995
+  },
+  {
+    "phrase": 30,
+    "word": "её",
+    "start": 341.757687,
+    "end": 341.937687,
+    "frame": 10253,
+    "confidence": 0.5
+  },
+  {
+    "phrase": 30,
+    "word": "с",
+    "start": 341.977688,
+    "end": 342.052687,
+    "frame": 10259,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 30,
+    "word": "другими",
+    "start": 342.052687,
+    "end": 342.537688,
+    "frame": 10262,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 30,
+    "word": "и",
+    "start": 342.557687,
+    "end": 342.652688,
+    "frame": 10277,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 30,
+    "word": "проверить,",
+    "start": 342.657688,
+    "end": 343.237687,
+    "frame": 10280,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 30,
+    "word": "откуда",
+    "start": 343.517688,
+    "end": 343.977688,
+    "frame": 10306,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 30,
+    "word": "взялось",
+    "start": 344.017688,
+    "end": 344.472688,
+    "frame": 10321,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 30,
+    "word": "среднее",
+    "start": 344.477688,
+    "end": 344.942687,
+    "frame": 10334,
+    "confidence": 0.979
+  },
+  {
+    "phrase": 30,
+    "word": "значение.",
+    "start": 344.942687,
+    "end": 345.497687,
+    "frame": 10348,
+    "confidence": 0.932
+  },
+  {
+    "phrase": 31,
+    "word": "Попробуем",
+    "start": 347.102312,
+    "end": 347.734812,
+    "frame": 10413,
+    "confidence": 0.997
+  },
+  {
+    "phrase": 31,
+    "word": "прочитать",
+    "start": 347.739813,
+    "end": 348.334812,
+    "frame": 10432,
+    "confidence": 0.902
+  },
+  {
+    "phrase": 31,
+    "word": "такую",
+    "start": 348.339812,
+    "end": 348.779812,
+    "frame": 10450,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 31,
+    "word": "историю.",
+    "start": 348.819813,
+    "end": 349.339812,
+    "frame": 10465,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 31,
+    "word": "Звезда",
+    "start": 349.719812,
+    "end": 350.094812,
+    "frame": 10492,
+    "confidence": 0.725
+  },
+  {
+    "phrase": 31,
+    "word": "идёт",
+    "start": 350.099812,
+    "end": 350.374813,
+    "frame": 10503,
+    "confidence": 0.75
+  },
+  {
+    "phrase": 31,
+    "word": "по",
+    "start": 350.379813,
+    "end": 350.514813,
+    "frame": 10511,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 31,
+    "word": "небу,",
+    "start": 350.519813,
+    "end": 350.819813,
+    "frame": 10516,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 31,
+    "word": "а",
+    "start": 351.099812,
+    "end": 351.194813,
+    "frame": 10533,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 31,
+    "word": "после",
+    "start": 351.199813,
+    "end": 351.519813,
+    "frame": 10536,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 31,
+    "word": "поправки",
+    "start": 351.539812,
+    "end": 352.119813,
+    "frame": 10546,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 31,
+    "word": "на",
+    "start": 352.139813,
+    "end": 352.254813,
+    "frame": 10564,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 31,
+    "word": "параллакс",
+    "start": 352.259813,
+    "end": 352.879813,
+    "frame": 10568,
+    "confidence": 0.887
+  },
+  {
+    "phrase": 31,
+    "word": "и",
+    "start": 353.199813,
+    "end": 353.299812,
+    "frame": 10596,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 31,
+    "word": "собственное",
+    "start": 353.319813,
+    "end": 353.904812,
+    "frame": 10600,
+    "confidence": 0.909
+  },
+  {
+    "phrase": 31,
+    "word": "движение",
+    "start": 353.904812,
+    "end": 354.439813,
+    "frame": 10617,
+    "confidence": 0.875
+  },
+  {
+    "phrase": 31,
+    "word": "в",
+    "start": 354.459812,
+    "end": 354.554813,
+    "frame": 10634,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 31,
+    "word": "её",
+    "start": 354.559813,
+    "end": 354.759813,
+    "frame": 10637,
+    "confidence": 0.5
+  },
+  {
+    "phrase": 31,
+    "word": "пути",
+    "start": 354.799812,
+    "end": 355.119813,
+    "frame": 10644,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 31,
+    "word": "всё",
+    "start": 355.139813,
+    "end": 355.339812,
+    "frame": 10654,
+    "confidence": 0.667
+  },
+  {
+    "phrase": 31,
+    "word": "равно",
+    "start": 355.359812,
+    "end": 355.679813,
+    "frame": 10661,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 31,
+    "word": "остаётся",
+    "start": 355.719812,
+    "end": 356.279812,
+    "frame": 10672,
+    "confidence": 0.875
+  },
+  {
+    "phrase": 31,
+    "word": "изгиб.",
+    "start": 356.299812,
+    "end": 356.719812,
+    "frame": 10689,
+    "confidence": 0.998
+  },
+  {
+    "phrase": 32,
+    "word": "Иногда",
+    "start": 357.38325,
+    "end": 357.78325,
+    "frame": 10721,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 32,
+    "word": "объяснение",
+    "start": 357.80325,
+    "end": 358.45825,
+    "frame": 10734,
+    "confidence": 0.947
+  },
+  {
+    "phrase": 32,
+    "word": "простое:",
+    "start": 358.46325,
+    "end": 359.08325,
+    "frame": 10754,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 32,
+    "word": "рядом",
+    "start": 359.54325,
+    "end": 359.94325,
+    "frame": 10786,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 32,
+    "word": "есть",
+    "start": 360.00325,
+    "end": 360.26825,
+    "frame": 10800,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 32,
+    "word": "другая",
+    "start": 360.26825,
+    "end": 360.69825,
+    "frame": 10808,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 32,
+    "word": "звезда,",
+    "start": 360.70325,
+    "end": 361.12325,
+    "frame": 10821,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 32,
+    "word": "и",
+    "start": 361.48325,
+    "end": 361.58325,
+    "frame": 10844,
+    "confidence": 0.766
+  },
+  {
+    "phrase": 32,
+    "word": "обе",
+    "start": 361.60325,
+    "end": 361.88325,
+    "frame": 10848,
+    "confidence": 0.68
+  },
+  {
+    "phrase": 32,
+    "word": "обращаются",
+    "start": 361.94325,
+    "end": 362.60825,
+    "frame": 10858,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 32,
+    "word": "вокруг",
+    "start": 362.60825,
+    "end": 363.01825,
+    "frame": 10878,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 32,
+    "word": "общего",
+    "start": 363.02325,
+    "end": 363.46325,
+    "frame": 10891,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 32,
+    "word": "центра",
+    "start": 363.48325,
+    "end": 363.88325,
+    "frame": 10904,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 32,
+    "word": "масс.",
+    "start": 363.92325,
+    "end": 364.26325,
+    "frame": 10918,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 32,
+    "word": "Но",
+    "start": 364.70325,
+    "end": 364.81825,
+    "frame": 10941,
+    "confidence": 0.511
+  },
+  {
+    "phrase": 32,
+    "word": "что",
+    "start": 364.82325,
+    "end": 365.02325,
+    "frame": 10945,
+    "confidence": 0.994
+  },
+  {
+    "phrase": 32,
+    "word": "делать,",
+    "start": 365.06325,
+    "end": 365.48325,
+    "frame": 10952,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 32,
+    "word": "если",
+    "start": 365.78325,
+    "end": 366.08825,
+    "frame": 10973,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 32,
+    "word": "второго",
+    "start": 366.08825,
+    "end": 366.57825,
+    "frame": 10983,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 32,
+    "word": "источника",
+    "start": 366.58325,
+    "end": 367.22325,
+    "frame": 10997,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 32,
+    "word": "света",
+    "start": 367.24325,
+    "end": 367.60825,
+    "frame": 11017,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 32,
+    "word": "нигде",
+    "start": 367.60825,
+    "end": 367.90325,
+    "frame": 11028,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 32,
+    "word": "не",
+    "start": 367.92325,
+    "end": 368.03825,
+    "frame": 11038,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 32,
+    "word": "видно?",
+    "start": 368.04325,
+    "end": 368.42325,
+    "frame": 11041,
+    "confidence": 0.998
+  },
+  {
+    "phrase": 33,
+    "word": "По",
+    "start": 369.029187,
+    "end": 369.121688,
+    "frame": 11071,
+    "confidence": 0.553
+  },
+  {
+    "phrase": 33,
+    "word": "размеру",
+    "start": 369.121688,
+    "end": 369.646687,
+    "frame": 11074,
+    "confidence": 0.999
+  },
+  {
+    "phrase": 33,
+    "word": "орбиты,",
+    "start": 369.666688,
+    "end": 370.146687,
+    "frame": 11090,
+    "confidence": 0.992
+  },
+  {
+    "phrase": 33,
+    "word": "её",
+    "start": 370.466687,
+    "end": 370.666688,
+    "frame": 11114,
+    "confidence": 0.606
+  },
+  {
+    "phrase": 33,
+    "word": "периоду",
+    "start": 370.686688,
+    "end": 371.146687,
+    "frame": 11121,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 33,
+    "word": "и",
+    "start": 371.306688,
+    "end": 371.401687,
+    "frame": 11139,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 33,
+    "word": "массе",
+    "start": 371.406687,
+    "end": 371.786688,
+    "frame": 11142,
+    "confidence": 0.828
+  },
+  {
+    "phrase": 33,
+    "word": "видимой",
+    "start": 371.866688,
+    "end": 372.281687,
+    "frame": 11156,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 33,
+    "word": "звезды",
+    "start": 372.286688,
+    "end": 372.686688,
+    "frame": 11169,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 33,
+    "word": "можно",
+    "start": 372.846687,
+    "end": 373.211687,
+    "frame": 11185,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 33,
+    "word": "оценить",
+    "start": 373.211687,
+    "end": 373.701687,
+    "frame": 11196,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 33,
+    "word": "массу",
+    "start": 373.706687,
+    "end": 374.086687,
+    "frame": 11211,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 33,
+    "word": "компаньона.",
+    "start": 374.106688,
+    "end": 374.746688,
+    "frame": 11223,
+    "confidence": 0.797
+  },
+  {
+    "phrase": 33,
+    "word": "Астрономы",
+    "start": 375.226688,
+    "end": 375.841687,
+    "frame": 11257,
+    "confidence": 0.67
+  },
+  {
+    "phrase": 33,
+    "word": "сравнивают",
+    "start": 375.846687,
+    "end": 376.566688,
+    "frame": 11275,
+    "confidence": 0.999
+  },
+  {
+    "phrase": 33,
+    "word": "это",
+    "start": 376.626688,
+    "end": 376.866688,
+    "frame": 11299,
+    "confidence": 0.999
+  },
+  {
+    "phrase": 33,
+    "word": "значение",
+    "start": 376.926688,
+    "end": 377.466687,
+    "frame": 11308,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 33,
+    "word": "с",
+    "start": 377.486688,
+    "end": 377.571687,
+    "frame": 11325,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 33,
+    "word": "тем,",
+    "start": 377.571687,
+    "end": 377.806688,
+    "frame": 11327,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 33,
+    "word": "сколько",
+    "start": 378.066688,
+    "end": 378.446687,
+    "frame": 11342,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 33,
+    "word": "света",
+    "start": 378.486688,
+    "end": 378.846687,
+    "frame": 11355,
+    "confidence": 0.8
+  },
+  {
+    "phrase": 33,
+    "word": "мог",
+    "start": 378.906687,
+    "end": 379.121688,
+    "frame": 11367,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 33,
+    "word": "бы",
+    "start": 379.121688,
+    "end": 379.241688,
+    "frame": 11374,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 33,
+    "word": "дать",
+    "start": 379.246688,
+    "end": 379.521687,
+    "frame": 11377,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 33,
+    "word": "обычный",
+    "start": 379.526687,
+    "end": 380.021687,
+    "frame": 11386,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 33,
+    "word": "спутник.",
+    "start": 380.026687,
+    "end": 380.546688,
+    "frame": 11401,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 34,
+    "word": "Так",
+    "start": 381.127625,
+    "end": 381.340125,
+    "frame": 11434,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 34,
+    "word": "находят",
+    "start": 381.345125,
+    "end": 381.905125,
+    "frame": 11440,
+    "confidence": 0.909
+  },
+  {
+    "phrase": 34,
+    "word": "спящие",
+    "start": 381.925125,
+    "end": 382.525125,
+    "frame": 11458,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 34,
+    "word": "чёрные",
+    "start": 382.545125,
+    "end": 383.000125,
+    "frame": 11476,
+    "confidence": 0.833
+  },
+  {
+    "phrase": 34,
+    "word": "дыры.",
+    "start": 383.005125,
+    "end": 383.305125,
+    "frame": 11490,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 34,
+    "word": "Они",
+    "start": 383.625125,
+    "end": 383.840125,
+    "frame": 11509,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 34,
+    "word": "почти",
+    "start": 383.845125,
+    "end": 384.225125,
+    "frame": 11515,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 34,
+    "word": "не",
+    "start": 384.245125,
+    "end": 384.370125,
+    "frame": 11527,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 34,
+    "word": "выдают",
+    "start": 384.370125,
+    "end": 384.885125,
+    "frame": 11531,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 34,
+    "word": "себя",
+    "start": 385.085125,
+    "end": 385.345125,
+    "frame": 11553,
+    "confidence": 0.959
+  },
+  {
+    "phrase": 34,
+    "word": "излучением",
+    "start": 385.365125,
+    "end": 386.065125,
+    "frame": 11561,
+    "confidence": 0.9
+  },
+  {
+    "phrase": 34,
+    "word": "падающего",
+    "start": 386.085125,
+    "end": 386.680125,
+    "frame": 11583,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 34,
+    "word": "вещества.",
+    "start": 386.680125,
+    "end": 387.225125,
+    "frame": 11600,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 34,
+    "word": "След",
+    "start": 387.745125,
+    "end": 388.040125,
+    "frame": 11632,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 34,
+    "word": "оставляет",
+    "start": 388.045125,
+    "end": 388.610125,
+    "frame": 11641,
+    "confidence": 0.997
+  },
+  {
+    "phrase": 34,
+    "word": "их",
+    "start": 388.610125,
+    "end": 388.740125,
+    "frame": 11658,
+    "confidence": 0.999
+  },
+  {
+    "phrase": 34,
+    "word": "притяжение:",
+    "start": 388.740125,
+    "end": 389.425125,
+    "frame": 11662,
+    "confidence": 0.9
+  },
+  {
+    "phrase": 34,
+    "word": "оно",
+    "start": 389.765125,
+    "end": 389.985125,
+    "frame": 11693,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 34,
+    "word": "заставляет",
+    "start": 390.285125,
+    "end": 390.925125,
+    "frame": 11709,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 34,
+    "word": "видимую",
+    "start": 390.945125,
+    "end": 391.420125,
+    "frame": 11728,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 34,
+    "word": "звезду",
+    "start": 391.425125,
+    "end": 391.825125,
+    "frame": 11743,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 34,
+    "word": "менять",
+    "start": 391.865125,
+    "end": 392.230125,
+    "frame": 11756,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 34,
+    "word": "направление.",
+    "start": 392.230125,
+    "end": 392.905125,
+    "frame": 11767,
+    "confidence": 0.91
+  },
+  {
+    "phrase": 35,
+    "word": "В",
+    "start": 393.556396,
+    "end": 393.598896,
+    "frame": 11807,
+    "confidence": 0.688
+  },
+  {
+    "phrase": 35,
+    "word": "четвёртом",
+    "start": 393.598896,
+    "end": 394.238896,
+    "frame": 11808,
+    "confidence": 0.887
+  },
+  {
+    "phrase": 35,
+    "word": "выпуске",
+    "start": 394.238896,
+    "end": 394.673896,
+    "frame": 11827,
+    "confidence": 0.879
+  },
+  {
+    "phrase": 35,
+    "word": "команда",
+    "start": 394.693896,
+    "end": 395.213896,
+    "frame": 11841,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 35,
+    "word": "представила",
+    "start": 395.513896,
+    "end": 396.178896,
+    "frame": 11865,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 35,
+    "word": "двадцать",
+    "start": 396.178896,
+    "end": 396.628896,
+    "frame": 11885,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 35,
+    "word": "три",
+    "start": 396.633896,
+    "end": 396.833896,
+    "frame": 11899,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 35,
+    "word": "новые",
+    "start": 396.953896,
+    "end": 397.333896,
+    "frame": 11909,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 35,
+    "word": "спящие",
+    "start": 397.373896,
+    "end": 397.973896,
+    "frame": 11921,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 35,
+    "word": "чёрные",
+    "start": 398.013896,
+    "end": 398.438896,
+    "frame": 11940,
+    "confidence": 0.813
+  },
+  {
+    "phrase": 35,
+    "word": "дыры.",
+    "start": 398.438896,
+    "end": 398.713896,
+    "frame": 11953,
+    "confidence": 0.752
+  },
+  {
+    "phrase": 35,
+    "word": "Когда-то",
+    "start": 398.993896,
+    "end": 399.433896,
+    "frame": 11970,
+    "confidence": 0.986
+  },
+  {
+    "phrase": 35,
+    "word": "каждая",
+    "start": 399.473896,
+    "end": 399.878896,
+    "frame": 11984,
+    "confidence": 0.887
+  },
+  {
+    "phrase": 35,
+    "word": "такая",
+    "start": 399.878896,
+    "end": 400.233896,
+    "frame": 11996,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 35,
+    "word": "запись",
+    "start": 400.253896,
+    "end": 400.798896,
+    "frame": 12008,
+    "confidence": 0.797
+  },
+  {
+    "phrase": 35,
+    "word": "начиналась",
+    "start": 400.798896,
+    "end": 401.433896,
+    "frame": 12024,
+    "confidence": 0.833
+  },
+  {
+    "phrase": 35,
+    "word": "с",
+    "start": 401.453896,
+    "end": 401.528896,
+    "frame": 12044,
+    "confidence": 0.967
+  },
+  {
+    "phrase": 35,
+    "word": "точки",
+    "start": 401.528896,
+    "end": 401.933896,
+    "frame": 12046,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 35,
+    "word": "света",
+    "start": 401.993896,
+    "end": 402.328896,
+    "frame": 12060,
+    "confidence": 0.8
+  },
+  {
+    "phrase": 35,
+    "word": "на",
+    "start": 402.333896,
+    "end": 402.448896,
+    "frame": 12070,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 35,
+    "word": "датчике.",
+    "start": 402.453896,
+    "end": 402.933896,
+    "frame": 12074,
+    "confidence": 0.717
+  },
+  {
+    "phrase": 35,
+    "word": "Свет",
+    "start": 403.413896,
+    "end": 403.773896,
+    "frame": 12102,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 35,
+    "word": "пришёл",
+    "start": 403.793896,
+    "end": 404.213896,
+    "frame": 12114,
+    "confidence": 0.833
+  },
+  {
+    "phrase": 35,
+    "word": "от",
+    "start": 404.253896,
+    "end": 404.388896,
+    "frame": 12128,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 35,
+    "word": "соседней",
+    "start": 404.393896,
+    "end": 404.938896,
+    "frame": 12132,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 35,
+    "word": "звезды.",
+    "start": 404.938896,
+    "end": 405.333896,
+    "frame": 12148,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 36,
+    "word": "У",
+    "start": 406.965229,
+    "end": 407.065229,
+    "frame": 12209,
+    "confidence": 0.999
+  },
+  {
+    "phrase": 36,
+    "word": "переменной",
+    "start": 407.085229,
+    "end": 407.750229,
+    "frame": 12213,
+    "confidence": 0.999
+  },
+  {
+    "phrase": 36,
+    "word": "звезды",
+    "start": 407.750229,
+    "end": 408.205229,
+    "frame": 12233,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 36,
+    "word": "бывает",
+    "start": 408.285229,
+    "end": 408.710229,
+    "frame": 12249,
+    "confidence": 0.999
+  },
+  {
+    "phrase": 36,
+    "word": "своя",
+    "start": 408.710229,
+    "end": 408.985229,
+    "frame": 12261,
+    "confidence": 0.934
+  },
+  {
+    "phrase": 36,
+    "word": "подсказка.",
+    "start": 409.005229,
+    "end": 409.645229,
+    "frame": 12270,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 36,
+    "word": "Если",
+    "start": 410.145229,
+    "end": 410.485229,
+    "frame": 12304,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 36,
+    "word": "её",
+    "start": 410.525229,
+    "end": 410.685229,
+    "frame": 12316,
+    "confidence": 0.5
+  },
+  {
+    "phrase": 36,
+    "word": "яркость",
+    "start": 410.785229,
+    "end": 411.245229,
+    "frame": 12324,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 36,
+    "word": "регулярно",
+    "start": 411.285229,
+    "end": 411.905229,
+    "frame": 12339,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 36,
+    "word": "проваливается,",
+    "start": 411.925229,
+    "end": 412.665229,
+    "frame": 12358,
+    "confidence": 0.999
+  },
+  {
+    "phrase": 36,
+    "word": "возможно,",
+    "start": 412.905229,
+    "end": 413.425229,
+    "frame": 12387,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 36,
+    "word": "один",
+    "start": 413.665229,
+    "end": 413.890229,
+    "frame": 12410,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 36,
+    "word": "участник",
+    "start": 413.890229,
+    "end": 414.360229,
+    "frame": 12417,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 36,
+    "word": "двойной",
+    "start": 414.360229,
+    "end": 414.765229,
+    "frame": 12431,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 36,
+    "word": "системы",
+    "start": 414.785229,
+    "end": 415.285229,
+    "frame": 12444,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 36,
+    "word": "время",
+    "start": 415.325229,
+    "end": 415.665229,
+    "frame": 12460,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 36,
+    "word": "от",
+    "start": 415.885229,
+    "end": 416.020229,
+    "frame": 12477,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 36,
+    "word": "времени",
+    "start": 416.025229,
+    "end": 416.445229,
+    "frame": 12481,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 36,
+    "word": "заслоняет",
+    "start": 416.465229,
+    "end": 417.165229,
+    "frame": 12494,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 36,
+    "word": "другого",
+    "start": 417.185229,
+    "end": 417.720229,
+    "frame": 12516,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 36,
+    "word": "от",
+    "start": 417.725229,
+    "end": 417.880229,
+    "frame": 12532,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 36,
+    "word": "нашего",
+    "start": 417.885229,
+    "end": 418.270229,
+    "frame": 12537,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 36,
+    "word": "взгляда.",
+    "start": 418.270229,
+    "end": 418.745229,
+    "frame": 12548,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 37,
+    "word": "Одно",
+    "start": 419.398667,
+    "end": 419.698667,
+    "frame": 12582,
+    "confidence": 0.98
+  },
+  {
+    "phrase": 37,
+    "word": "усреднённое",
+    "start": 419.718667,
+    "end": 420.533667,
+    "frame": 12592,
+    "confidence": 0.833
+  },
+  {
+    "phrase": 37,
+    "word": "число",
+    "start": 420.538667,
+    "end": 420.918667,
+    "frame": 12616,
+    "confidence": 0.999
+  },
+  {
+    "phrase": 37,
+    "word": "скроет",
+    "start": 420.958667,
+    "end": 421.418667,
+    "frame": 12629,
+    "confidence": 0.84
+  },
+  {
+    "phrase": 37,
+    "word": "эти",
+    "start": 421.458667,
+    "end": 421.698667,
+    "frame": 12644,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 37,
+    "word": "провалы.",
+    "start": 421.718667,
+    "end": 422.238667,
+    "frame": 12652,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 37,
+    "word": "Ряд",
+    "start": 422.618667,
+    "end": 422.878667,
+    "frame": 12679,
+    "confidence": 0.731
+  },
+  {
+    "phrase": 37,
+    "word": "наблюдений",
+    "start": 422.898667,
+    "end": 423.533667,
+    "frame": 12687,
+    "confidence": 0.776
+  },
+  {
+    "phrase": 37,
+    "word": "покажет",
+    "start": 423.533667,
+    "end": 424.053667,
+    "frame": 12706,
+    "confidence": 0.985
+  },
+  {
+    "phrase": 37,
+    "word": "их",
+    "start": 424.053667,
+    "end": 424.203667,
+    "frame": 12722,
+    "confidence": 0.99
+  },
+  {
+    "phrase": 37,
+    "word": "длительность,",
+    "start": 424.203667,
+    "end": 424.858667,
+    "frame": 12726,
+    "confidence": 0.99
+  },
+  {
+    "phrase": 37,
+    "word": "глубину",
+    "start": 425.038667,
+    "end": 425.518667,
+    "frame": 12751,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 37,
+    "word": "и",
+    "start": 425.638667,
+    "end": 425.733667,
+    "frame": 12769,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 37,
+    "word": "интервалы.",
+    "start": 425.738667,
+    "end": 426.358667,
+    "frame": 12772,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 37,
+    "word": "Именно",
+    "start": 426.778667,
+    "end": 427.153667,
+    "frame": 12803,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 37,
+    "word": "поэтому",
+    "start": 427.158667,
+    "end": 427.673667,
+    "frame": 12815,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 37,
+    "word": "в",
+    "start": 427.678667,
+    "end": 427.753667,
+    "frame": 12830,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 37,
+    "word": "архиве",
+    "start": 427.753667,
+    "end": 428.218667,
+    "frame": 12833,
+    "confidence": 0.96
+  },
+  {
+    "phrase": 37,
+    "word": "оставили",
+    "start": 428.258667,
+    "end": 428.858667,
+    "frame": 12848,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 37,
+    "word": "и",
+    "start": 429.118667,
+    "end": 429.233667,
+    "frame": 12874,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 37,
+    "word": "отдельные",
+    "start": 429.238667,
+    "end": 429.803667,
+    "frame": 12877,
+    "confidence": 0.986
+  },
+  {
+    "phrase": 37,
+    "word": "измерения.",
+    "start": 429.803667,
+    "end": 430.398667,
+    "frame": 12894,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 38,
+    "word": "Похожий",
+    "start": 431.034625,
+    "end": 431.497125,
+    "frame": 12931,
+    "confidence": 0.858
+  },
+  {
+    "phrase": 38,
+    "word": "вопрос",
+    "start": 431.497125,
+    "end": 431.917125,
+    "frame": 12945,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 38,
+    "word": "возникает",
+    "start": 431.917125,
+    "end": 432.457125,
+    "frame": 12958,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 38,
+    "word": "с",
+    "start": 432.457125,
+    "end": 432.527125,
+    "frame": 12974,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 38,
+    "word": "планетами:",
+    "start": 432.527125,
+    "end": 433.112125,
+    "frame": 12976,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 38,
+    "word": "по",
+    "start": 433.412125,
+    "end": 433.547125,
+    "frame": 13002,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 38,
+    "word": "временному",
+    "start": 433.552125,
+    "end": 434.132125,
+    "frame": 13007,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 38,
+    "word": "ослаблению",
+    "start": 434.172125,
+    "end": 434.812125,
+    "frame": 13025,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 38,
+    "word": "света",
+    "start": 434.872125,
+    "end": 435.252125,
+    "frame": 13046,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 38,
+    "word": "ищут",
+    "start": 435.412125,
+    "end": 435.752125,
+    "frame": 13062,
+    "confidence": 0.959
+  },
+  {
+    "phrase": 38,
+    "word": "кандидатов.",
+    "start": 435.772125,
+    "end": 436.432125,
+    "frame": 13073,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 38,
+    "word": "Сам",
+    "start": 436.712125,
+    "end": 436.937125,
+    "frame": 13101,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 38,
+    "word": "по",
+    "start": 436.937125,
+    "end": 437.047125,
+    "frame": 13108,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 38,
+    "word": "себе",
+    "start": 437.052125,
+    "end": 437.292125,
+    "frame": 13112,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 38,
+    "word": "провал",
+    "start": 437.312125,
+    "end": 437.772125,
+    "frame": 13119,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 38,
+    "word": "ещё",
+    "start": 438.132125,
+    "end": 438.292125,
+    "frame": 13144,
+    "confidence": 0.667
+  },
+  {
+    "phrase": 38,
+    "word": "ничего",
+    "start": 438.312125,
+    "end": 438.677125,
+    "frame": 13149,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 38,
+    "word": "не",
+    "start": 438.677125,
+    "end": 438.812125,
+    "frame": 13160,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 38,
+    "word": "доказывает.",
+    "start": 438.832125,
+    "end": 439.512125,
+    "frame": 13165,
+    "confidence": 0.999
+  },
+  {
+    "phrase": 38,
+    "word": "Другие",
+    "start": 439.912125,
+    "end": 440.357125,
+    "frame": 13197,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 38,
+    "word": "наблюдения",
+    "start": 440.357125,
+    "end": 440.992125,
+    "frame": 13211,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 38,
+    "word": "помогают",
+    "start": 441.012125,
+    "end": 441.607125,
+    "frame": 13230,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 38,
+    "word": "проверить",
+    "start": 441.612125,
+    "end": 442.127125,
+    "frame": 13248,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 38,
+    "word": "объяснение.",
+    "start": 442.132125,
+    "end": 442.812125,
+    "frame": 13264,
+    "confidence": 0.956
+  },
+  {
+    "phrase": 39,
+    "word": "Даже",
+    "start": 443.515188,
+    "end": 443.875187,
+    "frame": 13305,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 39,
+    "word": "этот",
+    "start": 444.155188,
+    "end": 444.410188,
+    "frame": 13325,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 39,
+    "word": "огромный",
+    "start": 444.415188,
+    "end": 444.895188,
+    "frame": 13332,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 39,
+    "word": "выпуск",
+    "start": 444.915188,
+    "end": 445.380187,
+    "frame": 13347,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 39,
+    "word": "охватывает",
+    "start": 445.380187,
+    "end": 445.990187,
+    "frame": 13361,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 39,
+    "word": "только",
+    "start": 445.995187,
+    "end": 446.295187,
+    "frame": 13380,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 39,
+    "word": "часть",
+    "start": 446.315187,
+    "end": 446.675187,
+    "frame": 13389,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 39,
+    "word": "работы",
+    "start": 446.895188,
+    "end": 447.300187,
+    "frame": 13407,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 39,
+    "word": "аппарата.",
+    "start": 447.300187,
+    "end": 447.875187,
+    "frame": 13419,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 39,
+    "word": "Всего",
+    "start": 448.295187,
+    "end": 448.615187,
+    "frame": 13449,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 39,
+    "word": "«Гайя»",
+    "start": 448.655188,
+    "end": 448.880187,
+    "frame": 13460,
+    "confidence": 0.745
+  },
+  {
+    "phrase": 39,
+    "word": "наблюдала",
+    "start": 448.880187,
+    "end": 449.400188,
+    "frame": 13466,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 39,
+    "word": "небо",
+    "start": 449.400188,
+    "end": 449.670187,
+    "frame": 13482,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 39,
+    "word": "десять",
+    "start": 449.675187,
+    "end": 450.100188,
+    "frame": 13490,
+    "confidence": 0.707
+  },
+  {
+    "phrase": 39,
+    "word": "с",
+    "start": 450.100188,
+    "end": 450.170187,
+    "frame": 13503,
+    "confidence": 0.0
+  },
+  {
+    "phrase": 39,
+    "word": "половиной",
+    "start": 450.170187,
+    "end": 450.720188,
+    "frame": 13505,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 39,
+    "word": "лет.",
+    "start": 450.720188,
+    "end": 450.975188,
+    "frame": 13522,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 39,
+    "word": "В",
+    "start": 451.395188,
+    "end": 451.480187,
+    "frame": 13542,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 39,
+    "word": "полном",
+    "start": 451.480187,
+    "end": 451.880187,
+    "frame": 13544,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 39,
+    "word": "архиве",
+    "start": 451.880187,
+    "end": 452.395188,
+    "frame": 13556,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 39,
+    "word": "временной",
+    "start": 452.635187,
+    "end": 453.140188,
+    "frame": 13579,
+    "confidence": 0.883
+  },
+  {
+    "phrase": 39,
+    "word": "отрезок",
+    "start": 453.140188,
+    "end": 453.640188,
+    "frame": 13594,
+    "confidence": 0.999
+  },
+  {
+    "phrase": 39,
+    "word": "станет",
+    "start": 453.640188,
+    "end": 453.990187,
+    "frame": 13609,
+    "confidence": 0.949
+  },
+  {
+    "phrase": 39,
+    "word": "длиннее.",
+    "start": 453.990187,
+    "end": 454.515188,
+    "frame": 13620,
+    "confidence": 0.77
+  },
+  {
+    "phrase": 40,
+    "word": "Для",
+    "start": 455.203625,
+    "end": 455.383625,
+    "frame": 13656,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 40,
+    "word": "звезды",
+    "start": 455.423625,
+    "end": 455.943625,
+    "frame": 13663,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 40,
+    "word": "на",
+    "start": 455.963625,
+    "end": 456.103625,
+    "frame": 13679,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 40,
+    "word": "медленной",
+    "start": 456.123625,
+    "end": 456.618625,
+    "frame": 13684,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 40,
+    "word": "орбите",
+    "start": 456.623625,
+    "end": 457.123625,
+    "frame": 13699,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 40,
+    "word": "это",
+    "start": 457.503625,
+    "end": 457.723625,
+    "frame": 13725,
+    "confidence": 0.999
+  },
+  {
+    "phrase": 40,
+    "word": "может",
+    "start": 457.743625,
+    "end": 458.068625,
+    "frame": 13732,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 40,
+    "word": "изменить",
+    "start": 458.068625,
+    "end": 458.583625,
+    "frame": 13742,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 40,
+    "word": "сам",
+    "start": 458.603625,
+    "end": 458.828625,
+    "frame": 13758,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 40,
+    "word": "вывод:",
+    "start": 458.828625,
+    "end": 459.203625,
+    "frame": 13765,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 40,
+    "word": "короткий",
+    "start": 459.503625,
+    "end": 459.978625,
+    "frame": 13785,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 40,
+    "word": "кусок",
+    "start": 459.983625,
+    "end": 460.383625,
+    "frame": 13800,
+    "confidence": 0.8
+  },
+  {
+    "phrase": 40,
+    "word": "её",
+    "start": 460.423625,
+    "end": 460.578625,
+    "frame": 13813,
+    "confidence": 0.498
+  },
+  {
+    "phrase": 40,
+    "word": "пути",
+    "start": 460.583625,
+    "end": 460.943625,
+    "frame": 13818,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 40,
+    "word": "выглядит",
+    "start": 461.023625,
+    "end": 461.508625,
+    "frame": 13831,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 40,
+    "word": "почти",
+    "start": 461.508625,
+    "end": 461.903625,
+    "frame": 13845,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 40,
+    "word": "прямым,",
+    "start": 461.923625,
+    "end": 462.383625,
+    "frame": 13858,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 40,
+    "word": "а",
+    "start": 462.623625,
+    "end": 462.718625,
+    "frame": 13879,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 40,
+    "word": "на",
+    "start": 462.723625,
+    "end": 462.838625,
+    "frame": 13882,
+    "confidence": 0.893
+  },
+  {
+    "phrase": 40,
+    "word": "длинном",
+    "start": 462.843625,
+    "end": 463.283625,
+    "frame": 13885,
+    "confidence": 0.847
+  },
+  {
+    "phrase": 40,
+    "word": "уже",
+    "start": 463.483625,
+    "end": 463.703625,
+    "frame": 13905,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 40,
+    "word": "проявляется",
+    "start": 463.783625,
+    "end": 464.563625,
+    "frame": 13914,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 40,
+    "word": "изгиб.",
+    "start": 464.583625,
+    "end": 465.003625,
+    "frame": 13938,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 41,
+    "word": "Телескоп",
+    "start": 465.614062,
+    "end": 466.209063,
+    "frame": 13968,
+    "confidence": 0.963
+  },
+  {
+    "phrase": 41,
+    "word": "больше",
+    "start": 466.214063,
+    "end": 466.589063,
+    "frame": 13986,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 41,
+    "word": "не",
+    "start": 466.594063,
+    "end": 466.714063,
+    "frame": 13998,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 41,
+    "word": "собирает",
+    "start": 466.734062,
+    "end": 467.254062,
+    "frame": 14002,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 41,
+    "word": "свет.",
+    "start": 467.274063,
+    "end": 467.594063,
+    "frame": 14018,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 41,
+    "word": "А",
+    "start": 467.994062,
+    "end": 468.089063,
+    "frame": 14040,
+    "confidence": 0.883
+  },
+  {
+    "phrase": 41,
+    "word": "звезда,",
+    "start": 468.094063,
+    "end": 468.514063,
+    "frame": 14043,
+    "confidence": 0.997
+  },
+  {
+    "phrase": 41,
+    "word": "которую",
+    "start": 468.594063,
+    "end": 468.994062,
+    "frame": 14058,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 41,
+    "word": "он",
+    "start": 469.274063,
+    "end": 469.474063,
+    "frame": 14078,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 41,
+    "word": "успел",
+    "start": 469.494062,
+    "end": 469.894063,
+    "frame": 14085,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 41,
+    "word": "заметить",
+    "start": 469.914062,
+    "end": 470.389063,
+    "frame": 14097,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 41,
+    "word": "годы",
+    "start": 470.394063,
+    "end": 470.694062,
+    "frame": 14112,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 41,
+    "word": "назад,",
+    "start": 470.714063,
+    "end": 471.134063,
+    "frame": 14121,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 41,
+    "word": "ещё",
+    "start": 471.494062,
+    "end": 471.714063,
+    "frame": 14145,
+    "confidence": 0.667
+  },
+  {
+    "phrase": 41,
+    "word": "может",
+    "start": 471.754062,
+    "end": 472.069062,
+    "frame": 14153,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 41,
+    "word": "выдать",
+    "start": 472.074063,
+    "end": 472.449063,
+    "frame": 14162,
+    "confidence": 0.846
+  },
+  {
+    "phrase": 41,
+    "word": "невидимого",
+    "start": 472.449063,
+    "end": 473.089063,
+    "frame": 14173,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 41,
+    "word": "соседа.",
+    "start": 473.094063,
+    "end": 473.594063,
+    "frame": 14193,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 42,
+    "word": "В",
+    "start": 474.215,
+    "end": 474.2875,
+    "frame": 14226,
+    "confidence": 0.986
+  },
+  {
+    "phrase": 42,
+    "word": "какой",
+    "start": 474.2875,
+    "end": 474.6675,
+    "frame": 14229,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 42,
+    "word": "из",
+    "start": 474.6725,
+    "end": 474.7975,
+    "frame": 14240,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 42,
+    "word": "уже",
+    "start": 474.7975,
+    "end": 475.0125,
+    "frame": 14244,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 42,
+    "word": "измеренных",
+    "start": 475.0525,
+    "end": 475.6275,
+    "frame": 14252,
+    "confidence": 0.908
+  },
+  {
+    "phrase": 42,
+    "word": "звёздных",
+    "start": 475.6325,
+    "end": 476.1325,
+    "frame": 14269,
+    "confidence": 0.872
+  },
+  {
+    "phrase": 42,
+    "word": "орбит",
+    "start": 476.3725,
+    "end": 476.7875,
+    "frame": 14291,
+    "confidence": 0.95
+  },
+  {
+    "phrase": 42,
+    "word": "такой",
+    "start": 476.7925,
+    "end": 477.1675,
+    "frame": 14304,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 42,
+    "word": "изгиб",
+    "start": 477.1725,
+    "end": 477.5725,
+    "frame": 14315,
+    "confidence": 0.999
+  },
+  {
+    "phrase": 42,
+    "word": "ещё",
+    "start": 477.8325,
+    "end": 478.0925,
+    "frame": 14335,
+    "confidence": 0.667
+  },
+  {
+    "phrase": 42,
+    "word": "предстоит",
+    "start": 478.1525,
+    "end": 478.6975,
+    "frame": 14345,
+    "confidence": 1.0
+  },
+  {
+    "phrase": 42,
+    "word": "заметить?",
+    "start": 478.6975,
+    "end": 479.2525,
+    "frame": 14361,
+    "confidence": 1.0
+  }
+]

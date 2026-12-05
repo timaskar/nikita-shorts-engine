@@ -1,0 +1,228 @@
+{
+  "slug": "huang",
+  "title": "Хуанг под присягой. Одно имя под микрофоном",
+  "outro": "ЧТО МОЖЕТ\nРАССКАЗАТЬ КАМЕРА?",
+  "calls": {
+    "2": [
+      "03.12.2026",
+      "СЛУШАНИЯ В СЕНАТЕ"
+    ],
+    "4": [
+      "",
+      "ДВЕ РАЗНЫЕ ВСТРЕЧИ"
+    ],
+    "5": [
+      "",
+      "САН-ХОСЕ"
+    ],
+    "6": [
+      "01.12.2026",
+      "ПАЛАТА ПРЕДСТАВИТЕЛЕЙ"
+    ],
+    "7": [
+      "06",
+      "СТРАНИЦА СТЕНОГРАММЫ"
+    ],
+    "10": [
+      "",
+      "ПРЕДСТАВИТЕЛИ СВИДЕТЕЛЯ"
+    ],
+    "14": [
+      "8 / 5",
+      "ВОСЕМЬ СОВЕТНИКОВ · ПЯТЬ ЮРИСТОВ В РОЛИКЕ"
+    ],
+    "16": [
+      "",
+      "ИНЖЕНЕР-ЭЛЕКТРОТЕХНИК"
+    ],
+    "18": [
+      "1993",
+      "ОСНОВАНИЕ NVIDIA"
+    ],
+    "19": [
+      "",
+      "СВЕТ И ПОВЕРХНОСТЬ"
+    ],
+    "21": [
+      "1999",
+      "ГРАФИЧЕСКИЙ ПРОЦЕССОР GEFORCE"
+    ],
+    "22": [
+      "",
+      "ПОСЛЕДОВАТЕЛЬНО / ПАРАЛЛЕЛЬНО"
+    ],
+    "24": [
+      "2006",
+      "АРХИТЕКТУРА CUDA"
+    ],
+    "26": [
+      "2012",
+      "ALEXNET · УНИВЕРСИТЕТ ТОРОНТО"
+    ],
+    "27": [
+      "2",
+      "ВИДЕОКАРТЫ ДЛЯ ОБУЧЕНИЯ"
+    ],
+    "29": [
+      "TOP 5",
+      "ПЯТЬ ВАРИАНТОВ ОТВЕТА"
+    ],
+    "30": [
+      "15 / 26%",
+      "ОКРУГЛЁННАЯ ОШИБКА TOP-5"
+    ],
+    "32": [
+      "2025",
+      "АПРЕЛЬ · ОТЧЁТ NVIDIA"
+    ],
+    "33": [
+      "H20",
+      "ТРЕБОВАНИЕ О ЛИЦЕНЗИИ"
+    ],
+    "34": [
+      "$5,5",
+      "МЛРД · ВЕРХНЯЯ ОЦЕНКА РАСХОДОВ КОМПАНИЕЙ"
+    ],
+    "36": [
+      "",
+      "ВОПРОС ЭЛИЗАБЕТ УОРРЕН"
+    ],
+    "38": [
+      "",
+      "ВНУТРЕННЯЯ ПРОВЕРКА КОМПАНИИ"
+    ],
+    "39": [
+      "",
+      "ПИСЬМЕННАЯ ПОЗИЦИЯ ХУАНГА"
+    ],
+    "40": [
+      "",
+      "ДВЕ ПАЛАТЫ КОНГРЕССА"
+    ],
+    "41": [
+      "1",
+      "СВИДЕТЕЛЬ У МИКРОФОНА"
+    ]
+  },
+  "anchors": {
+    "2": [
+      "третье"
+    ],
+    "4": [
+      "друга"
+    ],
+    "5": [
+      "закусоч"
+    ],
+    "6": [
+      "два"
+    ],
+    "7": [
+      "шестой"
+    ],
+    "10": [
+      "представ"
+    ],
+    "14": [
+      "восемь"
+    ],
+    "16": [
+      "инженер"
+    ],
+    "18": [
+      "девяност"
+    ],
+    "19": [
+      "свет"
+    ],
+    "21": [
+      "девяност"
+    ],
+    "22": [
+      "центральн"
+    ],
+    "24": [
+      "шестом"
+    ],
+    "26": [
+      "двенадц"
+    ],
+    "27": [
+      "две"
+    ],
+    "29": [
+      "пять"
+    ],
+    "30": [
+      "пятнадц"
+    ],
+    "32": [
+      "апрель"
+    ],
+    "33": [
+      "лиценз"
+    ],
+    "34": [
+      "половин"
+    ],
+    "36": [
+      "уоррен"
+    ],
+    "38": [
+      "собствен"
+    ],
+    "39": [
+      "письмен"
+    ],
+    "40": [
+      "две"
+    ],
+    "41": [
+      "один"
+    ]
+  },
+  "cues": {
+    "1": "huang oath swear raised присяг ряд",
+    "2": "senate hearing overview wash capitol сенат комитет зал",
+    "3": "row counsel lawyers portraits oath адвокат ряд спиной",
+    "4": "interview senate house official document hearing заседан стенограмм",
+    "5": "denny valley restaurant san jose california ресторан закусоч",
+    "6": "house transcript washington capitol палата вашингтон hearing committee",
+    "7": "counsel interview document lawyer row стенограф фамили список",
+    "8": "levy counsel senate row леви советник",
+    "9": "brown counsel attorney brown row браун адвокат",
+    "10": "senate witness huang attorney hearing свидетель комитет",
+    "11": "fischman portrait counsel фишман row",
+    "12": "reisner portrait counsel райзнер row",
+    "13": "haag haag counsel silicon valley хааг долина",
+    "14": "oath entourage advisors row wide присяга советник ряд",
+    "15": "speaking witness mic huang huang свидетель показан",
+    "16": "engineer engineering electronics silicon chip lab инженер микросхем",
+    "17": "denny restaurant san jose california закусоч ресторан долина",
+    "18": "denny restaurant nvidia santa clara silicon valley долина музей таблич",
+    "19": "graphics GPU compute 3d data graphics график вычисл",
+    "20": "parallel computer circuit wafer micro chip полупровод вычисл",
+    "21": "geforce graphics gpu nvidia chip graphic график чип",
+    "22": "semiconductor chip silicon wafer processor процессор полупровод",
+    "23": "parallel data silicon compute chip graphic вычислен данн",
+    "24": "cuda chip chip processing computer gpu нвидиа вычисл",
+    "25": "computer data gpu compute machine neural вычисл",
+    "26": "toronto network researchers chip gpu network нейросет изображ",
+    "27": "gpu semiconductor wafer graphic nvidia chip видеокарт",
+    "28": "machine vision researcher optics laboratory compute нейросет исслед",
+    "29": "data recognition images machine science распознава",
+    "30": "alexnet benchmark competition results table таблиц результат",
+    "31": "server performance data centre gpu cluster вычисл сервер",
+    "32": "report trading sec committee corporate filing nvidia отчёт",
+    "33": "export chip semiconductor packaging h20 wafer чип микросхема",
+    "34": "export inventory chip wafer data center report компании отчёт",
+    "35": "hearing committee senator scott capitol law сенат комитет",
+    "36": "warren warren questioning senator уоррен",
+    "37": "huang speaking answer reply уоррен хуанг ответ",
+    "38": "warren question huang reply уоррен хуанг",
+    "39": "huang statement witness writing official huang хуанг заявлен",
+    "40": "oath raised swear row hand присяга рука",
+    "41": "witness huang speaking testimony podium хуанг свидетель",
+    "42": "huang row ending microphone уоррен хуанг ряд"
+  }
+}

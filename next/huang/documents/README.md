@@ -1,0 +1,12 @@
+# Подлинные документы в кадре
+
+| Файл | Страница и содержание | Публикация |
+| --- | --- | --- |
+| `house-interview.pdf` | Стр. 1 и 6. Интервью комитетам Палаты представителей прошло 1 декабря 2026 года. На стр. 6 первые пять адвокатов называют себя. Следом представляется Рози Вейл. | [Официальная стенограмма Палаты представителей](https://chinaselectcommittee.house.gov/sites/evo-subsites/selectcommitteeontheccp.house.gov/files/evo-media-document/HFAC-SCC-HUANG-TI-TRANSCRIPT_R2.pdf) |
+| `senate-statement.pdf` | Стр. 1 и 2. Письменное заявление Хуанга Банковскому комитету Сената от 3 декабря 2026 года. На первой странице он рассказывает, как работал в Denny’s в Орегоне. На второй излагает свою позицию по экспорту. | [Заседание и список свидетелей](https://www.banking.senate.gov/hearings/protecting-americas-ai-advantage-oversight-of-us-export-controls) · [PDF комитета](https://www.banking.senate.gov/imo/media/doc/huang_testimony_12-3-26.pdf) · [Загруженная копия заявления](https://cdn01.dailycaller.com/wp-content/uploads/2026/12/2026.12.03%20Senate%20Banking%20Statement%20of%20Jensen%20Huang.pdf) |
+| `toronto-table.png` | Таблица 2, стр. 7 публикации Алекса Крижевского, Ильи Суцкевера и Джеффри Хинтона 2012 года. Выделены результаты первых двух команд по ошибке top-5 на тестовых данных ILSVRC-2012. Результат 15,3% принадлежит ансамблю из семи сетей. | [Авторский экземпляр статьи в Университете Торонто](https://www.cs.toronto.edu/~hinton/absps/imagenet.pdf) |
+| `nvidia-april-2025-8k.pdf` | Стр. 2 отчёта 8-K. NVIDIA оценила ожидаемые расходы до 5,5 млрд долларов. На экране указана дата подачи отчёта. | [Отчёт в базе SEC](https://www.sec.gov/Archives/edgar/data/1045810/000104581025000082/nvda-20250409.htm) · [Копия PDF от NVIDIA Investor Relations](https://d18rn0p25nwr6d.cloudfront.net/CIK-0001045810/9e6e2d94-83a7-465c-8a94-982d82e3e9e7.pdf) |
+
+Для слоёв титров используются фрагменты реальных страниц. В монтаже добавлены тёплая тональная коррекция и красные выделения. Целиком таблица рейтингов адвокатов или оценка их «опасности» в документах отсутствует. Пятеро адвокатов выделены в коротком ролике, а всего за Хуангом в Сенате сидели восемь советников. [Репортаж о составе группы](https://nz.news.yahoo.com/were-8-advisers-seated-behind-010934786.html)
+
+Чтобы пересобрать прозрачные вставки в разрешении 3840 × 2160, запустите `python next/huang/documents/render_inserts.py` из корня проекта. Понадобятся Pillow и утилита `pdftoppm` из Poppler. Связь со сценарными репликами задана в `assets/diagrams/index.json` папки выпуска.

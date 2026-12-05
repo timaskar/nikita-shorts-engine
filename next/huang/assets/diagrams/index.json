@@ -1,0 +1,80 @@
+[
+  {
+    "id": "dates",
+    "file": "dates-overlay.png",
+    "line": 4,
+    "phrase": 4,
+    "chapter": 1,
+    "at": 0.63,
+    "detail": [
+      0.64,
+      0.52
+    ],
+    "label": "Два дня, две палаты"
+  },
+  {
+    "id": "counsel",
+    "file": "counsel-overlay.png",
+    "line": 7,
+    "phrase": 7,
+    "chapter": 2,
+    "at": 0.35,
+    "detail": [
+      0.64,
+      0.52
+    ],
+    "label": "Пять фамилий в протоколе"
+  },
+  {
+    "id": "dennys",
+    "file": "dennys-overlay.png",
+    "line": 17,
+    "phrase": 17,
+    "chapter": 4,
+    "at": 0.36,
+    "detail": [
+      0.64,
+      0.52
+    ],
+    "label": "Хуанг о работе в Denny’s"
+  },
+  {
+    "id": "toronto",
+    "file": "toronto-overlay.png",
+    "line": 30,
+    "phrase": 30,
+    "chapter": 6,
+    "at": 0.78,
+    "detail": [
+      0.64,
+      0.52
+    ],
+    "label": "Результаты ILSVRC 2012"
+  },
+  {
+    "id": "filing",
+    "file": "filing-overlay.png",
+    "line": 34,
+    "phrase": 34,
+    "chapter": 7,
+    "at": 0.45,
+    "detail": [
+      0.64,
+      0.52
+    ],
+    "label": "Апрельский прогноз компании"
+  },
+  {
+    "id": "belief",
+    "file": "belief-overlay.png",
+    "line": 39,
+    "phrase": 39,
+    "chapter": 8,
+    "at": 0.32,
+    "detail": [
+      0.64,
+      0.52
+    ],
+    "label": "Позиция свидетеля"
+  }
+]

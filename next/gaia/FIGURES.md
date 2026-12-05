@@ -1,0 +1,5 @@
+# Графика поверх видео
+
+Восемь прозрачных слоёв в UHD нарисованы по сценарию. Они предназначены для наложения на движущуюся подложку. Графики параллакса, собственного движения, спектра, двойной звезды и затмений объясняют геометрию и форму сигнала. Это условные примеры, размеры орбит и глубины затмений выбраны для читаемости. Числа и даты на временнóй шкале и в сравнении объёма данных взяты из публикаций миссии. [ESA, выпуск Gaia DR4](https://www.esa.int/articles/about-us/directorates/science/gaia/gaia-unveils-two-billion-star-map-of-our-galaxy-and-beyond) · [Документация Gaia DR4](https://gea.esac.esa.int/archive/documentation/GDR4/) · [Устройство телескопа и базовый угол 106,5°](https://gaia.ssdc.asi.it/instruments.php)
+
+Слои в 3840 × 2160 с профилем sRGB лежат в `assets/diagrams`. Файл `index.json` связывает каждый слой с главой и репликой. Для повторной отрисовки выполните `python next/gaia/diagrams.py` из корня проекта. Потребуются Pillow, NumPy и шрифт Montserrat из `edit/assets/fonts`.

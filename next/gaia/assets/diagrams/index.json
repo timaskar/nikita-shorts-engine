@@ -1,0 +1,106 @@
+[
+  {
+    "id": "01",
+    "chapter": 1,
+    "file": "01-overlay.png",
+    "line": 3,
+    "phrase": 3,
+    "at": 0.54,
+    "detail": [
+      0.5,
+      0.5
+    ],
+    "label": "Наблюдения и публикация"
+  },
+  {
+    "id": "02",
+    "chapter": 2,
+    "file": "02-overlay.png",
+    "line": 6,
+    "phrase": 6,
+    "at": 0.17,
+    "detail": [
+      0.5,
+      0.5
+    ],
+    "label": "Две линии зрения"
+  },
+  {
+    "id": "03",
+    "chapter": 3,
+    "file": "03-overlay.png",
+    "line": 13,
+    "phrase": 13,
+    "at": 0.48,
+    "detail": [
+      0.5,
+      0.5
+    ],
+    "label": "Орбитальный параллакс"
+  },
+  {
+    "id": "04",
+    "chapter": 4,
+    "file": "04-overlay.png",
+    "line": 18,
+    "phrase": 18,
+    "at": 0.48,
+    "detail": [
+      0.5,
+      0.5
+    ],
+    "label": "Годовой и поступательный ход"
+  },
+  {
+    "id": "05",
+    "chapter": 5,
+    "file": "05-overlay.png",
+    "line": 21,
+    "phrase": 21,
+    "at": 0.14,
+    "detail": [
+      0.5,
+      0.5
+    ],
+    "label": "Смещение спектральных линий"
+  },
+  {
+    "id": "06",
+    "chapter": 6,
+    "file": "06-overlay.png",
+    "line": 28,
+    "phrase": 28,
+    "at": 0.5,
+    "detail": [
+      0.5,
+      0.5
+    ],
+    "label": "Охват каталога DR4"
+  },
+  {
+    "id": "07",
+    "chapter": 7,
+    "file": "07-overlay.png",
+    "line": 33,
+    "phrase": 33,
+    "at": 0.43,
+    "detail": [
+      0.5,
+      0.5
+    ],
+    "label": "Орбиты вокруг центра масс"
+  },
+  {
+    "id": "08",
+    "chapter": 8,
+    "file": "08-overlay.png",
+    "line": 37,
+    "phrase": 37,
+    "at": 0.21,
+    "detail": [
+      0.5,
+      0.5
+    ],
+    "label": "Кривая блеска затменной двойной"
+  }
+]
